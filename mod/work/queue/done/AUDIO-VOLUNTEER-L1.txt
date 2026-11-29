@@ -1,0 +1,67 @@
+# AUDIO-VOLUNTEER-L1 — re-point Ukr_StormVolunteer's two unit-naming voice fields
+
+**Lane:** L1 (`Data\INI\Object\Ukr-NNN_*.ini`) — **audio-lead proposes, integrator writes.**
+Audio-lead has already written the lane-L9 half (clips + AudioEvents); nothing here is applied.
+
+**Requested by:** audio-lead, 2026-11-28.
+**Reason:** `Ukr_StormVolunteer` (OBJECT:UkrVolunteer, UkraineMelnyk, 220 credits) shares the
+Rebel voice set with `Ukr_GLAInfantryRebel` (OBJECT:UkrStrilets, 150 credits). Consequence: a
+Melnyk Volunteer introduces itself as **"Strilets here, command."** and **"Strilets ready for
+duty."** — a wrong unit name, the same defect class as the Shilka saying "quad cannon".
+
+Sharing the *set* is retail-faithful for the Rebel donor and must stay for every other clip
+(move/attack/fear/garrison/subdue). Only the two lines that **name the unit** are forked.
+
+## File
+
+`mod\uk\Data\INI\Object\Ukr-044_Ukr_StormVolunteer.ini`
+
+## Exact edits (2 lines)
+
+| Line | Current | New |
+|---|---|---|
+| 197 | `VoiceSelect = UkrRebelVoiceSelect` | `VoiceSelect = UkrVolunteerVoiceSelect` |
+| 206 | `  VoiceCreate = UkrRebelVoiceCreate` | `  VoiceCreate = UkrVolunteerVoiceCreate` |
+
+Leave unchanged (deliberate — shared clips, not unit-naming):
+`VoiceMove`, `VoiceGuard`, `VoiceAttack`, `VoiceFear`, `VoiceTaskComplete`, `VoiceSubdue`,
+`VoiceGarrison`, `VoiceEnter`, `VoiceEnterHostile`, `VoiceGetHealed`,
+`InitiateSound = UkrRebelVoiceCapture`, `InitiateSound = UkrRebelVoiceBoobyTrapInstall`.
+
+## Target events are already defined and already have WAVs
+
+```
+mod\uk\Data\INI\Voice\UkrVoiceVolunteer.ini      <- written by audio-lead
+AudioEvent UkrVolunteerVoiceSelect    Sounds = ukvsea ukvseb
+AudioEvent UkrVolunteerVoiceCreate    Sounds = ukvseh
+```
+
+Clips on disk (RMS 3200, PCM mono 22050/16, no clipping, inside the Rebel set's F0/centroid envelope):
+
+| clip | text |
+|---|---|
+| `ukvsea.wav` | "Volunteer here." |
+| `ukvseb.wav` | "Dobrobat ready." |
+| `ukvseh.wav` | "Volunteer ready for duty." |
+
+## Why this is safe for non-Ukraine sides
+
+The two AudioEvent names are new and unique to this mod. `AudioManager::newAudioEventInfo`
+(`GameAudio.cpp:843-853`) discards duplicate names, and `Data\INI\Voice\*` loads after
+`Data\INI\Voice.ini` (`GameAudio.cpp:229-230`), so no retail event is redefined. Only
+`Ukr_StormVolunteer` references the new names.
+
+## Gates the integrator should see after applying
+
+- `tools\CheckEvaBlocks.ps1` -> PASS (Eva.ini untouched by this package)
+- `mod\work\audio\l9-audit.ps1` -> 0 dangling refs, 0 missing WAVs
+- No change to `Ukr_GLAInfantryRebel`: verify `ukrebsea.wav` hash is still `B005B62B6007…`
+
+## Rollback
+
+Revert the two lines. The clips and `UkrVoiceVolunteer.ini` become unreferenced (harmless);
+delete them for a full revert.
+
+## Not applied by audio-lead
+
+Lane L1 is the integrator's. This file is a proposal, not a merge.

@@ -1,0 +1,436 @@
+===== Science SCIENCE_UkrDeepStrike   [UkraineScience.ini]
+  Science SCIENCE_UkrDeepStrike
+  PrerequisiteSciences = SCIENCE_GLA SCIENCE_Rank3
+  SciencePurchasePointCost = 1
+  IsGrantable = Yes
+  DisplayName = SCIENCE:UkrDeepStrike
+  Description = CONTROLBAR:ToolTipUkrDeepStrike
+
+===== Science SCIENCE_Ukr   [UkraineScience.ini]
+  Science SCIENCE_Ukr
+  PrerequisiteSciences = None
+  SciencePurchasePointCost = 0
+  IsGrantable = No
+
+===== Science SCIENCE_UkrTerritorialDefence   [UkraineScience.ini]
+  Science SCIENCE_UkrTerritorialDefence
+  PrerequisiteSciences = SCIENCE_Ukr SCIENCE_Rank1
+  SciencePurchasePointCost = 1
+  IsGrantable = Yes
+  DisplayName = SCIENCE:UkrTerritorialDefence
+  Description = CONTROLBAR:ToolTipUkrTerritorialDefence
+
+===== Science SCIENCE_UkrRecon   [UkraineScience.ini]
+  Science SCIENCE_UkrRecon
+  PrerequisiteSciences = SCIENCE_Ukr SCIENCE_Rank1
+  SciencePurchasePointCost = 1
+  IsGrantable = Yes
+  DisplayName = SCIENCE:UkrRecon
+  Description = CONTROLBAR:ToolTipUkrRecon
+
+===== Science SCIENCE_UkrSalvage   [UkraineScience.ini]
+  Science SCIENCE_UkrSalvage
+  PrerequisiteSciences = SCIENCE_Ukr SCIENCE_Rank1
+  SciencePurchasePointCost = 1
+  IsGrantable = Yes
+  DisplayName = SCIENCE:UkrSalvage
+  Description = CONTROLBAR:ToolTipUkrSalvage
+
+===== Science SCIENCE_UkrMotorPool   [UkraineScience.ini]
+  Science SCIENCE_UkrMotorPool
+  PrerequisiteSciences = SCIENCE_Ukr SCIENCE_Rank1
+  SciencePurchasePointCost = 1
+  IsGrantable = Yes
+  DisplayName = SCIENCE:UkrMotorPool
+  Description = CONTROLBAR:ToolTipUkrMotorPool
+
+===== Science SCIENCE_UkrDrone1   [UkraineScience.ini]
+  Science SCIENCE_UkrDrone1
+  PrerequisiteSciences = SCIENCE_Ukr SCIENCE_Rank3
+  SciencePurchasePointCost = 1
+  IsGrantable = Yes
+  DisplayName = SCIENCE:UkrDrone1
+  Description = CONTROLBAR:ToolTipUkrDrone1
+
+===== Science SCIENCE_UkrDrone2   [UkraineScience.ini]
+  Science SCIENCE_UkrDrone2
+  PrerequisiteSciences = SCIENCE_UkrDrone1 SCIENCE_Rank3
+  SciencePurchasePointCost = 1
+  IsGrantable = Yes
+  DisplayName = SCIENCE:UkrDrone2
+  Description = CONTROLBAR:ToolTipUkrDrone2
+
+===== Science SCIENCE_UkrDrone3   [UkraineScience.ini]
+  Science SCIENCE_UkrDrone3
+  PrerequisiteSciences = SCIENCE_Ukr SCIENCE_Rank3
+  SciencePurchasePointCost = 1
+  IsGrantable = Yes
+  DisplayName = SCIENCE:UkrDrone3
+  Description = CONTROLBAR:ToolTipUkrDrone3
+
+===== Science SCIENCE_UkrArtillery1   [UkraineScience.ini]
+  Science SCIENCE_UkrArtillery1
+  PrerequisiteSciences = SCIENCE_Ukr SCIENCE_Rank3
+  SciencePurchasePointCost = 1
+  IsGrantable = Yes
+  DisplayName = SCIENCE:UkrArtillery1
+  Description = CONTROLBAR:ToolTipUkrArtillery1
+
+===== Science SCIENCE_UkrArtillery2   [UkraineScience.ini]
+  Science SCIENCE_UkrArtillery2
+  PrerequisiteSciences = SCIENCE_UkrArtillery1 SCIENCE_Rank3
+  SciencePurchasePointCost = 1
+  IsGrantable = Yes
+  DisplayName = SCIENCE:UkrArtillery2
+  Description = CONTROLBAR:ToolTipUkrArtillery2
+
+===== Science SCIENCE_UkrSustainment1   [UkraineScience.ini]
+  Science SCIENCE_UkrSustainment1
+  PrerequisiteSciences = SCIENCE_Ukr SCIENCE_Rank3
+  SciencePurchasePointCost = 1
+  IsGrantable = Yes
+  DisplayName = SCIENCE:UkrSustainment1
+  Description = CONTROLBAR:ToolTipUkrSustainment1
+
+===== Science SCIENCE_UkrSustainment2   [UkraineScience.ini]
+  Science SCIENCE_UkrSustainment2
+  PrerequisiteSciences = SCIENCE_UkrSustainment1 SCIENCE_Rank3
+  SciencePurchasePointCost = 1
+  IsGrantable = Yes
+  DisplayName = SCIENCE:UkrSustainment2
+  Description = CONTROLBAR:ToolTipUkrSustainment2
+
+===== Science SCIENCE_UkrSustainment3   [UkraineScience.ini]
+  Science SCIENCE_UkrSustainment3
+  PrerequisiteSciences = SCIENCE_UkrSustainment2 SCIENCE_Rank3
+  SciencePurchasePointCost = 1
+  IsGrantable = Yes
+  DisplayName = SCIENCE:UkrSustainment3
+  Description = CONTROLBAR:ToolTipUkrSustainment3
+
+===== Science SCIENCE_UkrAmmo   [UkraineScience.ini]
+  Science SCIENCE_UkrAmmo
+  PrerequisiteSciences = SCIENCE_Ukr SCIENCE_Rank3
+  SciencePurchasePointCost = 1
+  IsGrantable = Yes
+  DisplayName = SCIENCE:UkrAmmo
+  Description = CONTROLBAR:ToolTipUkrAmmo
+
+===== Science SCIENCE_UkrArmour   [UkraineScience.ini]
+  Science SCIENCE_UkrArmour
+  PrerequisiteSciences = SCIENCE_Ukr SCIENCE_Rank3
+  SciencePurchasePointCost = 1
+  IsGrantable = Yes
+  DisplayName = SCIENCE:UkrArmour
+  Description = CONTROLBAR:ToolTipUkrArmour
+
+===== Science SCIENCE_UkrEW   [UkraineScience.ini]
+  Science SCIENCE_UkrEW
+  PrerequisiteSciences = SCIENCE_Ukr SCIENCE_Rank3
+  SciencePurchasePointCost = 1
+  IsGrantable = Yes
+  DisplayName = SCIENCE:UkrEW
+  Description = CONTROLBAR:ToolTipUkrEW
+
+===== Science SCIENCE_UkrCounterBattery   [UkraineScience.ini]
+  Science SCIENCE_UkrCounterBattery
+  PrerequisiteSciences = SCIENCE_UkrEW SCIENCE_Rank3
+  SciencePurchasePointCost = 1
+  IsGrantable = Yes
+  DisplayName = SCIENCE:UkrCounterBattery
+  Description = CONTROLBAR:ToolTipUkrCounterBattery
+
+===== Science SCIENCE_UkrHimars   [UkraineScience.ini]
+  Science SCIENCE_UkrHimars
+  PrerequisiteSciences = SCIENCE_Ukr SCIENCE_Rank5
+  SciencePurchasePointCost = 1
+  IsGrantable = Yes
+  DisplayName = SCIENCE:UkrHimars
+  Description = CONTROLBAR:ToolTipUkrHimars
+
+===== Science SCIENCE_UkrAir   [UkraineScience.ini]
+  Science SCIENCE_UkrAir
+  PrerequisiteSciences = SCIENCE_Ukr SCIENCE_Rank5
+  SciencePurchasePointCost = 1
+  IsGrantable = Yes
+  DisplayName = SCIENCE:UkrAir
+  Description = CONTROLBAR:ToolTipUkrAir
+
+===== Science SCIENCE_UkrDeepStrike2   [UkraineScience.ini]
+  Science SCIENCE_UkrDeepStrike2
+  PrerequisiteSciences = SCIENCE_UkrDeepStrike SCIENCE_Rank5
+  SciencePurchasePointCost = 1
+  IsGrantable = Yes
+  DisplayName = SCIENCE:UkrDeepStrike2
+  Description = CONTROLBAR:ToolTipUkrDeepStrike2
+
+===== Science SCIENCE_UkrMobilise   [UkraineScience.ini]
+  Science SCIENCE_UkrMobilise
+  PrerequisiteSciences = SCIENCE_Ukr SCIENCE_Rank5
+  SciencePurchasePointCost = 1
+  IsGrantable = Yes
+  DisplayName = SCIENCE:UkrMobilise
+  Description = CONTROLBAR:ToolTipUkrMobilise
+
+===== SpecialPower Ukr_SuperweaponHimars   [UkraineSpecialPower.ini]
+  SpecialPower Ukr_SuperweaponHimars
+  Enum                = SPECIAL_SCUD_STORM
+  ReloadTime          = 600000   ; in milliseconds
+  InitiateSound       = ScudStormInitiated
+  PublicTimer         = Yes
+  ViewObjectDuration  = 40000
+  ViewObjectRange     = 250
+  RadiusCursorRadius  = 200  ; align with ObjectCreationList.ini's DeliveryDecalRadius
+  ShortcutPower       = Yes     ;Capable of being fired by the side-bar shortcut.
+  AcademyClassify     = ACT_SUPERPOWER ;Considered a powerful special power that a player could fire. Not for simpler unit based powers.
+
+===== SpecialPower Ukr_SuperweaponRally   [UkraineSpecialPower.ini]
+  SpecialPower Ukr_SuperweaponRally
+  Enum                          = SPECIAL_AMBUSH
+  ReloadTime                    = 240000   ; in milliseconds
+  RequiredScience               = SCIENCE_UkrDrone1
+  PublicTimer                   = No
+  InitiateAtLocationSound       = RebelAmbushActivated
+  SharedSyncedTimer             = Yes
+  RadiusCursorRadius            = 50
+  ShortcutPower                 = Yes     ;Capable of being fired by the side-bar shortcut.
+  AcademyClassify     = ACT_SUPERPOWER ;Considered a powerful special power that a player could fire. Not for simpler unit based powers.
+
+===== SpecialPower Ukr_SuperweaponDroneSwarm   [UkraineSpecialPower.ini]
+  SpecialPower Ukr_SuperweaponDroneSwarm
+  Enum                          = SPECIAL_AMBUSH
+  ReloadTime                    = 240000   ; in milliseconds
+  RequiredScience               = SCIENCE_UkrDrone1
+  PublicTimer                   = No
+  InitiateAtLocationSound       = RebelAmbushActivated
+  SharedSyncedTimer             = Yes
+  RadiusCursorRadius            = 50
+  ShortcutPower                 = Yes     ;Capable of being fired by the side-bar shortcut.
+  AcademyClassify     = ACT_SUPERPOWER ;Considered a powerful special power that a player could fire. Not for simpler unit based powers.
+
+===== SpecialPower Ukr_SpecialPowerLiutyi   [UkraineSpecialPower.ini]
+  SpecialPower Ukr_SpecialPowerLiutyi
+  Enum                = SPECIAL_SPECTRE_GUNSHIP
+  ReloadTime          = 240000   ; in milliseconds
+  RequiredScience     = SCIENCE_UkrDeepStrike
+  PublicTimer         = No
+  SharedSyncedTimer   = Yes
+  ViewObjectDuration  = 30000
+  ViewObjectRange     = 250
+  RadiusCursorRadius  = 200
+  AcademyClassify     = ACT_SUPERPOWER ;Considered a powerful special power that a player could fire. Not for simpler unit based powers.
+
+===== SpecialPower Ukr_SuperweaponIDCheck   [UkraineSpecialPower.ini]
+  SpecialPower Ukr_SuperweaponIDCheck
+  Enum                    = SPECIAL_SPY_SATELLITE
+  RequiredScience     = SCIENCE_UkrRecon
+  ReloadTime              = 60000   ; in milliseconds
+  PublicTimer             = No
+  RadiusCursorRadius      = 300   ; align with system.ini's SpySatellitePing's ShroudClearingRange
+  InitiateAtLocationSound = SpySatellite
+  SharedSyncedTimer   = Yes
+  ShortcutPower       = Yes     ;Capable of being fired by the side-bar shortcut.
+  AcademyClassify     = ACT_SUPERPOWER ;Considered a powerful special power that a player could fire. Not for simpler unit based powers.
+
+===== SpecialPower Ukr_SuperweaponFieldRepair   [UkraineSpecialPower.ini]
+  SpecialPower Ukr_SuperweaponFieldRepair
+  Enum                          = SPECIAL_REPAIR_VEHICLES
+  ReloadTime                    = 240000   ; same as the base Emergency Repair
+  RequiredScience               = SCIENCE_UkrTerritorialDefence
+  PublicTimer                   = No
+  SharedSyncedTimer             = Yes
+  RadiusCursorRadius            = 100
+  InitiateAtLocationSound       = EmergencyRepairActivate
+  ShortcutPower                 = Yes
+  AcademyClassify               = ACT_SUPERPOWER
+
+===== SpecialPower Ukr_SuperweaponEW   [UkraineSpecialPower.ini]
+  SpecialPower Ukr_SuperweaponEW
+  Enum                = SPECIAL_GPS_SCRAMBLER
+  ReloadTime          = 240000
+  RequiredScience     = SCIENCE_UkrEW
+  PublicTimer         = No
+  SharedSyncedTimer   = Yes
+  RadiusCursorRadius  = 100
+  ShortcutPower       = Yes
+  AcademyClassify     = ACT_SUPERPOWER
+
+===== Upgrade Upgrade_UkrSalvage   [UkraineUpgrade.ini]
+  Upgrade Upgrade_UkrSalvage
+  DisplayName        = UPGRADE:UkrSalvage
+  BuildTime          = 30.0
+  BuildCost          = 800
+  ButtonImage        = SSJunkRepair
+  ResearchSound      = NoSound
+  AcademyClassify    = ACT_NONE
+
+===== Upgrade Upgrade_UkrAPShells   [UkraineUpgrade.ini]
+  Upgrade Upgrade_UkrAPShells
+  DisplayName        = UPGRADE:UkrAPShells
+  BuildTime          = 45.0
+  BuildCost          = 1500
+  ButtonImage        = SSAPShells
+  ResearchSound      = UkrScorpionTankVoiceUpgradeRocket ; placeholder audio
+  AcademyClassify    = ACT_NONE
+
+===== Upgrade Upgrade_UkrReactiveArmour   [UkraineUpgrade.ini]
+  Upgrade Upgrade_UkrReactiveArmour
+  DisplayName        = UPGRADE:UkrReactiveArmour
+  BuildTime          = 45.0
+  BuildCost          = 1500
+  ButtonImage        = SSCompositeArmor
+  ResearchSound      = NoSound
+  AcademyClassify    = ACT_NONE
+
+===== Upgrade Upgrade_UkrCounterBattery   [UkraineUpgrade.ini]
+  Upgrade Upgrade_UkrCounterBattery
+  DisplayName        = UPGRADE:UkrCounterBattery
+  Type               = PLAYER
+  BuildTime          = 30.0
+  BuildCost          = 1000
+  ButtonImage        = SSRadarVanScan
+  ResearchSound      = UkrRadarVanVoiceUpgradeRadarScan ; placeholder audio
+  AcademyClassify    = ACT_NONE
+
+===== Upgrade Upgrade_UkrFibreOptic   [UkraineUpgrade.ini]
+  Upgrade Upgrade_UkrFibreOptic
+  DisplayName        = UPGRADE:UkrFibreOptic
+  BuildTime          = 30.0
+  BuildCost          = 1000
+  ButtonImage        = SAScout
+  ResearchSound      = NoSound
+  AcademyClassify    = ACT_NONE
+
+===== Upgrade Upgrade_UkrMiGArmour   [UkraineUpgrade.ini]
+  Upgrade Upgrade_UkrMiGArmour
+  DisplayName        = UPGRADE:UkrMiGArmour
+  BuildTime          = 30.0
+  BuildCost          = 800
+  ButtonImage        = SSMigArmor
+  ResearchSound      = NoSound
+  AcademyClassify    = ACT_NONE
+
+===== Upgrade Upgrade_UkrRadar   [UkraineUpgrade.ini]
+  Upgrade Upgrade_UkrRadar
+  DisplayName    = UPGRADE:Radar
+  Type           = OBJECT
+  BuildTime      = 1.0
+  BuildCost      = 0
+  ButtonImage    = SARadarUpgrade
+  ResearchSound  = NoSound
+
+===== Upgrade Upgrade_UkrWinterCoats   [UkraineUpgrade.ini]
+  Upgrade Upgrade_UkrWinterCoats
+  DisplayName        = UPGRADE:UkrWinterCoats
+  Type               = PLAYER
+  BuildTime          = 10.0
+  BuildCost          = 1000
+  ButtonImage        = ukr_upg2_coats
+  ResearchSound      = NoSound
+  AcademyClassify    = ACT_NONE
+
+===== Upgrade Upgrade_UkrRoofCages   [UkraineUpgrade.ini]
+  Upgrade Upgrade_UkrRoofCages
+  DisplayName        = UPGRADE:UkrRoofCages
+  Type               = PLAYER
+  BuildTime          = 30.0
+  BuildCost          = 1000
+  ButtonImage        = ukr_upg2_roofcages
+  ResearchSound      = NoSound
+  AcademyClassify    = ACT_NONE
+
+===== Upgrade Upgrade_UkrNetPaint   [UkraineUpgrade.ini]
+  Upgrade Upgrade_UkrNetPaint
+  DisplayName        = UPGRADE:UkrNetPaint
+  Type               = PLAYER
+  BuildTime          = 60.0
+  BuildCost          = 2000
+  ButtonImage        = ukr_upg2_netpaint
+  ResearchSound      = NoSound
+  AcademyClassify    = ACT_NONE
+
+===== Upgrade Upgrade_UkrVehicleCages   [UkraineUpgrade.ini]
+  Upgrade Upgrade_UkrVehicleCages
+  DisplayName        = UPGRADE:UkrVehicleCages
+  Type               = PLAYER
+  BuildTime          = 45.0
+  BuildCost          = 1500
+  ButtonImage        = ukr_upg2_vehiclecages
+  ResearchSound      = NoSound
+  AcademyClassify    = ACT_NONE
+
+===== Upgrade Upgrade_UkrF16Approval   [UkraineUpgrade.ini]
+  Upgrade Upgrade_UkrF16Approval
+  DisplayName        = UPGRADE:UkrF16Approval
+  Type               = PLAYER
+  BuildTime          = 600.0
+  BuildCost          = 500
+  ButtonImage        = ukr_sci_air      ; placeholder, B-07 renders the F-16 subject
+  ResearchSound      = NoSound
+  AcademyClassify    = ACT_NONE
+
+===== Upgrade Upgrade_UkrHimarsDelivery   [UkraineUpgrade.ini]
+  Upgrade Upgrade_UkrHimarsDelivery
+  DisplayName        = UPGRADE:UkrHimarsDelivery
+  Type               = PLAYER
+  BuildTime          = 600.0
+  BuildCost          = 250
+  ButtonImage        = ukr_sci_himars
+  ResearchSound      = NoSound
+  AcademyClassify    = ACT_NONE
+
+===== Upgrade Upgrade_UkrCompositeArmour   [UkraineUpgrade.ini]
+  Upgrade Upgrade_UkrCompositeArmour
+  DisplayName        = UPGRADE:UkrCompositeArmour
+  Type               = PLAYER
+  BuildTime          = 60.0
+  BuildCost          = 2000
+  ButtonImage        = ukr_upg_armour
+  ResearchSound      = NoSound
+  AcademyClassify    = ACT_NONE
+
+===== Upgrade Upgrade_UkrStarlinkUplink   [UkraineUpgrade.ini]
+  Upgrade Upgrade_UkrStarlinkUplink
+  DisplayName        = UPGRADE:UkrStarlinkUplink
+  Type               = PLAYER
+  BuildTime          = 60.0
+  BuildCost          = 1500
+  ButtonImage        = ukr_sci_recon
+  ResearchSound      = NoSound
+  AcademyClassify    = ACT_NONE
+
+===== Rank 1   [Rank.ini]
+  Rank 1
+  RankName                      = INI:RankLevel1
+  SkillPointsNeeded             = 0
+  SciencesGranted               = SCIENCE_Rank1
+  SciencePurchasePointsGranted  = 1
+
+===== Rank 2   [Rank.ini]
+  Rank 2
+  RankName                      = INI:RankLevel2
+  SkillPointsNeeded             = 800
+  SciencesGranted               = SCIENCE_Rank2
+  SciencePurchasePointsGranted  = 1
+
+===== Rank 3   [Rank.ini]
+  Rank 3
+  RankName                      = INI:RankLevel3
+  SkillPointsNeeded             = 1500
+  SciencesGranted               = SCIENCE_Rank3
+  SciencePurchasePointsGranted  = 1
+
+===== Rank 4   [Rank.ini]
+  Rank 4
+  RankName                      = INI:RankLevel4
+  SkillPointsNeeded             = 2500
+  SciencesGranted               = SCIENCE_Rank4
+  SciencePurchasePointsGranted  = 1
+
+===== Rank 5   [Rank.ini]
+  Rank 5
+  RankName                      = INI:RankLevel5
+  SkillPointsNeeded             = 5000
+  SciencesGranted               = SCIENCE_Rank5
+  SciencePurchasePointsGranted  = 3
+

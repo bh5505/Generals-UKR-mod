@@ -1,0 +1,344 @@
+﻿
+file             line name                                             sounds                                          
+----             ---- ----                                             ------                                          
+SoundEffects.ini    8 GenericTankMoveLoop                              vgenlo2a vgenlo2b vgenlo2c                      
+SoundEffects.ini   48 F15MoveLoop                                      vb52lo2a vb52lo2b vb52lo2c                      
+SoundEffects.ini  103 BuildingDestroy                                  bgendiea bgendieb bgendiec bgendied bgendiee ...
+SoundEffects.ini  114 BuildingDamage                                   gbuiim2a gbuiim2b gbuiim2c gbuiim2d gbuiim2e ...
+SoundEffects.ini  138 BuildingShatter                                  gexpglaa gexpglab                               
+SoundEffects.ini  339 PlaceBuilding                                    gconst1a                                        
+SoundEffects.ini  355 CarCrush                                         gcarcrua                                        
+SoundEffects.ini  367 TurretMoveLoop                                                                                   
+SoundEffects.ini  380 TurretMoveLoopLoud                                                                               
+SoundEffects.ini  393 CrushTree                                        gtreimpa gtreimpb gtreimpc gtreimpd             
+SoundEffects.ini  432 InfantryCrush                                    ginfcrua ginfcrub ginfcruc ginfcrud ginfcrue ...
+SoundEffects.ini  503 NapalmMissileMoveLoop                            iroclo2a iroclo2b iroclo2c                      
+SoundEffects.ini  595 GarrisonEnter                                    ggarenta ggarentb ggarentc                      
+SoundEffects.ini  605 GarrisonExit                                     ggarexia ggarexib ggarexic                      
+SoundEffects.ini  615 EnterPOWTruck                                    ggarenta                                        
+SoundEffects.ini  623 ExitPOWTruck                                     ggarexia                                        
+SoundEffects.ini  631 EnterPrison                                      ggarenta                                        
+SoundEffects.ini  639 ExitPrison                                       ggarexia                                        
+SoundEffects.ini  719 CrusaderTankMoveStart                            vcrustaa vcrustab vcrustac vcrustad             
+SoundEffects.ini  730 CrusaderTankMoveStartDamaged                     vv3lstaa vv3lstab vv3lstac                      
+SoundEffects.ini  752 MilitiaTankMoveStart                             vcrustaa vcrustab vcrustac vcrustad             
+SoundEffects.ini  763 MilitiaTankMoveStartDamaged                      vv3lstaa vv3lstab vv3lstac                      
+SoundEffects.ini  775 BattleDroneMoveStart                                                                             
+SoundEffects.ini  821 ScoutDroneMoveStart                              ;vsdrstaa vsdrstab vsdrstac vsdrstad            
+SoundEffects.ini  868 TomahawkMoveStart                                vtomstaa vtomstab vtomstac                      
+SoundEffects.ini  878 MedicMoveStart                                   vpristaa vpristab vpristac                      
+SoundEffects.ini  888 DozerUSAMoveStart                                vtrostaa vtrostab vtrostac vtrostad             
+SoundEffects.ini  899 NukeCannonMoveStart                              vnukstaa vnukstab vnukstac vnukstad             
+SoundEffects.ini  910 OverlordTankMoveStart                            vovestaa vovestab vovestac vovestad             
+SoundEffects.ini  922 InfernoCannonMoveStart                           vinfstaa vinfstab vinfstac vinfstad             
+SoundEffects.ini  933 DragonTankWeaponLoop                             vdralo2a vdralo2c vdralo2d ;vdralo2b            
+SoundEffects.ini  949 DragonTankMoveStart                              vdrastaa vdrastab vdrastac vdrastad             
+SoundEffects.ini  960 TroopCrawlerMoveStart                            vtrostaa vtrostab vtrostac vtrostad             
+SoundEffects.ini  971 ScudLauncherMoveStart                            vscustaa vscustab vscustac                      
+SoundEffects.ini  981 BattleMasterTankMoveStart                        vbatstaa vbatstab vbatstac vbatstad             
+SoundEffects.ini 1002 PaladinTankMoveStart                             vpalstaa vpalstab vpalstac vpalstad vpalstae ...
+SoundEffects.ini 1058 ScorpionTankMoveStart                            vscostaa vscostab vscostac vscostad vscostae    
+SoundEffects.ini 1069 MarauderTankMoveStart                            vmarstaa vmarstab vmarstac                      
+SoundEffects.ini 1149 RocketBuggyMoveStart                             vrocstaa vrocstab vrocstac                      
+SoundEffects.ini 1161 ToxinTractorMoveStart                            vtoxstaa vtoxstab vtoxstac                      
+SoundEffects.ini 1182 TechnicalWeaponLoop1                             vteclo1a vteclo1b vteclo1c vteclo1d             
+SoundEffects.ini 1192 TechnicalWeaponLoop2                             vteclo2a vteclo2b vteclo2c                      
+SoundEffects.ini 1202 TechnicalMoveStart                               vtecstaa vtecstab vtecstac                      
+SoundEffects.ini 1216 BombTruckMoveStart                               vbomstaa vbomstab vbomstac vbomstad vbomstae    
+SoundEffects.ini 1237 QuadCannonMoveStart                              vquastaa vquastab vquastac                      
+SoundEffects.ini 1247 SupplyTruckMoveStart                             vcarstaa vcarstab vcarstac                      
+SoundEffects.ini 1259 DozerChinaMoveStart                              vtrostaa vtrostab vtrostac vtrostad             
+SoundEffects.ini 1273 CommandCenterUSASelect                           bcmasela                                        
+SoundEffects.ini 1280 CommandCenterChinaSelect                         bcmcsela                                        
+SoundEffects.ini 1287 CommandCenterGLASelect                           bcmgsela                                        
+SoundEffects.ini 1336 SupplyCenterUSASelect                            bsuasela                                        
+SoundEffects.ini 1343 SupplyCenterChinaSelect                          bsucsela                                        
+SoundEffects.ini 1350 SupplyCenterGLASelect                            bsugsela                                        
+SoundEffects.ini 1392 StrategyCenterSelect                             bstrsela                                        
+SoundEffects.ini 1399 CINE_SatSound01Loop                              bstrsela                                        
+SoundEffects.ini 1414 StrategyCenter_BombardmentPlanUnpackSound                                                        
+SoundEffects.ini 1422 StrategyCenter_BombardmentPlanPackSound                                                          
+SoundEffects.ini 1430 StrategyCenter_SearchAndDestroyPlanUnpack                                                        
+SoundEffects.ini 1438 StrategyCenter_SearchAndDestroyPlanIdleLoop                                                      
+SoundEffects.ini 1448 StrategyCenter_SearchAndDestroyPlanPack                                                          
+SoundEffects.ini 1456 StrategyCenter_HoldTheLinePlanUnpack                                                             
+SoundEffects.ini 1464 StrategyCenter_HoldTheLinePlanPack                                                               
+SoundEffects.ini 1472 StrategyCenter_TurretMoveLoop                    vnuklo2a vnuklo2b                               
+SoundEffects.ini 1485 StrategyCenter_ArtilleryRound                    bstrweaa bstrweab                               
+SoundEffects.ini 1496 PropagandaCenterSelect                           bprosela                                        
+SoundEffects.ini 1504 SupplyDropZoneSelect                             bsupsela                                        
+SoundEffects.ini 1622 ComancheAmbientLoop                              vcomlo2a vcomlo2b vcomlo2c vcomlo2d             
+SoundEffects.ini 1637 ComancheDamagedLoop                              vcomlo4a vcomlo4b                               
+SoundEffects.ini 1648 ComancheDamagedLoopGlobal                        vcomlo4a vcomlo4b                               
+SoundEffects.ini 1752 BuildingToppleDelayMetal                         btopp01a                                        
+SoundEffects.ini 1763 BuildingToppleDelayStone                         btopp02a                                        
+SoundEffects.ini 1774 BuildingFallingMetal                             bfall01a                                        
+SoundEffects.ini 1787 BuildingFallingStone                             bfall02a                                        
+SoundEffects.ini 1800 BuildingDestroyStone                             bgendief                                        
+SoundEffects.ini 1823 BuildingCollapse1                                bcoll01a bcoll01b bcoll02a bcoll03a             
+SoundEffects.ini 1834 BuildingCollapse2                                bcoll02a bcoll03a                               
+SoundEffects.ini 1845 BuildingCollapse3                                bcoll03a                                        
+SoundEffects.ini 1855 CarDamagedMoveLoop                               gcardama gcardamb gcardamc gcardamd gcardame ...
+SoundEffects.ini 2045 BuildingImpactHeavy                              gbuiim2a gbuiim2b gbuiim2c gbuiim2d gbuiim2e ...
+SoundEffects.ini 2056 BuildingImpactLight                              gbuiim1a gbuiim1b gbuiim1c gbuiim1d gbuiim1e ...
+SoundEffects.ini 2082 ChinookAmbientLoop                               vchilo2a vchilo2b vchilo2c vchilo2d             
+SoundEffects.ini 2099 DamAmbientLoop                                   gdamlo1b gdamlo1c ;gdamlo1d                     
+SoundEffects.ini 2111 DamDamageLoop1                                   gdamlo2b gdamlo2c gdamlo2d                      
+SoundEffects.ini 2124 DamDamageLoop2                                   gdamlo3b gdamlo3c gdamlo3d                      
+SoundEffects.ini 2137 DamDamageLoop3                                   gdamlo5b gdamlo5c gdamlo5d                      
+SoundEffects.ini 2150 DamBreakWaveLoop                                 gdamlo4b gdamlo4c gdamlo4d gdamlo4e             
+SoundEffects.ini 2255 BuildingNeutronMissileOpen                       bneutrea                                        
+SoundEffects.ini 2263 BuildingNeutronMissileLaunch                     bneutlau                                        
+SoundEffects.ini 2271 BuildingNeutronMissileHiss                       bneutlo2a bneutlo2b bneutlo2c                   
+SoundEffects.ini 2307 GenericFireLargeLoop                             gfirlo1a gfirlo1b gfirlo1c gfirlo1d gfirlo1a ...
+SoundEffects.ini 2318 GenericFireMediumLoop                            gfirlo1a gfirlo1b gfirlo1c gfirlo1d gfirlo1a ...
+SoundEffects.ini 2381 StealthFighterAmbientLoop                        vstelo2a vstelo2b vstelo2c vstelo2d vstelo2e    
+SoundEffects.ini 2395 AuroraBomberAmbientLoop                          vaurlo2a vaurlo2b vaurlo2c                      
+SoundEffects.ini 2409 SpectreGunshipAmbientLoop                        vaurlo2a vaurlo2b vaurlo2c                      
+SoundEffects.ini 2423 SpectreGunshipAfterburnerLoop                    cjetf01a                                        
+SoundEffects.ini 2436 RaptorAmbientLoop                                vraplo2a vraplo2b vraplo2c                      
+SoundEffects.ini 2450 B52AmbientLoop                                   vb52lo2a vb52lo2b vb52lo2c                      
+SoundEffects.ini 2463 CINE_B52AmbientLoop                              vb52lo2a vb52lo2b vb52lo2c                      
+SoundEffects.ini 2476 C130AmbientLoop                                  v130lo2a v130lo2b                               
+SoundEffects.ini 2489 MigAmbientLoop                                   vmiglo2a vmiglo2b vmiglo2c                      
+SoundEffects.ini 2540 BattleshipAmbientLoop                            vbshlo2a vbshlo2b vbshlo2c                      
+SoundEffects.ini 2585 AmphibiousTransportMoveLoop                      vamplo2a vamplo2b vamplo2c                      
+SoundEffects.ini 2596 FerryMoveLoop                                    vamplo2a vamplo2b vamplo2c                      
+SoundEffects.ini 2607 HumveeMoveStart                                  vhumstaa vhumstab vhumstac vhumstad vhumstaa ...
+SoundEffects.ini 2631 POWTruckUSAMoveStart                             vpoastaa vpoastab vpoastac vpoastad             
+SoundEffects.ini 2728 AmbientInfantryCharge1                           ainfa01a ainfa01b ainfa01c ainfa01d ainfa01e    
+SoundEffects.ini 2741 AmbientCrowdAngryArabs1                          aangr01a aangr01b aangr01c aangr01d             
+SoundEffects.ini 2870 AngryMobAmbientLoop                              ianglo2a ianglo2b ianglo2c ianglo2d             
+SoundEffects.ini 2884 GattlingWeaponLoopLevel1                         bgatlo2a bgatlo2b                               
+SoundEffects.ini 2895 GattlingWeaponLoopLevel2                         bgatlo5a bgatlo5b                               
+SoundEffects.ini 2907 GattlingWeaponLoopLevel3                         bgatlo8a bgatlo8b                               
+SoundEffects.ini 2931 ToxinTractorWeaponLoop                           vtoxlo2a vtoxlo2b vtoxlo2c vtoxlo2d             
+SoundEffects.ini 2946 ConvoyTruckMoveStart                             vconstaa vconstab                               
+SoundEffects.ini 2958 ConvoyTruckMoveLoop                              ctrulo2a ctrulo2b ctrulo2c ctrulo2d             
+SoundEffects.ini 2989 RadarVanMoveStart                                vradstaa vradstab vradstac                      
+SoundEffects.ini 3001 CarMoveStart                                     vcarstaa vcarstab vcarstac                      
+SoundEffects.ini 3075 HackerWeaponLoop                                 ihaclo2a ihaclo2b ihaclo2c                      
+SoundEffects.ini 3195 GattlingTankMoveStart                            vgatstaa vgatstab vgatstac vgatstad             
+SoundEffects.ini 3254 A10ThunderboltAmbientLoop                        va10lo2a va10lo2b va10lo2c                      
+SoundEffects.ini 3316 PilotSoundEject                                  gejecta                                         
+SoundEffects.ini 3452 BridgeRepaired                                   gbrirepa                                        
+SoundEffects.ini 3487 ParticleUplinkCannon_PowerupSoundLoop            sparlo1b sparlo1c                               
+SoundEffects.ini 3500 ParticleUplinkCannon_UnpackToIdleSoundLoop       sparlo2b sparlo2c                               
+SoundEffects.ini 3512 ParticleUplinkCannon_FiringToPackSoundLoop       sparlo3b sparlo3c                               
+SoundEffects.ini 3525 ParticleUplinkCannon_GroundAnnihilationSoundLoop sparlo4b sparlo4c sparlo4d                      
+SoundEffects.ini 3546 TrainRunningLoop                                 gtralo2a gtralo2b gtralo2c                      
+SoundEffects.ini 3740 BlackLotusPrepLoop                               ihaclo2a ihaclo2b ihaclo2c                      
+SoundEffects.ini 3772 HackerPrepLoop                                   ihaclo2a ihaclo2b ihaclo2c                      
+SoundEffects.ini 3888 POWTruckEnter                                    vpowenta                                        
+SoundEffects.ini 3896 POWTruckExit                                     vpowexia                                        
+SoundEffects.ini 3904 HumveeEnter                                      vhumenta vhumentb vhumentc                      
+SoundEffects.ini 3912 HumveeExit                                       vhumexia vhumexib vhumexic                      
+SoundEffects.ini 4020 BuildingDisabled                                 gpowerdn                                        
+SoundEffects.ini 4030 BuildingEnabled                                  gpowerup                                        
+SoundEffects.ini 4039 PoliceCarSirenLoop                               vcoplo2a vcoplo2b                               
+SoundEffects.ini 4084 OverlordTankTurretMoveLoop                       vovelo2a vovelo2b                               
+SoundEffects.ini 4098 BuildingDie                                      gbuidiea gbuidieb gbuidiec gbuidied gbuidiee ...
+SoundEffects.ini 4109 BuildingDamagedStateLight                        gbuidama gbuidamb gbuidamc gbuidamd gbuidame ...
+SoundEffects.ini 4170 RepairSparks                                     ;gsparksa gsparksb needs to be revisited.       
+SoundEffects.ini 4256 NukeCannonTurretMoveLoop                         vnuklo2a vnuklo2b                               
+SoundEffects.ini 4269 SalvageUpgrade                                   gsalvage                                        
+SoundEffects.ini 4298 FireStormLoop                                    gstolo1a gstolo1b gstolo1c                      
+SoundEffects.ini 4322 BuildingDebris                                   gbuideba gbuidebb gbuidebc gbuidebd gbuidebe ...
+SoundEffects.ini 4406 CivPropPlaneAmbientLoop                          vprolo1a vprolo1b vprolo1c vprolo1d vprolo1e ...
+SoundEffects.ini 4431 CivIndustrialPlantAmbientLoop                    bindlo1a bindlo1b bindlo1c bindlo1d             
+SoundEffects.ini 4442 ChemBunkerDamagedAmbientLoop                     btoxlo1a btoxlo1b btoxlo1c btoxlo1d             
+SoundEffects.ini 4453 ToxicPoolAmbientLoop                             gtoxlo2a gtoxlo2b gtoxlo2c gtoxlo2d             
+SoundEffects.ini 4474 AnthraxPoolAmbientLoop                           gantlo2a gantlo2b gantlo2c gantlo2d             
+SoundEffects.ini 4498 RadiationPoolAmbientLoop                         gantlo2a gantlo2b gantlo2c gantlo2d             
+SoundEffects.ini 4521 HotelAmbientDiver                                auhodi1a auhodi1b                               
+SoundEffects.ini 4532 HotelAmbientSwimmerLoop                          auhosw1a auhosw1b auhosw1c auhosw1d auhosw1e    
+SoundEffects.ini 4541 HotelAmbientTennisLoop                           auhote1a auhote1b auhote1c auhote1d             
+SoundEffects.ini 4561 OilDerrickAmbientLoop                            boillo2a boillo2b boillo2c                      
+SoundEffects.ini 4575 FarmAmbientLoop                                  addfam1a addfam1b addfam1c addfam1d addfam1e    
+SoundEffects.ini 4602 DocksWallaLoop                                   addowl1a addowl1b addowl1c addowl1d addowl1e ...
+SoundEffects.ini 4641 IndustrialYardAmbientLoop                        auiyam1a auiyam1b auiyam1c auiyam1d             
+SoundEffects.ini 4653 ChinaNightClubLoop                               aunccl1a aunccl1b                               
+SoundEffects.ini 4792 Amb_DesertMarketWallaMusicLoop                   addmmu1a addmmu1b addmmu1c addmmu1d addmmu1e ...
+SoundEffects.ini 4803 Amb_DesertMarketWallaLoop                        addmwl1a addmwl1b addmwl1c addmwl1d addmwl1e ...
+SoundEffects.ini 4815 Amb_DesertMarketWallaWomenLoop                   addmwo1a addmwo1b addmwo1c addmwo1d addmwo1e ...
+SoundEffects.ini 4881 Amb_DesertNatureWindThinLoop                     addnwi1a addnwi1b addnwi1c addnwi1d             
+SoundEffects.ini 4894 Amb_DesertNatureWindTreesLoop                    addnwi2a addnwi2b addnwi2c addnwi2d addnwi2e ...
+SoundEffects.ini 4906 Amb_DesertNatureWindThickLoop                    addnwi3a addnwi3b addnwi3c addnwi3d addnwi3e    
+SoundEffects.ini 4973 Amb_DesertVillageDayMenLoop                      addvma1a addvma1b addvma1c addvma1d addvma1e ...
+SoundEffects.ini 5007 Amb_DesertVillageDayWallaLoop                    addvwl1a addvwl1b addvwl1c addvwl1d addvwl1f ...
+SoundEffects.ini 5020 Amb_DesertNatureNightInsectLoop                  adnnin1a adnnin1b adnnin1c                      
+SoundEffects.ini 5065 Amb_DesertVillageNightDrummerLoop                adnvdr1a adnvdr1b adnvdr1c                      
+SoundEffects.ini 5096 Amb_DesertVillageNightMenLoop                    adnvme1a adnvme1b adnvme1c adnvme1d adnvme1e ...
+SoundEffects.ini 5119 Amb_UrbanTrainStationAmbientLoop                 autsamba autsambb autsambc autsambd             
+SoundEffects.ini 5130 Amb_UrbanTrainStationAmbientLoop2                autsam2a autsam2b                               
+SoundEffects.ini 5142 Amb_UrbanBusStationAmbientLoop                   aubsam1a aubsam1b aubsam1c aubsam1d aubsam1e ...
+SoundEffects.ini 5219 Amb_UrbanParkAmbientLoop                         aupaam1a aupaam1b aupaam1c aupaam1d aupaam1e    
+SoundEffects.ini 5274 Amb_UrbanPoliceSirenLoop                         auposi1a                                        
+SoundEffects.ini 5286 Amb_UrbanCityAmbientLoop                         aurbci1a aurbci1a aurbci1b aurbci1b aurbci1c ...
+SoundEffects.ini 5298 Amb_UrbanCityAmbientLoop2                        aurbci2a aurbci2a aurbci2b aurbci2b             
+SoundEffects.ini 5320 Amb_UrbanDocksAmbientLoop                        audoam1a audoam1b audoam1c audoam1d audoam1e    
+SoundEffects.ini 5352 Amb_UrbanDocksMachineryLoop                      audoma1a audoma1b audoma1c audoma1a audoma1b ...
+SoundEffects.ini 5397 Amb_WinterNatureWindLoop                         awdnwi1a awdnwi1b awdnwi1c awdnwi1d             
+SoundEffects.ini 5433 Amb_UrbanIndustrialYardGeneratorLoop             auiyge1a auiyge1b auiyge1c                      
+SoundEffects.ini 5467 Amb_WaterRiverLoop                               ariver1a ariver1b ariver1c                      
+SoundEffects.ini 5480 Amb_WaterStreamLoop                              awatstra awatstrb awatstrc                      
+SoundEffects.ini 5548 Amb_TemperateMeadowAmbientLoop                   ameado1a ameado1b ameado1c                      
+SoundEffects.ini 5560 Amb_TemperateMarshAmbientLoop                    amarsh1a amarsh1b amarsh1c amarsh1d amarsh1e ...
+SoundEffects.ini 5572 Amb_DesertMarketWallaLoop2                       amarke1b amarke1c amarke1d amarke1e amarke1b ...
+SoundEffects.ini 5586 Amb_DesertMarketWallaLoop3                       amarke2a amarke2a amarke2b amarke2c amarke2c ...
+SoundEffects.ini 5600 Amb_DesertVillageDayWallaLoop2                   avill01a avill01b avill01c avill01d avill01e    
+SoundEffects.ini 5612 Amb_JungleDayDenseAmbientLoop                    ajddamba ajddambb ajddambc ajddambd ajddambe    
+SoundEffects.ini 5624 Amb_JungleDayDenseAmbientLoop2                   ajddam2a ajddam2b ajddam2c ajddam2d ajddam2e    
+SoundEffects.ini 5636 Amb_JungleDayDenseAmbientBirds                   ajddbira ajddbirb ajddbirc ajddbird             
+SoundEffects.ini 5647 Amb_JungleDaySparseAmbientLoop                   ajsdamba ajsdambb ajsdambc ajsdambd             
+SoundEffects.ini 5659 Amb_JungleDaySparseAmbientAnimal                 ajsdania ajsdanib ajsdanic ajsdbira             
+SoundEffects.ini 5671 Amb_JungleNightAmbientLoop                       ajsnamba ajsnambb ajsnambc ajsnambd ajsnambe ...
+SoundEffects.ini 5683 Amb_JungleNightAmbientLoop2                      ajsnam2a ajsnam2b ajsnam2c ajsnam2d             
+SoundEffects.ini 5696 Amb_MountainNatureAmbientLoop                    amndamba amndambb amndambc amndambd amndambe    
+SoundEffects.ini 5737 Amb_TemperateForestBirdsLoop                     atfnbi1a atfnbi1b atfnbi1c atfnbi1d atfnbi1e ...
+SoundEffects.ini 5760 Amb_TemperateForestTreesLoop                     atfwtre1a atfwtre1b atfwtre1c atfwtre1d         
+SoundEffects.ini 5783 Amb_TemperateMeadowBirdsLoop                     atmnbi1a atmnbi1b atmnbi1c atmnbi1d atmnbi1e ...
+SoundEffects.ini 5796 Amb_TemperateMeadowBirdsLoop2                    atmnbi2a atmnbi2b atmnbi2c atmnbi2d atmnbi2e ...
+SoundEffects.ini 5820 Amb_UrbanChinaCourtyardLoop                      auccamba auccambb auccambc auccambd             
+SoundEffects.ini 5855 Amb_UrbanChinaCourtyardWallaLoop                 auccwala auccwalb auccwalc                      
+SoundEffects.ini 5867 Amb_WaterFountainLoop                            awatfo1a awatfo1b awatfo1c awatfo1d             
+SoundEffects.ini 5879 Amb_WaterLakeAmbientLoop                         awatla1a awatla1b awatla1c awatla1d awatla1e    
+SoundEffects.ini 5891 Amb_WaterLakeLappingLoop                         awatla2a awatla2b awatla2c awatla2d awatla2e ...
+SoundEffects.ini 5914 Amb_TemperateTownDayAmbientLoop                  attdamba attdambb attdambc attdambd attdambe ...
+SoundEffects.ini 5960 AmbientWavesLake                                 awavlaka awavlakb awavlakc awavlakd awavlake    
+SoundEffects.ini 5975 AmbientWavesOcean1                               awocwava awocwavb awocwavc awocwavd             
+SoundEffects.ini 5988 AmbientRiver                                     ariver1a ariver1b ariver1c                      
+SoundEffects.ini 6001 AmbientWindCold                                  awind3a awind3b                                 
+SoundEffects.ini 6015 AmbientWindMountain                              awind2a awind2b awind2c                         
+SoundEffects.ini 6029 AmbientDogBarking                                adog01a adog01b adog01c                         
+SoundEffects.ini 6041 AmbientNightOwl                                  aowl01a aowl01b aowl01c aowl01d aowl01e  aowl01f
+SoundEffects.ini 6053 AmbientWindDesert                                awind1a awind1b awind1c                         
+SoundEffects.ini 6065 AmbientMeadow                                    ameado1a ameado1b ameado1c                      
+SoundEffects.ini 6078 AmbientMarsh                                     amarsh1a amarsh1b amarsh1c amarsh1d amarsh1e ...
+SoundEffects.ini 6091 AmbientArabMarket1                               amarke1a amarke1b amarke1c amarke1d amarke1e    
+SoundEffects.ini 6106 AmbientArabMarket2                               amarke2a amarke2a amarke2b amarke2c amarke2c ...
+SoundEffects.ini 6121 AmbientArabMarket3                               amarke3a amarke3b amarke3c amarke3d amarke3e    
+SoundEffects.ini 6136 AmbientVillage1                                  avill01a avill01b avill01c avill01d avill01e    
+SoundEffects.ini 6149 AmbientGLABase                                   aglab01a aglab01b aglab01c aglab01d aglab01e    
+SoundEffects.ini 6168 Cin_ParadeAmbientLoop                            cparamba cparambb cparambc                      
+SoundEffects.ini 6179 Cin_ParadeMarchingLoop                           cparmara cparmarb cparmarc cparmard             
+SoundEffects.ini 6229 Cin_ParadePanicFemaleLoop                        cparpa1a cparpa1b cparpa1c cparpa1d cparpa1e    
+SoundEffects.ini 6240 Cin_ParadeCrowdLoop                              cparcr2a cparcr2b cparcr2c                      
+SoundEffects.ini 6255 Cin_NukeAftermathAmbientFX                       caftefxa caftefxb caftefxc caftefxd caftefxe    
+SoundEffects.ini 6268 Cin_NukeAftermathAmbientLoop                     caftlo2a caftlo2b caftlo2c                      
+SoundEffects.ini 6300 LoadScreenAmbient                                ;uloalo2a uloalo2b uloalo2d ;uloalo2c           
+SoundEffects.ini 6321 Cin_ScudStormLaunchAlertLoop                     cscudala                                        
+SoundEffects.ini 6413 Cin_NukeTruckMoveStart                           ctrustaa                                        
+SoundEffects.ini 6424 NukeTruckMoveLoop                                ctr2lo2a ctr2lo2b                               
+SoundEffects.ini 6499 Cin_BaikonurRocketAmbientLoop                    croclo2a croclo2b croclo2c croclo2d             
+SoundEffects.ini 6510 Cin_BaikonurRocketPadHissLoop                    bneutlo2a bneutlo2b bneutlo2c                   
+SoundEffects.ini 6575 Cin_AngryMobAmbientLoop                          ianglo2a ianglo2b ianglo2c ianglo2d             
+SoundEffects.ini 6596 BaikonurTruckMoveLoop                            ctrulo2a ctrulo2b ctrulo2c ctrulo2d             
+SoundEffects.ini 6608 Cin_TankAmbientLoop                              ctanlo2a ctanlo2b                               
+SoundEffects.ini 6690 Cin_DirtRollingLoop                              cdirlo2a cdirlo2b cdirlo2c                      
+SoundEffects.ini 6706 EmergencyRepairActivate                          srepaira                                        
+SoundEffects.ini 6723 UnderConstructionLoop                            gconlo2a gconlo2b gconlo2c gconlo2d gconlo2e ...
+SoundEffects.ini 6747 Cin_TrainRunningLoop                             gtralo2a gtralo2b gtralo2c                      
+SoundEffects.ini 6762 CombatBikeMoveStart                              vsnostaa vsnostab vsnostac vsnostad             
+SoundEffects.ini 6774 HelixAmbientLoop                                 vhello2a vhello2b vhello2c vhello2d             
+SoundEffects.ini 6818 AvalancheRumbleLoop                              cavrlo2a cavrlo2b cavrlo2c                      
+SoundEffects.ini 6831 AvalancheTextureLoop                             cavtlo2a cavtlo2b cavtlo2c cavtlo2d cavtlo2e ...
+SoundEffects.ini 6893 Cin_CombatCycleMainLoop                          ccyclo2a ccyclo2b ccyclo2c ccyclo2d ccyclo2e    
+SoundEffects.ini 6906 Cin_CombatCycleRumbleLoop                        ccyrlo2a ccyrlo2b ccyrlo2c ccyrlo2d             
+SoundEffects.ini 6920 Cin_CombatCycleByLoop                            ccyblo2a ccyblo2b ccyblo2c ccyblo2d             
+SoundEffects.ini 6966 Cin_CombatCycleLeadLoop                          ccyclo5a ccyclo5b ccyclo5c ccyclo5d             
+SoundEffects.ini 7012 B3BomberAmbientLoop                              vb3blo2a vb3blo2b vb3blo2c                      
+SoundEffects.ini 7034 Cin_JetCenterStereoLoop                          cjetlo2a cjetlo2b cjetlo2c cjetlo2d             
+SoundEffects.ini 7094 FakeBuildingSelect                               bfaksela                                        
+SoundEffects.ini 7108 InternetCenterSelect                             bintsela                                        
+SoundEffects.ini 7115 BattleBusMoveStart                               vbusstaa vbusstab vbusstac vbusstad vbusstae    
+SoundEffects.ini 7126 MicrowaveTankMoveStart                           vmicstaa vmicstab vmicstac vmicstad             
+SoundEffects.ini 7235 Cin_BigRigAmbientLoop                            criglo2a criglo2b                               
+SoundEffects.ini 7246 Cin_HumveeAmbientLoop                            chumlo2a chumlo2b chumlo2c                      
+SoundEffects.ini 7257 Cin_TechnicalAmbientLoop                         cteclo2a cteclo2b cteclo2c                      
+SoundEffects.ini 7335 RainStereoLoop                                   grailo2a grailo2b grailo2c grailo2d             
+SoundEffects.ini 7365 Cin_CruiseMissileAmbientLoop                     ccrulo2a ccrulo2b ccrulo2c                      
+SoundEffects.ini 7424 Cin_C130AmbientLoop                              v130lo2a v130lo2b                               
+SoundEffects.ini 7438 Cin_SquadronStereoLoop                           csqulo2a csqulo2b csqulo2c csqulo2d             
+SoundEffects.ini 7449 Cin_SquadronFlakStereoLoop                       cflalo2a cflalo2b cflalo2c cflalo2d cflalo2e    
+SoundEffects.ini 7526 SentryDroneMoveStart                             vsenstaa vsenstab vsenstac vsenstad             
+SoundEffects.ini 7589 MicrowaveWeaponLoop                              vmiclo2a vmiclo2b vmiclo2c vmiclo2d             
+SoundEffects.ini 7602 FrequencyJammerWeaponLoop                        vfrelo2a vfrelo2b vfrelo2c vfrelo2d             
+SoundEffects.ini 7615 AvengerPaintWeaponLoop                           vavelo2a vavelo2b                               
+SoundEffects.ini 7651 SabotageBuilding                                 isabotab                                        
+SoundEffects.ini 7663 SabotageBuildingPower                            isabotab                                        
+SoundEffects.ini 7682 HelixDamagedLoop                                 vhello5a vhello5b vhello5c                      
+SoundEffects.ini 7703 BuildingPropagandaGLA                            bproglaa bproglab bproglac bproglad bproglae ...
+Voice.ini          60 RangerVoiceClearBuilding                         irancla iranclb iranclc irancl                  
+Voice.ini         124 RangerVoiceBuildingStolen                        iranbsa iranbsb iranbsc                         
+Voice.ini         271 CrusaderTankVoiceCrush                           vcrucra vcrucrb vcrucrc                         
+Voice.ini         324 TomahawkVoiceCrush                               vtomcra vtomcrb vtomcrc                         
+Voice.ini         598 ChinookVoiceSupply                               vchispa vchispb vchispc                         
+Voice.ini         770 AmbulanceVoiceCrush                              vambcra vambcrb vambcrc                         
+Voice.ini         825 HumveeVoiceCrush                                 vhumcra vhumcrb vhumcrc vhumcrd                 
+Voice.ini         994 DozerUSAVoiceCrush                               vdoucra vdoucrb vdoucrc                         
+Voice.ini        1002 DozerUSAVoiceBuild                               vdoubua vdoubub vdoubuc vdoubud vdoubue         
+Voice.ini        1009 DozerUSAVoiceBuildNot                            vdounoa vdounob vdounoc vdounod                 
+Voice.ini        1016 DozerUSAVoiceRepair                              vdourea vdoureb vdourec vdoured vdouree         
+Voice.ini        1023 DozerUSAVoiceBuildComplete                       vdoucoa vdoucob vdoucoc                         
+Voice.ini        1033 DozerUSAVoiceClearMine                           vdoucla vdouclb vdouclc vdoucld vdoucle         
+Voice.ini        1072 PaladinTankVoiceCrush                            vpalcra vpalcrb vpalcrc                         
+Voice.ini        1250 PilotVoiceEnter                                  ipilena ipilenb ipilenc ipilend ipilene         
+Voice.ini        1257 PilotVoiceEject                                  ipileja                                         
+Voice.ini        1330 POWTruckUSAVoiceCrush                            vpoucra vpoucrb vpoucrc                         
+Voice.ini        1460 RedGuardVoiceBuildingStolen                      iredbsa iredbsb iredbsc                         
+Voice.ini        1618 BattleMasterTankVoiceCrush                       vbatcra vbatcrb vbatcrc                         
+Voice.ini        1658 InfernoCannonVoiceCrush                          vinfcra vinfcrb vinfcrc                         
+Voice.ini        1785 DragonTankVoiceCrush                             vdramoa vdramob vdramoc vdramod vdramoe         
+Voice.ini        1943 TroopCrawlerVoiceCrush                           vtrocra vtrocrb vtrocrc                         
+Voice.ini        2007 OverlordTankVoiceCrush                           vovecra vovecrb vovecrc                         
+Voice.ini        2101 GattlingTankVoiceCrush                           vgatcra vgatcrb vgatcrc                         
+Voice.ini        2156 BlackLotusVoiceModeBuilding                      iblamba iblambb iblambc                         
+Voice.ini        2164 CINE_U03_BlackLotusVoiceModeBuilding             iblambc iblambc iblambc                         
+Voice.ini        2172 BlackLotusVoiceHackBuilding                      iblahaa iblahab iblahac iblahad iblahae iblahaf 
+Voice.ini        2258 SupplyTruckVoiceSelect                           vsupsea vsupseb vsupsec vsupsed vsupsee         
+Voice.ini        2265 SupplyTruckVoiceCreate                           vsupsef                                         
+Voice.ini        2274 SupplyTruckVoiceMove                             vsupmoa vsupmob vsupmoc vsupmod vsupmoe         
+Voice.ini        2281 SupplyTruckVoiceSupply                           vsupspa vsupspb vsupspc vsupspd vsupspe         
+Voice.ini        2288 SupplyTruckVoiceSuppliesDepleted                 vsupsda vsupsdb vsupsdc vsupsdd                 
+Voice.ini        2298 SupplyTruckVoiceCrush                            vsupcra vsupcrb vsupcrc                         
+Voice.ini        2331 DozerChinaVoiceBuild                             vdocbua vdocbub vdocbuc vdocbud vdocbuf ;vdocbue
+Voice.ini        2338 DozerChinaVoiceBuildNot                          vdocnoa vdocnob vdocnoc vdocnod                 
+Voice.ini        2345 DozerChinaVoiceBuildComplete                     vdoccoa vdoccob vdoccoc vdoccod                 
+Voice.ini        2354 DozerChinaVoiceRepair                            vdocrea vdocreb vdocrec vdocred                 
+Voice.ini        2361 DozerChinaVoiceCrush                             vdoccra vdoccrb vdoccrc vdoccrd                 
+Voice.ini        2368 DozerChinaVoiceClearMine                         vdoccla vdocclb vdocdlc vdoccld                 
+Voice.ini        2421 NukeCannonVoiceCrush                             vnukmoc vnukmoe                                 
+Voice.ini        2475 POWTruckChinaVoiceCrush                          vpoccra vpoccrb vpoccrc                         
+Voice.ini        2576 RebelVoiceBuildingStolen                         irebbsa irebbsb irebbsc                         
+Voice.ini        2683 TerroristVoiceEnter                              itermoa itermob itermoc itermoe itermof itermog 
+Voice.ini        2690 TerroristVoiceEnterHostile                       itera2a itera2b itera2c itera2d itera2e         
+Voice.ini        2801 ScorpionTankVoiceUpgradeJunkRepair               vscou3                                          
+Voice.ini        2808 ScorpionTankVoiceCrush                           vscocra vscocrb vscocrc                         
+Voice.ini        2863 RocketBuggyVoiceCrush                            vroccra vroccrb vroccrc                         
+Voice.ini        2897 RadarVanVoiceCrush                               vradcra vradcrb                                 
+Voice.ini        2967 ToxinTractorVoiceCrush                           vtoxcra vtoxcrb vtoxcrc                         
+Voice.ini        3007 TechnicalVoiceSalvage                            vtecsaa vtecsab vtecsac vtecsad vtecsae vtecatb 
+Voice.ini        3022 TechnicalVoiceCrush                              vtecmoa vtecmob vtecmoc vtecmod vtecmoe         
+Voice.ini        3159 QuadCannonVoiceSalvage                           vquasaa vquasab vquasac                         
+Voice.ini        3166 QuadCannonVoiceCrush                             vquaacra vquacrb vquacrc vquacrd                
+Voice.ini        3215 WorkerVoiceBuild                                 iworbua iworbub iworbuc iworbud iworbue iworb...
+Voice.ini        3222 WorkerVoiceBuildNot                              iwornoa iwornob iwornoc                         
+Voice.ini        3229 WorkerVoiceBuildComplete                         iworcoa iworcob iworcoc iworcod                 
+Voice.ini        3247 WorkerVoiceRepair                                iworre iworreb iworrec iworred iworree iworref  
+Voice.ini        3261 WorkerVoiceClearMine                             iworcla iworclb iworclc iworcld iworcle iworc...
+Voice.ini        3268 WorkerVoiceSupply                                iworspa iworspb iworspc iworspd                 
+Voice.ini        3357 HijackerVoiceEnter                               ihijmoa ihijmob ihijmoc ihijmod ihijmoe         
+Voice.ini        3364 HijackerVoiceEnterHostile                        ihijata ihijatb ihijatc ihijatd ihijate         
+Voice.ini        3535 ScudLauncherVoiceCrush                           vscucra vscucrb vscucrc                         
+Voice.ini        3575 MarauderTankVoiceSalvage                         vmarsaa vmarsab vmarsac                         
+Voice.ini        3583 MarauderTankVoiceCrush                           vmarcra vmarcrb vmarcrc                         
+Voice.ini        3631 POWTruckGLAVoiceCrush                            vpogcra vpogcrb vpogcrc                         
+Voice.ini        3812 StrategyCenter_HoldTheLineAnnouncement           bholdthe                                        
+Voice.ini        3822 StrategyCenter_BombardmentPlanAnnouncement       bbombard                                        
+Voice.ini        3832 StrategyCenter_SearchAndDestroyAnnouncement      bsearcha                                        
+Voice.ini        4138 MisGLA03RebelCapturedBuilding                    irebcoa                                         
+Voice.ini        5121 ChinookVoiceUpgradeSupplyLines                   vchiu1c ;vchiu1a vchiu1b                        
+Voice.ini        5401 SuperHackerVoiceHackBuilding                     ihasata ihasatb ihasatc                         
+
+

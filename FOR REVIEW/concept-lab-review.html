@@ -1,0 +1,1537 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UkraineMod â€” FOR REVIEW</title>
+<style>
+  :root { --blue:#005BBB; --yellow:#FFD500; --ink:#12161c; --muted:#6b7684; --line:#e2e6ea; --bg:#f6f8fa; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:16px/1.55 -apple-system,"Segoe UI",Roboto,sans-serif; color:var(--ink); background:var(--bg); }
+  header { background:linear-gradient(180deg,#0b1a2b,#132b46); color:#fff; padding:26px 32px 20px; border-bottom:4px solid var(--yellow); }
+  header h1 { margin:0 0 6px; font-size:25px; }
+  header p { margin:0; color:#b9c6d6; font-size:14.5px; max-width:920px; }
+  .flag { display:inline-block; width:34px; height:22px; vertical-align:-3px; margin-right:10px; border:1px solid #ffffff33;
+          background:linear-gradient(180deg,var(--blue) 50%,var(--yellow) 50%); }
+  main { max-width:1080px; margin:0 auto; padding:22px 20px 90px; }
+  .tabs { display:flex; gap:8px; margin:0 0 18px; flex-wrap:wrap; }
+  .tab { font:inherit; font-size:14.5px; padding:9px 16px; border-radius:10px; border:1px solid var(--line); background:#fff; cursor:pointer; }
+  .tab.on { background:var(--blue); color:#fff; border-color:var(--blue); }
+  .toolbar { display:flex; gap:10px; flex-wrap:wrap; align-items:center; margin:0 0 18px; }
+  .toolbar input { flex:1 1 240px; padding:9px 12px; border:1px solid var(--line); border-radius:9px; font-size:14.5px; background:#fff; }
+  .chip { font-size:12.5px; padding:6px 11px; border-radius:999px; background:#fff; border:1px solid var(--line); cursor:pointer; user-select:none; }
+  .chip.on { background:var(--blue); color:#fff; border-color:var(--blue); }
+  .card { background:#fff; border:1px solid var(--line); border-radius:14px; padding:20px 22px; margin:0 0 16px; box-shadow:0 1px 2px rgba(16,24,40,.04); }
+  .card h3 { margin:0 0 4px; font-size:19px; }
+  .card .area { font-size:12.5px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); margin-bottom:6px; }
+  .meta { display:flex; gap:8px; flex-wrap:wrap; margin:10px 0 14px; }
+  .tag { font-size:12px; padding:3px 9px; border-radius:999px; background:#eef3f8; color:#24486e; }
+  .tag.top { background:#fff4cc; color:#7a5c00; }
+  .tag.warn { background:#ffe8e8; color:#8d1d1d; }
+  .card p, .card li { font-size:15px; }
+  .card ul { margin:8px 0 8px 20px; padding:0; }
+  .card code { background:#f1f4f7; padding:1px 5px; border-radius:5px; font-size:13.5px; }
+  .card a { color:var(--blue); }
+  .decide { margin-top:16px; padding-top:14px; border-top:1px dashed var(--line); display:flex; gap:8px; flex-wrap:wrap; }
+  .decide button { font:inherit; font-size:14px; padding:8px 14px; border-radius:9px; border:1px solid var(--line); background:#fff; cursor:pointer; }
+  .decide button.yes { border-color:#0a7d3c; color:#0a7d3c; }
+  .decide button.no  { border-color:#a63636; color:#a63636; }
+  .decide button.maybe { border-color:#9a7b00; color:#7a5c00; }
+  .decide button.sel { color:#fff; }
+  .decide button.yes.sel { background:#0a7d3c; }
+  .decide button.no.sel { background:#a63636; }
+  .decide button.maybe.sel { background:#9a7b00; }
+  .export { position:fixed; bottom:18px; right:18px; z-index:9; background:var(--blue); color:#fff; border:none;
+            font:600 14px/1 inherit; padding:13px 18px; border-radius:12px; cursor:pointer; box-shadow:0 6px 20px rgba(0,91,187,.35); }
+  .empty { color:var(--muted); padding:28px; text-align:center; }
+</style>
+</head><body>
+<header>
+  <h1><span class="flag"></span>UkraineMod â€” FOR REVIEW</h1>
+  <p>Concept Lab crops 005 and 006, sourced from reporting on the war. Mark each Yes / Maybe / No, then Export and paste into chat. Nothing is built until you say yes.</p>
+</header>
+<main>
+  <div class="tabs">
+  <button class="tab on" onclick="showSet(this,'c5')">Crop 005 â€” 26 proposals</button>
+  <button class="tab" onclick="showSet(this,'c6')">Crop 006 â€” 21 new proposals (head-turn first)</button>
+</div>
+  <div class="toolbar">
+    <input id="q" placeholder="Filter by name, area, or keywordâ€¦" oninput="filterCards()">
+    <span class="chip on" data-f="all" onclick="setFilter(this)">All</span>
+    <span class="chip" data-f="top" onclick="setFilter(this)">Top 5</span>
+    <span class="chip" data-f="flagged" onclick="setFilter(this)">Needs your call</span>
+    <span class="chip" data-f="new" onclick="setFilter(this)">Undecided</span>
+  </div>
+  <div class='set' data-set='c5'><article class="card" data-top="1" data-flagged="0" data-search="1.1 tractor recovery ⭐ (top 5, #2)  - **what it is:** in the first days of the invasion, ukrainian farmers with farm tractors towed   away abandoned, bogged and broken-down russian armour. videos spread worldwide from feb 27–   mar 1, 2022 (a t-80 towed at slatyne, kharkiv oblast, by viktor kychuk and friends; voa   ukraine / cambridge *nationalities papers* 2024). it became a symbol of civic resistance:   the second war-themed postage stamp ukrposhta ever issued shows a tractor towing a tank   (free russian tank, not available in russia); 834,000 people voted in the stamp contest   (nationalities papers 2024). researchers treat it as civic activism, not slapstick: everyday   resistance communicated… violations of everyday life and its peaceful restoration. - **pitch:** the farmer's tractor pulls the war off the road. - **mechanic:** a cheap, slow civilian tractor unit built from the volunteer centre that can   re-task *disabled* enemy vehicles — mechanically the retail hijacker logic (steal vehicle,   driver-less capture) moved onto a tractor hull, restricted to low-health/crewless targets so   it can't snipe working armour. recovered vehicles arrive damaged-but-yours: salvage is civic. - **tag:** [medium] — hijacker module reuse is ini; needs a civilian-tractor model (a ukraine   land asset; no new rigging patterns required). - **taste:** high if framed as salvage/civic agency (the economy of occupation is repurposed),   not benny hill. the meme did become slapstick online; the mod's version should be the stamp   version — deadpan, proud. tooltip should say what it is: farmers towing abandoned armour. ">
+  <div class="area"></div>
+  <h3>1.1 â€” Tractor Recovery ⭐ (Top 5, #2)</h3>
+  <div class="meta">
+    <span class="tag top">TOP 5</span>
+  </div>
+<ul>
+<li><strong>What it is:</strong> In the first days of the invasion, Ukrainian farmers with farm tractors towed</li>
+</ul>
+<p>away abandoned, bogged and broken-down Russian armour. Videos spread worldwide from Feb 27–</p>
+<p>Mar 1, 2022 (a T-80 towed at Slatyne, Kharkiv oblast, by Viktor Kychuk and friends; VOA</p>
+<p>Ukraine / Cambridge *Nationalities Papers* 2024). It became a symbol of civic resistance:</p>
+<p>the second war-themed postage stamp Ukrposhta ever issued shows a tractor towing a tank</p>
+<p>(&quot;Free Russian tank, not available in Russia&quot;); 834,000 people voted in the stamp contest</p>
+<p>(Nationalities Papers 2024). Researchers treat it as civic activism, not slapstick: &quot;everyday</p>
+<p>resistance communicated… violations of everyday life and its peaceful restoration.&quot;</p>
+<ul>
+<li><strong>Pitch:</strong> &quot;The farmer&#39;s tractor pulls the war off the road.&quot;</li>
+<li><strong>Mechanic:</strong> A cheap, slow civilian tractor unit built from the Volunteer Centre that can</li>
+</ul>
+<p>re-task *disabled* enemy vehicles — mechanically the retail Hijacker logic (steal vehicle,</p>
+<p>driver-less capture) moved onto a tractor hull, restricted to low-health/crewless targets so</p>
+<p>it can&#39;t snipe working armour. Recovered vehicles arrive damaged-but-yours: salvage is civic.</p>
+<ul>
+<li><strong>Tag:</strong> [MEDIUM] — hijacker module reuse is INI; needs a civilian-tractor model (a Ukraine</li>
+</ul>
+<p>land asset; no new rigging patterns required).</p>
+<ul>
+<li><strong>Taste:</strong> HIGH if framed as salvage/civic agency (&quot;the economy of occupation is repurposed&quot;),</li>
+</ul>
+<p>not Benny Hill. The meme did become slapstick online; the mod&#39;s version should be the stamp</p>
+<p>version — deadpan, proud. Tooltip should say what it is: farmers towing abandoned armour.</p>
+  <div class="decide" data-id="ukrmod-review-005-1.1">
+    <button class="yes"   onclick="mark(this,'yes')">Yes â€” build it</button>
+    <button class="maybe" onclick="mark(this,'maybe')">Maybe</button>
+    <button class="no"    onclick="mark(this,'no')">No</button>
+  </div>
+</article>
+<article class="card" data-top="1" data-flagged="0" data-search="1.2 the iron people — rail lifeline ⭐ (top 5 adjacent)  - **what it is:** ukrzaliznytsia kept running under shellfire: 190,000 people/day evacuated at   the march 2022 peak, ~3.5 million by train overall, headlights off at night, tracks repaired   in a few hours, even bridges in a week (ceo kamyshin, telegraph 2022-04-11; nyt magazine   2022-11-15; cna). rail workers — *zaliznychnyky*, iron people — died doing it; ~300 killed   per adventure.com 2022. ukrainian *zalizna* = iron, connoting resilience. - **pitch:** the iron road: if the trains run, ukraine holds. - **mechanic:** rail lifeline — a small rail head structure (or volunteer centre upgrade)   cloned from the retail usa supply drop zone income module: a steady, modest supply tick   framed as civilian logistics keeping the front fed. it is the supply-line *civilian* answer   to the existing military delivery timers (f-16/himars). - **tag:** [easy: ini-only] — supply-drop income behavior is a retail clone. - **taste:** high — it honours killed railway workers as a working system, not as martyrs   imagery. no wrecks, no gore, just the trains still run. ">
+  <div class="area"></div>
+  <h3>1.2 â€” The Iron People — rail lifeline ⭐ (Top 5 adjacent)</h3>
+  <div class="meta">
+    <span class="tag top">TOP 5</span>
+  </div>
+<ul>
+<li><strong>What it is:</strong> Ukrzaliznytsia kept running under shellfire: 190,000 people/day evacuated at</li>
+</ul>
+<p>the March 2022 peak, ~3.5 million by train overall, headlights off at night, tracks repaired</p>
+<p>&quot;in a few hours, even bridges in a week&quot; (CEO Kamyshin, Telegraph 2022-04-11; NYT Magazine</p>
+<p>2022-11-15; CNA). Rail workers — *zaliznychnyky*, &quot;iron people&quot; — died doing it; ~300 killed</p>
+<p>per Adventure.com 2022. Ukrainian *zalizna* = iron, connoting resilience.</p>
+<ul>
+<li><strong>Pitch:</strong> &quot;The iron road: if the trains run, Ukraine holds.&quot;</li>
+<li><strong>Mechanic:</strong> &quot;Rail Lifeline&quot; — a small Rail Head structure (or Volunteer Centre upgrade)</li>
+</ul>
+<p>cloned from the retail USA Supply Drop Zone income module: a steady, modest supply tick</p>
+<p>framed as civilian logistics keeping the front fed. It is the supply-line *civilian* answer</p>
+<p>to the existing military delivery timers (F-16/HIMARS).</p>
+<ul>
+<li><strong>Tag:</strong> [EASY: INI-only] — supply-drop income behavior is a retail clone.</li>
+<li><strong>Taste:</strong> HIGH — it honours killed railway workers as a working system, not as martyrs</li>
+</ul>
+<p>imagery. No wrecks, no gore, just &quot;the trains still run.&quot;</p>
+  <div class="decide" data-id="ukrmod-review-005-1.2">
+    <button class="yes"   onclick="mark(this,'yes')">Yes â€” build it</button>
+    <button class="maybe" onclick="mark(this,'maybe')">Maybe</button>
+    <button class="no"    onclick="mark(this,'no')">No</button>
+  </div>
+</article>
+<article class="card" data-top="0" data-flagged="0" data-search="1.3 nation in solidarity — the fundraising culture  - **what it is:** the prytula foundation's people's bayraktar fundraiser raised 600m uah   (~$20m) for four bayraktar tb2s in **three days**; schoolchildren sold cherries, cafes sold   bayraktar dishes, baykar then donated the drones free and redirected funds (iwpr 2022-09-08;   kyiv post 2023-12-05; cepa 2022). the money ultimately bought an iceye satellite. crowdfunding   of war needs is a genuine, documented ukrainian civic institution. - **pitch:** six hundred million hryvnias in three days — the front is crowdfunded. - **mechanic:** nation in solidarity volunteer centre upgrade: a one-time donation that   triggers a delayed bonus delivery — e.g. a free drone unit or a supply pulse arrives after a   timer (mirrors the real three-days-then-delivery arc). alternative: passive income bump. - **tag:** [easy: ini-only]. - **taste:** high — it celebrates real generosity. do not gamify individual donors; keep it   aggregate (the nation fundraised; the drone arrived). ">
+  <div class="area"></div>
+  <h3>1.3 â€” Nation in Solidarity — the fundraising culture</h3>
+  <div class="meta">
+  </div>
+<ul>
+<li><strong>What it is:</strong> The Prytula Foundation&#39;s &quot;People&#39;s Bayraktar&quot; fundraiser raised 600m UAH</li>
+</ul>
+<p>(~$20m) for four Bayraktar TB2s in <strong>three days</strong>; schoolchildren sold cherries, cafes sold</p>
+<p>&quot;Bayraktar&quot; dishes, Baykar then donated the drones free and redirected funds (IWPR 2022-09-08;</p>
+<p>Kyiv Post 2023-12-05; CEPA 2022). The money ultimately bought an ICEYE satellite. Crowdfunding</p>
+<p>of war needs is a genuine, documented Ukrainian civic institution.</p>
+<ul>
+<li><strong>Pitch:</strong> &quot;Six hundred million hryvnias in three days — the front is crowdfunded.&quot;</li>
+<li><strong>Mechanic:</strong> &quot;Nation in Solidarity&quot; Volunteer Centre upgrade: a one-time donation that</li>
+</ul>
+<p>triggers a delayed bonus delivery — e.g. a free drone unit or a supply pulse arrives after a</p>
+<p>timer (mirrors the real three-days-then-delivery arc). Alternative: passive income bump.</p>
+<ul>
+<li><strong>Tag:</strong> [EASY: INI-only].</li>
+<li><strong>Taste:</strong> HIGH — it celebrates real generosity. Do NOT gamify individual donors; keep it</li>
+</ul>
+<p>aggregate (&quot;the nation fundraised; the drone arrived&quot;).</p>
+  <div class="decide" data-id="ukrmod-review-005-1.3">
+    <button class="yes"   onclick="mark(this,'yes')">Yes â€” build it</button>
+    <button class="maybe" onclick="mark(this,'maybe')">Maybe</button>
+    <button class="no"    onclick="mark(this,'no')">No</button>
+  </div>
+</article>
+<article class="card" data-top="0" data-flagged="0" data-search="1.4 the underground — metro/tunnel network  - **what it is:** kyiv's metro stations served as air-raid shelters from the first hours   (kyiv metro ran as shelter + transit throughout 2022); the rail system even replaced the   metro across the dnipro when services stopped (cna 2022-04-01). underground life is the   civilian backdrop of the war. - **pitch:** the city goes underground; the army comes back up. - **mechanic:** re-theme the retail gla tunnel network as a ukrainian underground network:   infantry enter at one point, emerge at another. retail object clone with new art and names. - **tag:** [medium] — logic is a retail clone; needs texture/prop work to read as a metro   entrance, not a gla cave. - **taste:** high — dignified, real. avoid cliché bunker aesthetics; make it look like a   city entrance. ">
+  <div class="area"></div>
+  <h3>1.4 â€” The Underground — metro/tunnel network</h3>
+  <div class="meta">
+  </div>
+<ul>
+<li><strong>What it is:</strong> Kyiv&#39;s metro stations served as air-raid shelters from the first hours</li>
+</ul>
+<p>(Kyiv Metro ran as shelter + transit throughout 2022); the rail system even replaced the</p>
+<p>metro across the Dnipro when services stopped (CNA 2022-04-01). Underground life is the</p>
+<p>civilian backdrop of the war.</p>
+<ul>
+<li><strong>Pitch:</strong> &quot;The city goes underground; the army comes back up.&quot;</li>
+<li><strong>Mechanic:</strong> Re-theme the retail GLA Tunnel Network as a Ukrainian Underground Network:</li>
+</ul>
+<p>infantry enter at one point, emerge at another. Retail object clone with new art and names.</p>
+<ul>
+<li><strong>Tag:</strong> [MEDIUM] — logic is a retail clone; needs texture/prop work to read as a metro</li>
+</ul>
+<p>entrance, not a GLA cave.</p>
+<ul>
+<li><strong>Taste:</strong> HIGH — dignified, real. Avoid clich&#233; &quot;bunker&quot; aesthetics; make it look like a</li>
+</ul>
+<p>city entrance.</p>
+  <div class="decide" data-id="ukrmod-review-005-1.4">
+    <button class="yes"   onclick="mark(this,'yes')">Yes â€” build it</button>
+    <button class="maybe" onclick="mark(this,'maybe')">Maybe</button>
+    <button class="no"    onclick="mark(this,'no')">No</button>
+  </div>
+</article>
+<article class="card" data-top="0" data-flagged="0" data-search="1.5 grid repair crews  - **what it is:** power-grid repair teams work under fire — russia struck substations across   ukraine through nov 2026, and a fiber-optic fpv hit a ukrenergo van carrying six workers in   sumy on 9 nov 2026 (acled 2026-11-19). energy workers repair under drone threat as policy,   not accident. - **pitch:** they strike the grid; the crews keep the lights coming back. - **mechanic:** repair crews upgrade: structures and vehicles slowly self-repair when idle   (retail has per-object self-repair patterns; a base-wide slow regen module). it is the   offensive-complement to the user's winter coats (which addressed surviving the winter; this   addresses rebuilding after the strike). - **tag:** [easy: ini-only] if a simple auto-heal-when-idle module; verify against live object   field set before promising. - **taste:** high — honours real workers; grim without misery-porn.  --- ">
+  <div class="area"></div>
+  <h3>1.5 â€” Grid Repair Crews</h3>
+  <div class="meta">
+  </div>
+<ul>
+<li><strong>What it is:</strong> Power-grid repair teams work under fire — Russia struck substations across</li>
+</ul>
+<p>Ukraine through Nov 2026, and a fiber-optic FPV hit a Ukrenergo van carrying six workers in</p>
+<p>Sumy on 9 Nov 2026 (ACLED 2026-11-19). Energy workers repair under drone threat as policy,</p>
+<p>not accident.</p>
+<ul>
+<li><strong>Pitch:</strong> &quot;They strike the grid; the crews keep the lights coming back.&quot;</li>
+<li><strong>Mechanic:</strong> &quot;Repair Crews&quot; upgrade: structures and vehicles slowly self-repair when idle</li>
+</ul>
+<p>(retail has per-object self-repair patterns; a base-wide slow regen module). It is the</p>
+<p>offensive-complement to the user&#39;s Winter Coats (which addressed surviving the winter; this</p>
+<p>addresses rebuilding after the strike).</p>
+<ul>
+<li><strong>Tag:</strong> [EASY: INI-only] if a simple auto-heal-when-idle module; verify against live object</li>
+</ul>
+<p>field set before promising.</p>
+<ul>
+<li><strong>Taste:</strong> HIGH — honours real workers; grim without misery-porn.</li>
+</ul>
+<p>---</p>
+  <div class="decide" data-id="ukrmod-review-005-1.5">
+    <button class="yes"   onclick="mark(this,'yes')">Yes â€” build it</button>
+    <button class="maybe" onclick="mark(this,'maybe')">Maybe</button>
+    <button class="no"    onclick="mark(this,'no')">No</button>
+  </div>
+</article>
+<article class="card" data-top="1" data-flagged="0" data-search="2.1 operation spider's web ⭐ (top 5, #1)  - **what it is:** 1 june 2025: the sbu smuggled ~150 fpv drones and modular launch systems into   russia inside wooden cabins mounted on ordinary cargo trucks, driven by unwitting russian   drivers to the perimeter of five strategic air bases. remote-activated roofs opened; 117   drones flew out and struck 41 strategic bombers/aircraft (tu-95, tu-22m3, a-50) — by   ukrainian estimates a third of russia's strategic cruise-missile carriers; sbu damage   estimate $7bn (reuters 2025-06-01; bbc 2025-06-02; csis 2025-06-02; kyiv post 2025-08-13).   prepared in secret for ~18 months; all ukrainian personnel were out of russia before launch. - **pitch:** the strike that was eighteen months of patience and one wooden shed. - **mechanic:** a late-game one-shot special power: spider's web — a long-recharge, high-cost   timed power that launches a cloud of fpv strike drones onto any target on the map after a   delay. mechanically a cousin of the retail anthrax-bomb/gps-scrambler-style superweapons and   the mod's own f-16 delivery timer (same plumbing: specialpower + timer + ocl payload of the   existing fpv drone objects). this re-uses drones the mod already ships — no new combat objects. - **tag:** [easy: ini-only] given the f-16-timer precedent (timer + ocl are proven in-tree). - **taste:** high — it is asymmetric cunning as doctrine, and it is factual and recent. the   tooltip should say what it is: drones hidden in truck-borne cabins near the target. it must   not read as a joke about fooled drivers; frame the deception on the airbases, not the men. ">
+  <div class="area"></div>
+  <h3>2.1 â€” Operation Spider&#39;s Web ⭐ (Top 5, #1)</h3>
+  <div class="meta">
+    <span class="tag top">TOP 5</span>
+  </div>
+<ul>
+<li><strong>What it is:</strong> 1 June 2025: the SBU smuggled ~150 FPV drones and modular launch systems into</li>
+</ul>
+<p>Russia inside wooden cabins mounted on ordinary cargo trucks, driven by unwitting Russian</p>
+<p>drivers to the perimeter of five strategic air bases. Remote-activated roofs opened; 117</p>
+<p>drones flew out and struck 41 strategic bombers/aircraft (Tu-95, Tu-22M3, A-50) — by</p>
+<p>Ukrainian estimates a third of Russia&#39;s strategic cruise-missile carriers; SBU damage</p>
+<p>estimate $7bn (Reuters 2025-06-01; BBC 2025-06-02; CSIS 2025-06-02; Kyiv Post 2025-08-13).</p>
+<p>Prepared in secret for ~18 months; all Ukrainian personnel were out of Russia before launch.</p>
+<ul>
+<li><strong>Pitch:</strong> &quot;The strike that was eighteen months of patience and one wooden shed.&quot;</li>
+<li><strong>Mechanic:</strong> A late-game one-shot Special Power: &quot;Spider&#39;s Web&quot; — a long-recharge, high-cost</li>
+</ul>
+<p>timed power that launches a cloud of FPV strike drones onto any target on the map after a</p>
+<p>delay. Mechanically a cousin of the retail Anthrax-Bomb/GPS-scrambler-style superweapons and</p>
+<p>the mod&#39;s own F-16 delivery timer (same plumbing: SpecialPower + timer + OCL payload of the</p>
+<p>existing FPV drone objects). This re-uses drones the mod already ships — no new combat objects.</p>
+<ul>
+<li><strong>Tag:</strong> [EASY: INI-only] given the F-16-timer precedent (timer + OCL are proven in-tree).</li>
+<li><strong>Taste:</strong> HIGH — it is asymmetric cunning as doctrine, and it is factual and recent. The</li>
+</ul>
+<p>tooltip should say what it is: drones hidden in truck-borne cabins near the target. It must</p>
+<p>not read as a joke about fooled drivers; frame the deception on the airbases, not the men.</p>
+  <div class="decide" data-id="ukrmod-review-005-2.1">
+    <button class="yes"   onclick="mark(this,'yes')">Yes â€” build it</button>
+    <button class="maybe" onclick="mark(this,'maybe')">Maybe</button>
+    <button class="no"    onclick="mark(this,'no')">No</button>
+  </div>
+</article>
+<article class="card" data-top="0" data-flagged="0" data-search="2.2 fiber-optic guidance — the unjammable drone  - **what it is:** both sides now fly fpvs on 10 km fiber-optic spools because jamming can't   touch them; ukraine launched fiber-optic fpvs *from sea drones* against tuapse/novorossiysk   in oct 2025 (forbes 2025-10-06; csis 2025-09-16; kse institute 2025). it is the counter to   the ew race — six week learning cycle (rusi's reynolds, csis). - **pitch:** a thread of glass. no signal to jam. - **mechanic:** upgrade for the mod's existing fpv/drone strike powers: guidance upgrade that   makes drone strikes land true — e.g. removes scatter / guarantees accuracy on the target   point (a weapon-scatter or damage-modifier upgrade). honest honest-numbers tooltip like   b-09's winter coats rule: state the real delta. - **tag:** [easy: ini-only] if scoped to existing drone weapons' scatter values. - **taste:** high — engineering truth, no fantasy. ">
+  <div class="area"></div>
+  <h3>2.2 â€” Fiber-Optic Guidance — the unjammable drone</h3>
+  <div class="meta">
+  </div>
+<ul>
+<li><strong>What it is:</strong> Both sides now fly FPVs on 10 km fiber-optic spools because jamming can&#39;t</li>
+</ul>
+<p>touch them; Ukraine launched fiber-optic FPVs *from sea drones* against Tuapse/Novorossiysk</p>
+<p>in Oct 2025 (Forbes 2025-10-06; CSIS 2025-09-16; KSE Institute 2025). It is the counter to</p>
+<p>the EW race — &quot;six week learning cycle&quot; (RUSI&#39;s Reynolds, CSIS).</p>
+<ul>
+<li><strong>Pitch:</strong> &quot;A thread of glass. No signal to jam.&quot;</li>
+<li><strong>Mechanic:</strong> Upgrade for the mod&#39;s existing FPV/drone strike powers: guidance upgrade that</li>
+</ul>
+<p>makes drone strikes land true — e.g. removes scatter / guarantees accuracy on the target</p>
+<p>point (a weapon-scatter or damage-modifier upgrade). Honest honest-numbers tooltip like</p>
+<p>B-09&#39;s Winter Coats rule: state the real delta.</p>
+<ul>
+<li><strong>Tag:</strong> [EASY: INI-only] if scoped to existing drone weapons&#39; scatter values.</li>
+<li><strong>Taste:</strong> HIGH — engineering truth, no fantasy.</li>
+</ul>
+  <div class="decide" data-id="ukrmod-review-005-2.2">
+    <button class="yes"   onclick="mark(this,'yes')">Yes â€” build it</button>
+    <button class="maybe" onclick="mark(this,'maybe')">Maybe</button>
+    <button class="no"    onclick="mark(this,'no')">No</button>
+  </div>
+</article>
+<article class="card" data-top="0" data-flagged="0" data-search="2.3 night hunters — mobile fire groups  - **what it is:** ukraine's air defence against shahed-type drones at night runs on mobile   fire groups: volunteer crews in pickup trucks with heavy machine guns, hunting drones   between villages (widely reported through 2023–2026; the tactic is standard ukrainian   practice alongside the interceptor-drone shift). it is civilians' trucks, soldiers' guns. - **pitch:** the night sky is hunted by men in pickups. - **mechanic:** weaponsetupgrade on the existing technical (the mod's pickup-truck hull):   an aa heavy-machine-gun weapon set, unlocked by a cheap palace/volunteer-centre upgrade.   the technical keeps its normal set; the upgrade adds an air-target-capable weapon slot. - **tag:** [easy-medium] — weaponsetupgrade on the m142 precedent exists in-tree (upgrades-005   §anthrax removal documents the module pattern). - **taste:** high — volunteers and pickups is the war's texture. tooltip: night shift, coffee   thermos, tracer fire optional. ">
+  <div class="area"></div>
+  <h3>2.3 â€” Night Hunters — mobile fire groups</h3>
+  <div class="meta">
+  </div>
+<ul>
+<li><strong>What it is:</strong> Ukraine&#39;s air defence against Shahed-type drones at night runs on mobile</li>
+</ul>
+<p>fire groups: volunteer crews in pickup trucks with heavy machine guns, hunting drones</p>
+<p>between villages (widely reported through 2023–2026; the tactic is standard Ukrainian</p>
+<p>practice alongside the interceptor-drone shift). It is civilians&#39; trucks, soldiers&#39; guns.</p>
+<ul>
+<li><strong>Pitch:</strong> &quot;The night sky is hunted by men in pickups.&quot;</li>
+<li><strong>Mechanic:</strong> WeaponSetUpgrade on the existing Technical (the mod&#39;s pickup-truck hull):</li>
+</ul>
+<p>an AA heavy-machine-gun weapon set, unlocked by a cheap Palace/Volunteer-Centre upgrade.</p>
+<p>The Technical keeps its normal set; the upgrade adds an air-target-capable weapon slot.</p>
+<ul>
+<li><strong>Tag:</strong> [EASY-MEDIUM] — WeaponSetUpgrade on the M142 precedent exists in-tree (UPGRADES-005</li>
+</ul>
+<p>&#167;Anthrax removal documents the module pattern).</p>
+<ul>
+<li><strong>Taste:</strong> HIGH — volunteers and pickups is the war&#39;s texture. Tooltip: night shift, coffee</li>
+</ul>
+<p>thermos, tracer fire optional.</p>
+  <div class="decide" data-id="ukrmod-review-005-2.3">
+    <button class="yes"   onclick="mark(this,'yes')">Yes â€” build it</button>
+    <button class="maybe" onclick="mark(this,'maybe')">Maybe</button>
+    <button class="no"    onclick="mark(this,'no')">No</button>
+  </div>
+</article>
+<article class="card" data-top="0" data-flagged="0" data-search="2.4 magura — the sea drone ⭐ (strong candidate)  - **what it is:** ukrainian naval drones (magura v5/v7, gur group 13) wrecked the black sea   fleet's operations and, in may 2025, a magura shot down two russian su-30s with air-to-air   missiles — the first recorded shootdown of crewed fighters by an uncrewed surface vessel   (csis 2025-09-16; gur 2025-05-15). the flagship moskva itself was struck earlier in the war. - **pitch:** a speedboat with 650 kg of intent sank a fleet's nerve. - **mechanic:** two options for the user to pick:   (a) [medium] a buildable coastal unit usable on water maps (a fast, fragile, long-range   surface drone — no retail naval producer exists for gla-lineage factions, so this is the   honest cost);   (b) [easy: ini-only] a special power black sea strike — a one-shot long-recharge strike   on a shoreline/water target zone (timed ocl, same plumbing as 2.1). - **taste:** high — it is a genuine naval-warfare first, achieved by ukraine. (b) is the   safer implementable step; (a) needs a navalfactory decision the design owner hasn't made. ">
+  <div class="area"></div>
+  <h3>2.4 â€” Magura — the sea drone ⭐ (strong candidate)</h3>
+  <div class="meta">
+  </div>
+<ul>
+<li><strong>What it is:</strong> Ukrainian naval drones (Magura V5/V7, GUR Group 13) wrecked the Black Sea</li>
+</ul>
+<p>Fleet&#39;s operations and, in May 2025, a Magura shot down two Russian Su-30s with air-to-air</p>
+<p>missiles — the first recorded shootdown of crewed fighters by an uncrewed surface vessel</p>
+<p>(CSIS 2025-09-16; GUR 2025-05-15). The flagship Moskva itself was struck earlier in the war.</p>
+<ul>
+<li><strong>Pitch:</strong> &quot;A speedboat with 650 kg of intent sank a fleet&#39;s nerve.&quot;</li>
+<li><strong>Mechanic:</strong> Two options for the user to pick:</li>
+</ul>
+<p>(a) [MEDIUM] a buildable coastal unit usable on water maps (a fast, fragile, long-range</p>
+<p>surface drone — no retail naval producer exists for GLA-lineage factions, so this is the</p>
+<p>honest cost);</p>
+<p>(b) [EASY: INI-only] a Special Power &quot;Black Sea Strike&quot; — a one-shot long-recharge strike</p>
+<p>on a shoreline/water target zone (timed OCL, same plumbing as 2.1).</p>
+<ul>
+<li><strong>Taste:</strong> HIGH — it is a genuine naval-warfare first, achieved by Ukraine. (b) is the</li>
+</ul>
+<p>safer implementable step; (a) needs a navalfactory decision the design owner hasn&#39;t made.</p>
+  <div class="decide" data-id="ukrmod-review-005-2.4">
+    <button class="yes"   onclick="mark(this,'yes')">Yes â€” build it</button>
+    <button class="maybe" onclick="mark(this,'maybe')">Maybe</button>
+    <button class="no"    onclick="mark(this,'no')">No</button>
+  </div>
+</article>
+<article class="card" data-top="0" data-flagged="0" data-search="2.5 ew backpacks — the anti-drone rifle upgrade  - **what it is:** anti-drone rifles are now standard infantry kit: aim at a drone, press a   button, jam its control link (ukrainska pravda 2025-08-08, with the full ew-tactics   breakdown: dome antennas give 200–300 m domes, directional systems reach kilometres).   ukrainian firms (brave1 cluster) are moving to selective point jamming. - **pitch:** a rifle that fires silence. - **mechanic:** cheap infantry upgrade ew rifles: grant squads a limited anti-drone   defense — mechanically, an added weapon/behavior that lets infantry shoot down incoming   drone projectiles (anti-ballistic-weapon flag) within short range. if per-shot interception   proves non-trivial in ini, fallback: flat damage reduction vs the mod's drone weapons while   stationary (armor-set swap — the cope cages pattern). - **tag:** [easy-medium] — armor-swap fallback is proven ini. - **taste:** high — technology race as fact, not fantasy.  --- ">
+  <div class="area"></div>
+  <h3>2.5 â€” EW Backpacks — the anti-drone rifle upgrade</h3>
+  <div class="meta">
+  </div>
+<ul>
+<li><strong>What it is:</strong> Anti-drone rifles are now standard infantry kit: aim at a drone, press a</li>
+</ul>
+<p>button, jam its control link (Ukrainska Pravda 2025-08-08, with the full EW-tactics</p>
+<p>breakdown: dome antennas give 200–300 m domes, directional systems reach kilometres).</p>
+<p>Ukrainian firms (Brave1 cluster) are moving to selective &quot;point jamming.&quot;</p>
+<ul>
+<li><strong>Pitch:</strong> &quot;A rifle that fires silence.&quot;</li>
+<li><strong>Mechanic:</strong> Cheap infantry upgrade &quot;EW Rifles&quot;: grant squads a limited anti-drone</li>
+</ul>
+<p>defense — mechanically, an added weapon/behavior that lets infantry shoot down incoming</p>
+<p>drone projectiles (anti-ballistic-weapon flag) within short range. If per-shot interception</p>
+<p>proves non-trivial in INI, fallback: flat damage reduction vs the mod&#39;s drone weapons while</p>
+<p>stationary (armor-set swap — the Cope Cages pattern).</p>
+<ul>
+<li><strong>Tag:</strong> [EASY-MEDIUM] — armor-swap fallback is proven INI.</li>
+<li><strong>Taste:</strong> HIGH — technology race as fact, not fantasy.</li>
+</ul>
+<p>---</p>
+  <div class="decide" data-id="ukrmod-review-005-2.5">
+    <button class="yes"   onclick="mark(this,'yes')">Yes â€” build it</button>
+    <button class="maybe" onclick="mark(this,'maybe')">Maybe</button>
+    <button class="no"    onclick="mark(this,'no')">No</button>
+  </div>
+</article>
+<article class="card" data-top="1" data-flagged="0" data-search="3.1 verification cell — osint as a base mechanic ⭐ (top 5, #3)  - **what it is:** osint went mainstream because of this war: bellingcat's geolocation and   chronolocation methods, the eyes on russia project's 23,000+ verified incidents map,   satellite-imagery analysis (planet, sentinel, nasa firms) (centre for information resilience   2025-03-04; reuters institute 2023-02-21; bellingcat). almost every person in ukraine is   aware of osint after mh-17 (cir's chykolba). verification — checking before believing — is   the community's core discipline. - **pitch:** we verify. they assume. - **mechanic:** verification cell volunteer centre upgrade: the base gains a stealth-detect   radius (retail stealth-detector module on existing structures) — hidden enemy infiltrators,   spies and disguised units are exposed on approach. it is the defensive twin of the decoy   fleet: their satellites see our rubber tanks; our cell sees their liars. - **tag:** [easy: ini-only] — stealth detection is a retail module everywhere. - **taste:** high — it encodes the osint ethic (verify) without names or logos. ">
+  <div class="area"></div>
+  <h3>3.1 â€” Verification Cell — OSINT as a base mechanic ⭐ (Top 5, #3)</h3>
+  <div class="meta">
+    <span class="tag top">TOP 5</span>
+  </div>
+<ul>
+<li><strong>What it is:</strong> OSINT went mainstream because of this war: Bellingcat&#39;s geolocation and</li>
+</ul>
+<p>chronolocation methods, the Eyes on Russia project&#39;s 23,000+ verified incidents map,</p>
+<p>satellite-imagery analysis (Planet, Sentinel, NASA FIRMS) (Centre for Information Resilience</p>
+<p>2025-03-04; Reuters Institute 2023-02-21; Bellingcat). &quot;Almost every person in Ukraine is</p>
+<p>aware of OSINT after MH-17&quot; (CIR&#39;s Chykolba). Verification — checking before believing — is</p>
+<p>the community&#39;s core discipline.</p>
+<ul>
+<li><strong>Pitch:</strong> &quot;We verify. They assume.&quot;</li>
+<li><strong>Mechanic:</strong> &quot;Verification Cell&quot; Volunteer Centre upgrade: the base gains a stealth-detect</li>
+</ul>
+<p>radius (retail stealth-detector module on existing structures) — hidden enemy infiltrators,</p>
+<p>spies and disguised units are exposed on approach. It is the defensive twin of the decoy</p>
+<p>fleet: their satellites see our rubber tanks; our cell sees their liars.</p>
+<ul>
+<li><strong>Tag:</strong> [EASY: INI-only] — stealth detection is a retail module everywhere.</li>
+<li><strong>Taste:</strong> HIGH — it encodes the OSINT ethic (verify) without names or logos.</li>
+</ul>
+  <div class="decide" data-id="ukrmod-review-005-3.1">
+    <button class="yes"   onclick="mark(this,'yes')">Yes â€” build it</button>
+    <button class="maybe" onclick="mark(this,'maybe')">Maybe</button>
+    <button class="no"    onclick="mark(this,'no')">No</button>
+  </div>
+</article>
+<article class="card" data-top="0" data-flagged="0" data-search="3.2 rumor control — immunity to fake intel  - **what it is:** the war's rumor cycle is part of its record: ukraine's own air force   debunked the ghost of kyiv (a superhero legend, apr 30 2022) and urged information   hygiene (the propaganda files; simple wikipedia citing the air force statement); snopes'   running rumor collection from feb 2022. self-correction under fire is the ukrainian   information-war signature. - **pitch:** the lie lands; the network self-corrects. - **mechanic:** rumor control upgrade: friendly decoy units (the inflatable t-72/himars)   become immune to enemy reveal-style intel for a period — mechanically, a stealth-style   upgrade on the decoy objects (they already blip honestly on radar per decoy-fleet.md §1;   this makes *our* fakes harder for *their* scanners to expose, one directional benefit only).   balance note: it buffs our deception while their detection answer is 3.1 — a coherent pair. - **tag:** [easy: ini-only]. - **taste:** high — self-correction as strength is the honest frame. it says plainly:   ukrainians debunk their own legends; russians amplify theirs. ">
+  <div class="area"></div>
+  <h3>3.2 â€” Rumor Control — immunity to fake intel</h3>
+  <div class="meta">
+  </div>
+<ul>
+<li><strong>What it is:</strong> The war&#39;s rumor cycle is part of its record: Ukraine&#39;s own Air Force</li>
+</ul>
+<p>debunked the Ghost of Kyiv (&quot;a superhero legend,&quot; Apr 30 2022) and urged &quot;information</p>
+<p>hygiene&quot; (The Propaganda Files; Simple Wikipedia citing the Air Force statement); Snopes&#39;</p>
+<p>running rumor collection from Feb 2022. Self-correction under fire is the Ukrainian</p>
+<p>information-war signature.</p>
+<ul>
+<li><strong>Pitch:</strong> &quot;The lie lands; the network self-corrects.&quot;</li>
+<li><strong>Mechanic:</strong> &quot;Rumor Control&quot; upgrade: friendly decoy units (the inflatable T-72/HIMARS)</li>
+</ul>
+<p>become immune to enemy reveal-style intel for a period — mechanically, a stealth-style</p>
+<p>upgrade on the decoy objects (they already blip honestly on radar per DECOY-FLEET.md &#167;1;</p>
+<p>this makes *our* fakes harder for *their* scanners to expose, one directional benefit only).</p>
+<p>Balance note: it buffs our deception while their detection answer is 3.1 — a coherent pair.</p>
+<ul>
+<li><strong>Tag:</strong> [EASY: INI-only].</li>
+<li><strong>Taste:</strong> HIGH — self-correction as strength is the honest frame. It says plainly:</li>
+</ul>
+<p>Ukrainians debunk their own legends; Russians amplify theirs.</p>
+  <div class="decide" data-id="ukrmod-review-005-3.2">
+    <button class="yes"   onclick="mark(this,'yes')">Yes â€” build it</button>
+    <button class="maybe" onclick="mark(this,'maybe')">Maybe</button>
+    <button class="no"    onclick="mark(this,'no')">No</button>
+  </div>
+</article>
+<article class="card" data-top="0" data-flagged="1" data-search="3.3 psyop broadcast — the deepfake counter â€” flagged — cut candidate  - **what it is:** in march 2022 a deepfaked video of president zelenskyy surrendering   circulated after a hack; it was widely reported and promptly debunked (part of snopes'   documented rumor set). ukraine's answer was mockery plus speed: the president posted   videos daily proving he was in kyiv. - **pitch:** they faked surrender; the response was a selfie. - **mechanic:** a short-range counter-broadcast ability: enemy units in an area suffer a   brief morale/morale-equivalent debuff (retail has fear/stun-style modules). but note the   honest alternative: use the power to *cleanse* the effect — i.e., if a future enemy faction   ever gets a debuff power, this is the antidote. - **tag:** [medium]. - **taste:** **flagged** — a fake zelenskyy mechanic invites exactly the mocking tone the   lab must avoid. recommend: implement only as the *antidote* (the debunking), never as the   fake itself, and keep the president's name and likeness out of gameplay entirely. left on   the list only because the user curates. ">
+  <div class="area"></div>
+  <h3>3.3 â€” PSYOP Broadcast — the deepfake counter &#226;€” flagged — cut candidate</h3>
+  <div class="meta">
+    <span class="tag warn">NEEDS YOUR CALL</span>
+  </div>
+<ul>
+<li><strong>What it is:</strong> In March 2022 a deepfaked video of President Zelenskyy &quot;surrendering&quot;</li>
+</ul>
+<p>circulated after a hack; it was widely reported and promptly debunked (part of Snopes&#39;</p>
+<p>documented rumor set). Ukraine&#39;s answer was mockery plus speed: the President posted</p>
+<p>videos daily proving he was in Kyiv.</p>
+<ul>
+<li><strong>Pitch:</strong> &quot;They faked surrender; the response was a selfie.&quot;</li>
+<li><strong>Mechanic:</strong> A short-range &quot;counter-broadcast&quot; ability: enemy units in an area suffer a</li>
+</ul>
+<p>brief morale/morale-equivalent debuff (retail has fear/stun-style modules). But note the</p>
+<p>honest alternative: use the power to *cleanse* the effect — i.e., if a future enemy faction</p>
+<p>ever gets a debuff power, this is the antidote.</p>
+<ul>
+<li><strong>Tag:</strong> [MEDIUM].</li>
+<li><strong>Taste:</strong> <strong>FLAGGED</strong> — a &quot;fake Zelenskyy&quot; mechanic invites exactly the mocking tone the</li>
+</ul>
+<p>lab must avoid. Recommend: implement only as the *antidote* (the debunking), never as the</p>
+<p>fake itself, and keep the President&#39;s name and likeness out of gameplay entirely. Left on</p>
+<p>the list only because the user curates.</p>
+  <div class="decide" data-id="ukrmod-review-005-3.3">
+    <button class="yes"   onclick="mark(this,'yes')">Yes â€” build it</button>
+    <button class="maybe" onclick="mark(this,'maybe')">Maybe</button>
+    <button class="no"    onclick="mark(this,'no')">No</button>
+  </div>
+</article>
+<article class="card" data-top="0" data-flagged="1" data-search="3.4 the defiance stamp â€” flagged — tone-sensitive  - **what it is:** ukrposhta's snake island stamp — a soldier giving the middle finger to the   moskva — sold out in queues around ukraine (npr 2022-04-20; guardian 2022-04-19). the   phrase russian warship, go f— yourself became the war's rallying cry, spoken by border   guard roman hrybov, who survived. commercialized symbols fund charity. - **pitch:** the postal service won a battle of morale with one stamp. - **mechanic:** defiance morale upgrade: units gain veteran rank faster (xp-multiplier   upgrade — retail veterancy plumbing). the stamp is the icon; the text explains morale. - **tag:** [easy: ini-only]. - **taste:** **flagged for one specific risk** — the phrase contains profanity and the event   involves real, living people. if the user approves, use the stamp's *art subject* (a lone   soldier facing a warship) with a sober tooltip about snake island, never the quoted phrase   on screen. if that can't be done to the user's taste, cut.  --- ">
+  <div class="area"></div>
+  <h3>3.4 â€” The Defiance Stamp &#226;€” flagged — tone-sensitive</h3>
+  <div class="meta">
+    <span class="tag warn">NEEDS YOUR CALL</span>
+  </div>
+<ul>
+<li><strong>What it is:</strong> Ukrposhta&#39;s Snake Island stamp — a soldier giving the middle finger to the</li>
+</ul>
+<p>Moskva — sold out in queues around Ukraine (NPR 2022-04-20; Guardian 2022-04-19). The</p>
+<p>phrase &quot;Russian warship, go f— yourself&quot; became the war&#39;s rallying cry, spoken by border</p>
+<p>guard Roman Hrybov, who survived. Commercialized symbols fund charity.</p>
+<ul>
+<li><strong>Pitch:</strong> &quot;The postal service won a battle of morale with one stamp.&quot;</li>
+<li><strong>Mechanic:</strong> &quot;Defiance&quot; morale upgrade: units gain veteran rank faster (XP-multiplier</li>
+</ul>
+<p>upgrade — retail veterancy plumbing). The stamp is the icon; the text explains morale.</p>
+<ul>
+<li><strong>Tag:</strong> [EASY: INI-only].</li>
+<li><strong>Taste:</strong> <strong>FLAGGED for one specific risk</strong> — the phrase contains profanity and the event</li>
+</ul>
+<p>involves real, living people. If the user approves, use the stamp&#39;s *art subject* (a lone</p>
+<p>soldier facing a warship) with a sober tooltip about Snake Island, never the quoted phrase</p>
+<p>on screen. If that can&#39;t be done to the user&#39;s taste, cut.</p>
+<p>---</p>
+  <div class="decide" data-id="ukrmod-review-005-3.4">
+    <button class="yes"   onclick="mark(this,'yes')">Yes â€” build it</button>
+    <button class="maybe" onclick="mark(this,'maybe')">Maybe</button>
+    <button class="no"    onclick="mark(this,'no')">No</button>
+  </div>
+</article>
+<article class="card" data-top="0" data-flagged="0" data-search="4.1 the international legion  - **what it is:** zelenskyy's 27 feb 2022 call — come and fight side by side — produced the   improvisationally-built international legion for the defence of ukraine; ~20,000 foreign   nationals from 50+ countries expressed intent within a week (diis report 2024-11; carnegie   2025-07-08, fieldwork in kyiv with ildu fighters). the legion was chaotic, real, and   improvised in real-time. - **pitch:** they came from fifty countries to stand here. - **mechanic:** a volunteer-centre-built foreign-volunteer infantry squad — one tier above   basic infantry, slightly expensive, no upgrade dependencies (arrives as veterans-ish: the   legion's veterans-of-other-wars identity). or, cheaper: an upgrade foreign volunteers   that lets the barracks produce a special squad once per interval. - **tag:** [medium] — new infantry object; art can start from the mod's existing infantry rig. - **taste:** high if the tooltip treats them as volunteers among ukrainians, not saviours.   avoid nationality listing; avoid action-movie framing. carnegie's fieldwork is blunt about   the messiness — the mod can be honest: improvised, imperfect, present. ">
+  <div class="area"></div>
+  <h3>4.1 â€” The International Legion</h3>
+  <div class="meta">
+  </div>
+<ul>
+<li><strong>What it is:</strong> Zelenskyy&#39;s 27 Feb 2022 call — &quot;come and fight side by side&quot; — produced the</li>
+</ul>
+<p>improvisationally-built International Legion for the Defence of Ukraine; ~20,000 foreign</p>
+<p>nationals from 50+ countries expressed intent within a week (DIIS report 2024-11; Carnegie</p>
+<p>2025-07-08, fieldwork in Kyiv with ILDU fighters). The legion was chaotic, real, and</p>
+<p>improvised &quot;in real-time.&quot;</p>
+<ul>
+<li><strong>Pitch:</strong> &quot;They came from fifty countries to stand here.&quot;</li>
+<li><strong>Mechanic:</strong> A Volunteer-Centre-built foreign-volunteer infantry squad — one tier above</li>
+</ul>
+<p>basic infantry, slightly expensive, no upgrade dependencies (arrives as veterans-ish: the</p>
+<p>legion&#39;s veterans-of-other-wars identity). Or, cheaper: an upgrade &quot;Foreign Volunteers&quot;</p>
+<p>that lets the Barracks produce a special squad once per interval.</p>
+<ul>
+<li><strong>Tag:</strong> [MEDIUM] — new infantry object; art can start from the mod&#39;s existing infantry rig.</li>
+<li><strong>Taste:</strong> HIGH if the tooltip treats them as volunteers among Ukrainians, not saviours.</li>
+</ul>
+<p>Avoid nationality listing; avoid action-movie framing. Carnegie&#39;s fieldwork is blunt about</p>
+<p>the messiness — the mod can be honest: &quot;improvised, imperfect, present.&quot;</p>
+  <div class="decide" data-id="ukrmod-review-005-4.1">
+    <button class="yes"   onclick="mark(this,'yes')">Yes â€” build it</button>
+    <button class="maybe" onclick="mark(this,'maybe')">Maybe</button>
+    <button class="no"    onclick="mark(this,'no')">No</button>
+  </div>
+</article>
+<article class="card" data-top="0" data-flagged="0" data-search="4.2 satellite uplink (starlink, de-branded)  - **what it is:** starlink terminals enabled ukraine's delta situation-awareness platform:   drone feeds streamed to hq in near-real-time during the kyiv defence (css eth report,   *the ukrainian way of digital warfighting*). it is the c2 revolution of this war.   (its russian illicit black-market copy — wapo 2024-10-12 — is the enemy's scandal, not ours.) - **pitch:** the war got a second nervous system. - **mechanic:** satellite uplink upgrade: unlocks/enhances the mod's recon special power   (e.g. reduces the leleka/spy-drone scan cooldown or widens the revealed area). ties to the   existing drone recon identity. - **tag:** [easy: ini-only]. - **taste:** good with one rule: **no brand cult**. the mod should say satellite uplink,   not a company name, and note honestly that even the enemy smuggled the same terminals   (that fact can live in a loading-screen tip if the user wants the irony — it is factual). ">
+  <div class="area"></div>
+  <h3>4.2 â€” Satellite Uplink (Starlink, de-branded)</h3>
+  <div class="meta">
+  </div>
+<ul>
+<li><strong>What it is:</strong> Starlink terminals enabled Ukraine&#39;s Delta situation-awareness platform:</li>
+</ul>
+<p>drone feeds streamed to HQ in near-real-time during the Kyiv defence (CSS ETH report,</p>
+<p>*The Ukrainian Way of Digital Warfighting*). It is the C2 revolution of this war.</p>
+<p>(Its Russian illicit black-market copy — WaPo 2024-10-12 — is the enemy&#39;s scandal, not ours.)</p>
+<ul>
+<li><strong>Pitch:</strong> &quot;The war got a second nervous system.&quot;</li>
+<li><strong>Mechanic:</strong> &quot;Satellite Uplink&quot; upgrade: unlocks/enhances the mod&#39;s recon special power</li>
+</ul>
+<p>(e.g. reduces the Leleka/spy-drone scan cooldown or widens the revealed area). Ties to the</p>
+<p>existing drone recon identity.</p>
+<ul>
+<li><strong>Tag:</strong> [EASY: INI-only].</li>
+<li><strong>Taste:</strong> Good with one rule: <strong>no brand cult</strong>. The mod should say &quot;satellite uplink,&quot;</li>
+</ul>
+<p>not a company name, and note honestly that even the enemy smuggled the same terminals</p>
+<p>(that fact can live in a loading-screen tip if the user wants the irony — it is factual).</p>
+  <div class="decide" data-id="ukrmod-review-005-4.2">
+    <button class="yes"   onclick="mark(this,'yes')">Yes â€” build it</button>
+    <button class="maybe" onclick="mark(this,'maybe')">Maybe</button>
+    <button class="no"    onclick="mark(this,'no')">No</button>
+  </div>
+</article>
+<article class="card" data-top="0" data-flagged="1" data-search="4.3 export controls â€” flagged — likely cut  - **what it is:** sanctions failed to stop components: 64% of foreign chips in russian   weapons examined by nako were us-origin, ~60% of foreign parts routed via china (foreign   policy 2025-02-04; reuters 2024-09-24). sanctions are real, slow, and leaky. - **pitch:** every circuit board is a battlefield of paperwork. - **mechanic:** there is no honest way to make *enemy* production slower in a skirmish ai   matchup without new systems (hard), and anything that just debuffs the ai is fake depth. - **tag:** [hard]. - **taste:** **flagged** — recommend cut for now; keep as flavor-text material for loading   tips or the decoy tooltips (the mod already does honest-number tooltips; sanctions could   be one sentence of context somewhere).  --- ">
+  <div class="area"></div>
+  <h3>4.3 â€” Export Controls &#226;€” flagged — likely cut</h3>
+  <div class="meta">
+    <span class="tag warn">NEEDS YOUR CALL</span>
+  </div>
+<ul>
+<li><strong>What it is:</strong> Sanctions failed to stop components: 64% of foreign chips in Russian</li>
+</ul>
+<p>weapons examined by NAKO were US-origin, ~60% of foreign parts routed via China (Foreign</p>
+<p>Policy 2025-02-04; Reuters 2024-09-24). Sanctions are real, slow, and leaky.</p>
+<ul>
+<li><strong>Pitch:</strong> &quot;Every circuit board is a battlefield of paperwork.&quot;</li>
+<li><strong>Mechanic:</strong> There is no honest way to make *enemy* production slower in a skirmish AI</li>
+</ul>
+<p>matchup without new systems (HARD), and anything that just debuffs the AI is fake depth.</p>
+<ul>
+<li><strong>Tag:</strong> [HARD].</li>
+<li><strong>Taste:</strong> <strong>FLAGGED</strong> — recommend cut for now; keep as flavor-text material for loading</li>
+</ul>
+<p>tips or the Decoy tooltips (the mod already does honest-number tooltips; sanctions could</p>
+<p>be one sentence of context somewhere).</p>
+<p>---</p>
+  <div class="decide" data-id="ukrmod-review-005-4.3">
+    <button class="yes"   onclick="mark(this,'yes')">Yes â€” build it</button>
+    <button class="maybe" onclick="mark(this,'maybe')">Maybe</button>
+    <button class="no"    onclick="mark(this,'no')">No</button>
+  </div>
+</article>
+<article class="card" data-top="1" data-flagged="0" data-search="5.1 dragon's teeth ⭐ (top 5, #4)  - **what it is:** the war's landscape is defined by fortifications: csis calls russia's   2,000 km line the most extensive defensive works in europe since world war ii — trenches,   minefields, razor wire and truncated concrete pyramids (dragon's teeth) in three-deep   rows (csis 2023-06-09; bbc 2023-05-21). ukraine builds its own lines too: 2025 fortification   revamps include concrete tetrahedrons, minefields and anti-drone covers on the ukrainian   side (politico 2025-07-06, quoting defence minister umerov and cdr-in-chief syrskyi). - **pitch:** concrete pyramids: the geometry of holding. - **mechanic:** buildable cheap anti-vehicle obstacle — a low wall-class object using the   existing wall framework with high crush resistance (tanks stall; infantry slip through the   gaps — zh crush levels make this natural). purpose: channel enemy armour, buy artillery time.   this is fortification as *both sides'* reality — a ukraine player builds them to hold. - **tag:** [easy: ini-only] — wall/obstacle objects are ini with existing art patterns. - **taste:** high — it is the war's physical truth. grim, honest, no one is mocked. ">
+  <div class="area"></div>
+  <h3>5.1 â€” Dragon&#39;s Teeth ⭐ (Top 5, #4)</h3>
+  <div class="meta">
+    <span class="tag top">TOP 5</span>
+  </div>
+<ul>
+<li><strong>What it is:</strong> The war&#39;s landscape is defined by fortifications: CSIS calls Russia&#39;s</li>
+</ul>
+<p>2,000 km line &quot;the most extensive defensive works in Europe since World War II&quot; — trenches,</p>
+<p>minefields, razor wire and truncated concrete pyramids (&quot;dragon&#39;s teeth&quot;) in three-deep</p>
+<p>rows (CSIS 2023-06-09; BBC 2023-05-21). Ukraine builds its own lines too: 2025 fortification</p>
+<p>revamps include concrete tetrahedrons, minefields and anti-drone covers on the Ukrainian</p>
+<p>side (Politico 2025-07-06, quoting Defence Minister Umerov and Cdr-in-Chief Syrskyi).</p>
+<ul>
+<li><strong>Pitch:</strong> &quot;Concrete pyramids: the geometry of holding.&quot;</li>
+<li><strong>Mechanic:</strong> Buildable cheap anti-vehicle obstacle — a low wall-class object using the</li>
+</ul>
+<p>existing wall framework with high crush resistance (tanks stall; infantry slip through the</p>
+<p>gaps — ZH crush levels make this natural). Purpose: channel enemy armour, buy artillery time.</p>
+<p>This is fortification as *both sides&#39;* reality — a Ukraine player builds them to hold.</p>
+<ul>
+<li><strong>Tag:</strong> [EASY: INI-only] — wall/obstacle objects are INI with existing art patterns.</li>
+<li><strong>Taste:</strong> HIGH — it is the war&#39;s physical truth. Grim, honest, no one is mocked.</li>
+</ul>
+  <div class="decide" data-id="ukrmod-review-005-5.1">
+    <button class="yes"   onclick="mark(this,'yes')">Yes â€” build it</button>
+    <button class="maybe" onclick="mark(this,'maybe')">Maybe</button>
+    <button class="no"    onclick="mark(this,'no')">No</button>
+  </div>
+</article>
+<article class="card" data-top="0" data-flagged="0" data-search="5.2 minefields  - **what it is:** same csis/bbc reporting: minefields are a standard part of every defence   and ukraine's soil is now a vast swathe… polluted with landmines and unexploded ordnance   (bellingcat/afp 2026 cedmo report). mines are the war's cruelest permanent feature. - **pitch:** the ground itself takes sides. - **mechanic:** buildable mine strips (cheap, hidden, area-denial) on the retail   mine/booby-trap object framework. sell-clearing exists in retail (the demo-trap pattern);   friendly-clear behavior must be verified so it doesn't punish the player's own army. - **tag:** [easy: ini-only]. - **taste:** high with one line of respect: the tooltip can acknowledge that ukraine will   spend decades clearing these. the mod can hold that weight; the lab recommends it does. ">
+  <div class="area"></div>
+  <h3>5.2 â€” Minefields</h3>
+  <div class="meta">
+  </div>
+<ul>
+<li><strong>What it is:</strong> Same CSIS/BBC reporting: minefields are &quot;a standard part of every defence&quot;</li>
+</ul>
+<p>and Ukraine&#39;s soil is now &quot;a vast swathe… polluted with landmines and unexploded ordnance&quot;</p>
+<p>(Bellingcat/AFP 2026 CEDMO report). Mines are the war&#39;s cruelest permanent feature.</p>
+<ul>
+<li><strong>Pitch:</strong> &quot;The ground itself takes sides.&quot;</li>
+<li><strong>Mechanic:</strong> Buildable mine strips (cheap, hidden, area-denial) on the retail</li>
+</ul>
+<p>mine/booby-trap object framework. Sell-clearing exists in retail (the demo-trap pattern);</p>
+<p>friendly-clear behavior must be verified so it doesn&#39;t punish the player&#39;s own army.</p>
+<ul>
+<li><strong>Tag:</strong> [EASY: INI-only].</li>
+<li><strong>Taste:</strong> HIGH with one line of respect: the tooltip can acknowledge that Ukraine will</li>
+</ul>
+<p>spend decades clearing these. The mod can hold that weight; the lab recommends it does.</p>
+  <div class="decide" data-id="ukrmod-review-005-5.2">
+    <button class="yes"   onclick="mark(this,'yes')">Yes â€” build it</button>
+    <button class="maybe" onclick="mark(this,'maybe')">Maybe</button>
+    <button class="no"    onclick="mark(this,'no')">No</button>
+  </div>
+</article>
+<article class="card" data-top="0" data-flagged="0" data-search="5.3 trench lines  - **what it is:** csis's zaporizhzhia system of systems: ditch, dragon's teeth, trench,   ditch, trench — 10 km deep layers (csis 2023-06-09). ukraine's 2025 doctrine shortened   lines to 60–70 m strongpoints with mandatory anti-drone cover (politico 2025-07-06). - **pitch:** the trench is where the war actually lives. - **mechanic:** garrisonable trench strip: infantry enter, gain cover armor (retail   garrisoning/armor-set pattern; sandbag-adjacent). distinct from roof cages: this is a   ground cover position the player can place on the front. - **tag:** [medium] — garrison behavior is retail; needs trench art. - **taste:** high. ">
+  <div class="area"></div>
+  <h3>5.3 â€” Trench Lines</h3>
+  <div class="meta">
+  </div>
+<ul>
+<li><strong>What it is:</strong> CSIS&#39;s Zaporizhzhia &quot;system of systems&quot;: ditch, dragon&#39;s teeth, trench,</li>
+</ul>
+<p>ditch, trench — 10 km deep layers (CSIS 2023-06-09). Ukraine&#39;s 2025 doctrine shortened</p>
+<p>lines to 60–70 m strongpoints with mandatory anti-drone cover (Politico 2025-07-06).</p>
+<ul>
+<li><strong>Pitch:</strong> &quot;The trench is where the war actually lives.&quot;</li>
+<li><strong>Mechanic:</strong> Garrisonable trench strip: infantry enter, gain cover armor (retail</li>
+</ul>
+<p>garrisoning/armor-set pattern; sandbag-adjacent). Distinct from Roof Cages: this is a</p>
+<p>ground cover position the player can place on the front.</p>
+<ul>
+<li><strong>Tag:</strong> [MEDIUM] — garrison behavior is retail; needs trench art.</li>
+<li><strong>Taste:</strong> HIGH.</li>
+</ul>
+  <div class="decide" data-id="ukrmod-review-005-5.3">
+    <button class="yes"   onclick="mark(this,'yes')">Yes â€” build it</button>
+    <button class="maybe" onclick="mark(this,'maybe')">Maybe</button>
+    <button class="no"    onclick="mark(this,'no')">No</button>
+  </div>
+</article>
+<article class="card" data-top="0" data-flagged="0" data-search="5.4 burning wheat fields â€” flavor-heavy, art-led  - **what it is:** ukraine's wheat fields burning under shellfire became the war's recurring   image — the breadbasket on fire, tied to the global grain-security crisis of 2022. it is   among the most-photographed scenes of the war. - **pitch:** the breadbasket burns; the harvest still gets in. - **mechanic:** two scoped options:   (a) [medium, art] map-texture/prop pass: scorched-field variants, burning-field decals on   damaged maps — pure environment work, no mechanics;   (b) [easy] a one-off harvest under fire volunteer-economy upgrade at the volunteer centre:   a supply pulse with a tooltip about getting the harvest in under drone fire. - **taste:** high if (a) stays environmental and (b) stays about farmers, not spectacle. ">
+  <div class="area"></div>
+  <h3>5.4 â€” Burning Wheat Fields &#226;€” flavor-heavy, art-led</h3>
+  <div class="meta">
+  </div>
+<ul>
+<li><strong>What it is:</strong> Ukraine&#39;s wheat fields burning under shellfire became the war&#39;s recurring</li>
+</ul>
+<p>image — the breadbasket on fire, tied to the global grain-security crisis of 2022. It is</p>
+<p>among the most-photographed scenes of the war.</p>
+<ul>
+<li><strong>Pitch:</strong> &quot;The breadbasket burns; the harvest still gets in.&quot;</li>
+<li><strong>Mechanic:</strong> Two scoped options:</li>
+</ul>
+<p>(a) [MEDIUM, art] map-texture/prop pass: scorched-field variants, burning-field decals on</p>
+<p>damaged maps — pure environment work, no mechanics;</p>
+<p>(b) [EASY] a one-off &quot;Harvest Under Fire&quot; volunteer-economy upgrade at the Volunteer Centre:</p>
+<p>a supply pulse with a tooltip about getting the harvest in under drone fire.</p>
+<ul>
+<li><strong>Taste:</strong> HIGH if (a) stays environmental and (b) stays about farmers, not spectacle.</li>
+</ul>
+  <div class="decide" data-id="ukrmod-review-005-5.4">
+    <button class="yes"   onclick="mark(this,'yes')">Yes â€” build it</button>
+    <button class="maybe" onclick="mark(this,'maybe')">Maybe</button>
+    <button class="no"    onclick="mark(this,'no')">No</button>
+  </div>
+</article>
+<article class="card" data-top="0" data-flagged="1" data-search="5.5 the dam â€” flagged — recommend cut  - **what it is:** on 6 june 2023 the kakhovka dam was destroyed, flooding 620 km², displacing   ~100,000 people and killing the planned kherson-axis crossing outright ($13.8bn damage   estimate; oxford academic 2024; csis 2023-06-09). it is one of the war's gravest events. - **pitch (as a mechanic):** a wall of water as a weapon — a flood special power. - **tag:** [hard] and worse: **taste: fail as a mechanic.** a playable flood power turns a   documented atrocity with real civilian deaths into a toy. the lab's recommendation: do not   implement. if the user ever wants the event honored, the honest options are environmental   (map art of the dry reservoir) or textual (a loading tip). proposed here only because the   mandate says propose everything; flagged because the reviewer discipline is not optional.  --- ">
+  <div class="area"></div>
+  <h3>5.5 â€” The Dam &#226;€” flagged — recommend cut</h3>
+  <div class="meta">
+    <span class="tag warn">NEEDS YOUR CALL</span>
+  </div>
+<ul>
+<li><strong>What it is:</strong> On 6 June 2023 the Kakhovka dam was destroyed, flooding 620 km&#178;, displacing</li>
+</ul>
+<p>~100,000 people and killing the planned Kherson-axis crossing outright ($13.8bn damage</p>
+<p>estimate; Oxford Academic 2024; CSIS 2023-06-09). It is one of the war&#39;s gravest events.</p>
+<ul>
+<li><strong>Pitch (as a mechanic):</strong> &quot;A wall of water as a weapon&quot; — a flood special power.</li>
+<li><strong>Tag:</strong> [HARD] and worse: <strong>Taste: FAIL as a mechanic.</strong> A playable flood power turns a</li>
+</ul>
+<p>documented atrocity with real civilian deaths into a toy. The lab&#39;s recommendation: do not</p>
+<p>implement. If the user ever wants the event honored, the honest options are environmental</p>
+<p>(map art of the dry reservoir) or textual (a loading tip). Proposed here only because the</p>
+<p>mandate says propose everything; flagged because the reviewer discipline is not optional.</p>
+<p>---</p>
+  <div class="decide" data-id="ukrmod-review-005-5.5">
+    <button class="yes"   onclick="mark(this,'yes')">Yes â€” build it</button>
+    <button class="maybe" onclick="mark(this,'maybe')">Maybe</button>
+    <button class="no"    onclick="mark(this,'no')">No</button>
+  </div>
+</article>
+<article class="card" data-top="0" data-flagged="0" data-search="6.1 the ghost of kyiv — the honest legend ⭐ (strong candidate)  - **what it is:** the mig-29 ace who shot down six russian planes over kyiv went viral in   the war's first days. ukraine's air force itself stated on 30 april 2022 that the ghost is   a superhero legend embodying all its pilots, and warned against spreading unverified   claims (air force statement via the propaganda files / task & purpose / simple wikipedia).   one viral clip was flight-simulator footage. the legend is beloved and false-as-fact. - **pitch:** a legend the air force itself retired — honestly. - **mechanic:** a rank-8 ace pilot mig-29 unit with a legendary name — and a tooltip that   says exactly what it is: *named for the ghost of kyiv — the legend ukraine's air force   retired in april 2022. he never existed. every pilot who flew anyway is who he was.*   mechanically: a named, harder-to-kill fighter with one revival on death (the legend   re-appears) — or simpler: pure tooltip/veterancy-title flavor on the existing air unit. - **tag:** [medium] if a revival module is used; [easy] as text-only flavor. - **taste:** highest in the list — this is the mod's tone in miniature: myth handled with   honesty becomes *more* respectful, not less. the user should see this one even if it   ships as text-only. ">
+  <div class="area"></div>
+  <h3>6.1 â€” The Ghost of Kyiv — the honest legend ⭐ (strong candidate)</h3>
+  <div class="meta">
+  </div>
+<ul>
+<li><strong>What it is:</strong> The &quot;MiG-29 ace who shot down six Russian planes over Kyiv&quot; went viral in</li>
+</ul>
+<p>the war&#39;s first days. Ukraine&#39;s Air Force itself stated on 30 April 2022 that the Ghost is</p>
+<p>&quot;a superhero legend&quot; embodying all its pilots, and warned against spreading unverified</p>
+<p>claims (Air Force statement via The Propaganda Files / Task &amp; Purpose / Simple Wikipedia).</p>
+<p>One viral clip was flight-simulator footage. The legend is beloved and false-as-fact.</p>
+<ul>
+<li><strong>Pitch:</strong> &quot;A legend the Air Force itself retired — honestly.&quot;</li>
+<li><strong>Mechanic:</strong> A rank-8 &quot;ace pilot&quot; MiG-29 unit with a legendary name — and a tooltip that</li>
+</ul>
+<p>says exactly what it is: *&quot;Named for the Ghost of Kyiv — the legend Ukraine&#39;s Air Force</p>
+<p>retired in April 2022. He never existed. Every pilot who flew anyway is who he was.&quot;*</p>
+<p>Mechanically: a named, harder-to-kill fighter with one revival on death (the legend</p>
+<p>re-appears) — or simpler: pure tooltip/veterancy-title flavor on the existing air unit.</p>
+<ul>
+<li><strong>Tag:</strong> [MEDIUM] if a revival module is used; [EASY] as text-only flavor.</li>
+<li><strong>Taste:</strong> HIGHEST in the list — this is the mod&#39;s tone in miniature: myth handled with</li>
+</ul>
+<p>honesty becomes *more* respectful, not less. The user should see this one even if it</p>
+<p>ships as text-only.</p>
+  <div class="decide" data-id="ukrmod-review-005-6.1">
+    <button class="yes"   onclick="mark(this,'yes')">Yes â€” build it</button>
+    <button class="maybe" onclick="mark(this,'maybe')">Maybe</button>
+    <button class="no"    onclick="mark(this,'no')">No</button>
+  </div>
+</article>
+<article class="card" data-top="0" data-flagged="0" data-search="6.2 snake island — the survivors' outpost  - **what it is:** the 13 (in fact more) snake island border guards told the moskva to go   f— itself on 24 feb 2022. first reports said they died; ukraine's navy corrected on   28 feb: they were captured, and later freed in a swap (afp fact check; task & purpose   2022-02-28). the island was recaptured in june 2022 (cnn 2022-12-20). the true story is   survival after defiance — better than the myth. - **pitch:** the outpost everyone thought was lost came back. - **mechanic:** a coastal outpost object (or a named garrison squad) with a one-time   return-on-destruction behavior: destroyed once, it re-deploys after a timer, tooltip:   *reported lost, returned from captivity.* if the return module proves impractical, the   fallback is a special power relief of the outpost (the june 2022 recapture as a   timed counter-strike). - **tag:** [medium]. - **taste:** high — it celebrates survival, which is factual, and the correction itself   (ukraine's navy saying our brothers are alive) is the kind of honesty the mod exists for. ">
+  <div class="area"></div>
+  <h3>6.2 â€” Snake Island — the survivors&#39; outpost</h3>
+  <div class="meta">
+  </div>
+<ul>
+<li><strong>What it is:</strong> The 13 (in fact more) Snake Island border guards told the Moskva to go</li>
+</ul>
+<p>f— itself on 24 Feb 2022. First reports said they died; Ukraine&#39;s Navy corrected on</p>
+<p>28 Feb: they were captured, and later freed in a swap (AFP Fact Check; Task &amp; Purpose</p>
+<p>2022-02-28). The island was recaptured in June 2022 (CNN 2022-12-20). The true story is</p>
+<p>survival after defiance — better than the myth.</p>
+<ul>
+<li><strong>Pitch:</strong> &quot;The outpost everyone thought was lost came back.&quot;</li>
+<li><strong>Mechanic:</strong> A coastal outpost object (or a named garrison squad) with a one-time</li>
+</ul>
+<p>return-on-destruction behavior: destroyed once, it re-deploys after a timer, tooltip:</p>
+<p>*&quot;Reported lost, returned from captivity.&quot;* If the return module proves impractical, the</p>
+<p>fallback is a Special Power &quot;Relief of the Outpost&quot; (the June 2022 recapture as a</p>
+<p>timed counter-strike).</p>
+<ul>
+<li><strong>Tag:</strong> [MEDIUM].</li>
+<li><strong>Taste:</strong> HIGH — it celebrates survival, which is factual, and the correction itself</li>
+</ul>
+<p>(Ukraine&#39;s Navy saying &quot;our brothers are alive&quot;) is the kind of honesty the mod exists for.</p>
+  <div class="decide" data-id="ukrmod-review-005-6.2">
+    <button class="yes"   onclick="mark(this,'yes')">Yes â€” build it</button>
+    <button class="maybe" onclick="mark(this,'maybe')">Maybe</button>
+    <button class="no"    onclick="mark(this,'no')">No</button>
+  </div>
+</article>
+<article class="card" data-top="0" data-flagged="0" data-search="6.3 hero of ukraine — rank titles â€” text-only  - **what it is:** hero of ukraine is ukraine's real highest state honour; zelenskyy   announced posthumous awards for the snake island defenders before the correction came in   (task & purpose 2022-02-28). the honour is real; the mod can reference the *institution*. - **pitch:** the rank that means the nation was watching. - **mechanic:** rank-8 units display hero of ukraine style veteran titles (text/csf only;   no new modules). rule: **generic institutional titles only — no names of real, identifiable   serving soldiers.** deceased historical figures are the only candidates for names, and   even that only if the user explicitly wants it. - **tag:** [easy: csf-only]. - **taste:** high under the naming rule; low risk of misuse because it names no one. ">
+  <div class="area"></div>
+  <h3>6.3 â€” Hero of Ukraine — rank titles &#226;€” text-only</h3>
+  <div class="meta">
+  </div>
+<ul>
+<li><strong>What it is:</strong> &quot;Hero of Ukraine&quot; is Ukraine&#39;s real highest state honour; Zelenskyy</li>
+</ul>
+<p>announced posthumous awards for the Snake Island defenders before the correction came in</p>
+<p>(Task &amp; Purpose 2022-02-28). The honour is real; the mod can reference the *institution*.</p>
+<ul>
+<li><strong>Pitch:</strong> &quot;The rank that means the nation was watching.&quot;</li>
+<li><strong>Mechanic:</strong> Rank-8 units display &quot;Hero of Ukraine&quot; style veteran titles (text/csf only;</li>
+</ul>
+<p>no new modules). Rule: **generic institutional titles only — no names of real, identifiable</p>
+<p>serving soldiers.** Deceased historical figures are the only candidates for names, and</p>
+<p>even that only if the user explicitly wants it.</p>
+<ul>
+<li><strong>Tag:</strong> [EASY: csf-only].</li>
+<li><strong>Taste:</strong> HIGH under the naming rule; LOW risk of misuse because it names no one.</li>
+</ul>
+  <div class="decide" data-id="ukrmod-review-005-6.3">
+    <button class="yes"   onclick="mark(this,'yes')">Yes â€” build it</button>
+    <button class="maybe" onclick="mark(this,'maybe')">Maybe</button>
+    <button class="no"    onclick="mark(this,'no')">No</button>
+  </div>
+</article>
+<article class="card" data-top="0" data-flagged="0" data-search="6.4 the border queue — volunteers coming back  - **what it is:** one of the war's most quietly documented phenomena: ukrainian men abroad   queuing at border crossings to return after 24 feb 2022 (widely reported, 2022; consistent   with the mobilization wave in diis/carnegie coverage of how the diaspora re-engaged). - **pitch:** they left as tourists; they came back the next morning. - **mechanic:** homeward volunteer centre upgrade: a slow trickle of free volunteer   infantry spawns at the volunteer centre on a timer (small, capped, cheap — e.g. one   dobrobat-class volunteer every 60–90 s while the upgrade is active). hard cap keeps it   from degenerating into free-army play; the trickle is the point, not the volume. - **tag:** [easy: ini-only] — timed ocl spawn. - **taste:** high — it is the war's civic reflex in one rule: people came back.  --- ">
+  <div class="area"></div>
+  <h3>6.4 â€” The Border Queue — volunteers coming back</h3>
+  <div class="meta">
+  </div>
+<ul>
+<li><strong>What it is:</strong> One of the war&#39;s most quietly documented phenomena: Ukrainian men abroad</li>
+</ul>
+<p>queuing at border crossings to return after 24 Feb 2022 (widely reported, 2022; consistent</p>
+<p>with the mobilization wave in DIIS/Carnegie coverage of how the diaspora re-engaged).</p>
+<ul>
+<li><strong>Pitch:</strong> &quot;They left as tourists; they came back the next morning.&quot;</li>
+<li><strong>Mechanic:</strong> &quot;Homeward&quot; Volunteer Centre upgrade: a slow trickle of free volunteer</li>
+</ul>
+<p>infantry spawns at the Volunteer Centre on a timer (small, capped, cheap — e.g. one</p>
+<p>Dobrobat-class volunteer every 60–90 s while the upgrade is active). Hard cap keeps it</p>
+<p>from degenerating into free-army play; the trickle is the point, not the volume.</p>
+<ul>
+<li><strong>Tag:</strong> [EASY: INI-only] — timed OCL spawn.</li>
+<li><strong>Taste:</strong> HIGH — it is the war&#39;s civic reflex in one rule: people came back.</li>
+</ul>
+<p>---</p>
+  <div class="decide" data-id="ukrmod-review-005-6.4">
+    <button class="yes"   onclick="mark(this,'yes')">Yes â€” build it</button>
+    <button class="maybe" onclick="mark(this,'maybe')">Maybe</button>
+    <button class="no"    onclick="mark(this,'no')">No</button>
+  </div>
+</article>
+</div><div class='set' data-set='c6' style='display:none'><article class="card" data-top="1" data-flagged="0" data-search="1.1 the quiet before ⭐ (top 5, #1)  - **source:** design-led, grounded in documented texture: the war's audio record (air-raid alerts   became the metronome of 2022–2024 life — thousands of hours of alerts across oblasts) and the   soldiers' audio diaries from the trenches. no single fact is claimed; the *contrast* is the   point. implementer note: keep the vignette ambient-only. - **pitch:** the match begins in peace. then the war arrives. - **mechanic:** every match opens with a 5–8 second scripted camera beat: calm field ambience   (wind, birds), a slow push toward the hq — then one distant low thud, and eva cuts in with the   first alert. then normal gameplay, no further delay. same plumbing class as retail intro camera   moves / weather audio events. skippable by input (never hold the player hostage). - **tag:** [medium] — camera + audio scripting; no new objects. - **taste:** high — it frames every match as peace, interrupted, which is the war's actual   opening. it must stay under 10 seconds; drama that costs control time curdles into annoyance. ">
+  <div class="area"></div>
+  <h3>1.1 â€” The Quiet Before ⭐ (Top 5, #1)</h3>
+  <div class="meta">
+    <span class="tag top">TOP 5</span>
+  </div>
+<ul>
+<li><strong>Source:</strong> design-led, grounded in documented texture: the war&#39;s audio record (air-raid alerts</li>
+</ul>
+<p>became the metronome of 2022–2024 life — thousands of hours of alerts across oblasts) and the</p>
+<p>soldiers&#39; audio diaries from the trenches. No single fact is claimed; the *contrast* is the</p>
+<p>point. Implementer note: keep the vignette ambient-only.</p>
+<ul>
+<li><strong>Pitch:</strong> &quot;The match begins in peace. Then the war arrives.&quot;</li>
+<li><strong>Mechanic:</strong> Every match opens with a 5–8 second scripted camera beat: calm field ambience</li>
+</ul>
+<p>(wind, birds), a slow push toward the HQ — then one distant low thud, and EVA cuts in with the</p>
+<p>first alert. Then normal gameplay, no further delay. Same plumbing class as retail intro camera</p>
+<p>moves / weather audio events. Skippable by input (never hold the player hostage).</p>
+<ul>
+<li><strong>Tag:</strong> [MEDIUM] — camera + audio scripting; no new objects.</li>
+<li><strong>Taste:</strong> HIGH — it frames every match as &quot;peace, interrupted,&quot; which is the war&#39;s actual</li>
+</ul>
+<p>opening. It must stay under 10 seconds; drama that costs control time curdles into annoyance.</p>
+  <div class="decide" data-id="ukrmod-review-006-1.1">
+    <button class="yes"   onclick="mark(this,'yes')">Yes â€” build it</button>
+    <button class="maybe" onclick="mark(this,'maybe')">Maybe</button>
+    <button class="no"    onclick="mark(this,'no')">No</button>
+  </div>
+</article>
+<article class="card" data-top="1" data-flagged="0" data-search="1.2 palianytsia ⭐ (top 5, #4)  - **source:** on 24 aug 2024 ukraine publicly revealed a domestically produced missile/drone   hybrid weapon named **palianytsia** (presidential announcement; wide coverage). the name is a   deliberate shibboleth: *palianytsia* is a ukrainian bread whose pronunciation distinguishes   ukrainian speakers from russian speakers — it became a spoken password/checkpoint test in 2022   (documented widely from the invasion's first weeks). - **pitch:** a missile named after the word invaders can't pronounce. - **mechanic:** a mid-game one-shot strike power: a fast cruise strike on a single point, long   recharge, real cost — mechanically a cousin of the mod's proven timer+ocl special-power plumbing   (f-16/himars precedent). tooltip does the storytelling: *named for the bread word used as a   password at checkpoints — the word russians cannot say right.* - **tag:** [easy-medium] — power plumbing proven in-tree; needs one strike visual distinct from   existing drone payloads (a low-altitude tracer arc reads as cruise, not fpv). - **taste:** high — the shibboleth is language as resistance; it mocks the *invaders' inability*,   not any person. do not add sound-alike gags; let the tooltip carry it. ">
+  <div class="area"></div>
+  <h3>1.2 â€” Palianytsia ⭐ (Top 5, #4)</h3>
+  <div class="meta">
+    <span class="tag top">TOP 5</span>
+  </div>
+<ul>
+<li><strong>Source:</strong> On 24 Aug 2024 Ukraine publicly revealed a domestically produced missile/drone</li>
+</ul>
+<p>hybrid weapon named <strong>Palianytsia</strong> (Presidential announcement; wide coverage). The name is a</p>
+<p>deliberate shibboleth: *palianytsia* is a Ukrainian bread whose pronunciation distinguishes</p>
+<p>Ukrainian speakers from Russian speakers — it became a spoken password/checkpoint test in 2022</p>
+<p>(documented widely from the invasion&#39;s first weeks).</p>
+<ul>
+<li><strong>Pitch:</strong> &quot;A missile named after the word invaders can&#39;t pronounce.&quot;</li>
+<li><strong>Mechanic:</strong> A mid-game one-shot strike power: a fast cruise strike on a single point, long</li>
+</ul>
+<p>recharge, real cost — mechanically a cousin of the mod&#39;s proven timer+OCL special-power plumbing</p>
+<p>(F-16/HIMARS precedent). Tooltip does the storytelling: *&quot;Named for the bread word used as a</p>
+<p>password at checkpoints — the word Russians cannot say right.&quot;*</p>
+<ul>
+<li><strong>Tag:</strong> [EASY-MEDIUM] — power plumbing proven in-tree; needs one strike visual distinct from</li>
+</ul>
+<p>existing drone payloads (a low-altitude tracer arc reads as &quot;cruise,&quot; not &quot;FPV&quot;).</p>
+<ul>
+<li><strong>Taste:</strong> HIGH — the shibboleth is language as resistance; it mocks the *invaders&#39; inability*,</li>
+</ul>
+<p>not any person. Do not add sound-alike gags; let the tooltip carry it.</p>
+  <div class="decide" data-id="ukrmod-review-006-1.2">
+    <button class="yes"   onclick="mark(this,'yes')">Yes â€” build it</button>
+    <button class="maybe" onclick="mark(this,'maybe')">Maybe</button>
+    <button class="no"    onclick="mark(this,'no')">No</button>
+  </div>
+</article>
+<article class="card" data-top="0" data-flagged="0" data-search="1.3 mriya flies again — heavy air delivery  - **source:** the an-225 **mriya** (dream), the world's largest aircraft, was destroyed at   hostomel airfield in the invasion's first days (feb 2022, documented). antonov announced its   intention to rebuild it with the estimated cost borne partly by russia (2022 announcement,   documented). ukraine's workhorse heavy airlifter remains the an-124 **ruslan**, which has flown   the war's logistics (documented throughout 2022–2026). - **pitch:** the biggest plane in the sky brings your heaviest steel. - **mechanic:** a one-shot heavy airlift power: a large transport overflight that delivers a   vehicle (tank/vehicle-class unit) by airdrop anywhere with line-of-sight delivery space —   mechanically a paradrop-style ocl of an existing vehicle object under a delivery timer (the   f-16/himars plumbing again). the delivery craft is a big-transport model; tooltip: *named for   mriya — the dream destroyed at hostomel, announced for rebuilding.* - **tag:** [medium] — timer/ocl proven; needs one large transport model (or a scaled re-skin of an   existing aircraft as a stopgap). - **taste:** high — the rebuilt dream as a delivery promise is hopeful, factual, and cinematic.   do not claim rebuild progress beyond the announcement. ">
+  <div class="area"></div>
+  <h3>1.3 â€” Mriya Flies Again — heavy air delivery</h3>
+  <div class="meta">
+  </div>
+<ul>
+<li><strong>Source:</strong> The An-225 <strong>Mriya</strong> (&quot;Dream&quot;), the world&#39;s largest aircraft, was destroyed at</li>
+</ul>
+<p>Hostomel airfield in the invasion&#39;s first days (Feb 2022, documented). Antonov announced its</p>
+<p>intention to rebuild it with the estimated cost borne partly by Russia (2022 announcement,</p>
+<p>documented). Ukraine&#39;s workhorse heavy airlifter remains the An-124 <strong>Ruslan</strong>, which has flown</p>
+<p>the war&#39;s logistics (documented throughout 2022–2026).</p>
+<ul>
+<li><strong>Pitch:</strong> &quot;The biggest plane in the sky brings your heaviest steel.&quot;</li>
+<li><strong>Mechanic:</strong> A one-shot &quot;Heavy Airlift&quot; power: a large transport overflight that delivers a</li>
+</ul>
+<p>vehicle (tank/vehicle-class unit) by airdrop anywhere with line-of-sight delivery space —</p>
+<p>mechanically a paradrop-style OCL of an existing vehicle object under a delivery timer (the</p>
+<p>F-16/HIMARS plumbing again). The delivery craft is a big-transport model; tooltip: *&quot;Named for</p>
+<p>Mriya — the dream destroyed at Hostomel, announced for rebuilding.&quot;*</p>
+<ul>
+<li><strong>Tag:</strong> [MEDIUM] — timer/OCL proven; needs one large transport model (or a scaled re-skin of an</li>
+</ul>
+<p>existing aircraft as a stopgap).</p>
+<ul>
+<li><strong>Taste:</strong> HIGH — the rebuilt dream as a delivery promise is hopeful, factual, and cinematic.</li>
+</ul>
+<p>Do not claim rebuild progress beyond the announcement.</p>
+  <div class="decide" data-id="ukrmod-review-006-1.3">
+    <button class="yes"   onclick="mark(this,'yes')">Yes â€” build it</button>
+    <button class="maybe" onclick="mark(this,'maybe')">Maybe</button>
+    <button class="no"    onclick="mark(this,'no')">No</button>
+  </div>
+</article>
+<article class="card" data-top="0" data-flagged="0" data-search="1.4 back from captivity — the all-for-all return  - **source:** ukraine's pow exchanges under the coordination headquarters: over 100 exchanges   and thousands of ukrainians returned by swap through 2022–2026 (all for all for serious   wounded and the ill is ukraine's declared principle) (coordination hq statements; wide   reporting, incl. the sept 2022 215-for-swap that freed defenders of azovstal among others). - **pitch:** the unit you mourned walks back in. - **mechanic:** veteran (rank ≥3) units destroyed in battle have a chance to return from   captivity: after a fixed timer (90–150 s), they re-spawn at hq with reduced veterancy, once   per unit. mechanically: a revival/deploy-module pattern (the same module class already   prototyped for the ghost-of-kyiv idea in 005, here applied as a veteran-wide rule).   balance: cap chance and once-per-unit so death still costs. - **tag:** [medium] — revival module exists in retail class; needs veteran-rank gating wired. - **taste:** high — captivity that *ends in return* is the true story and the respectful one;   it honours the swap institution without depicting capture events on screen. tooltip should say   plainly: exchanges are real, thousands have come back. ">
+  <div class="area"></div>
+  <h3>1.4 â€” Back from Captivity — the all-for-all return</h3>
+  <div class="meta">
+  </div>
+<ul>
+<li><strong>Source:</strong> Ukraine&#39;s POW exchanges under the Coordination Headquarters: over 100 exchanges</li>
+</ul>
+<p>and thousands of Ukrainians returned by swap through 2022–2026 (&quot;all for all&quot; for serious</p>
+<p>wounded and the ill is Ukraine&#39;s declared principle) (Coordination HQ statements; wide</p>
+<p>reporting, incl. the Sept 2022 215-for-swap that freed defenders of Azovstal among others).</p>
+<ul>
+<li><strong>Pitch:</strong> &quot;The unit you mourned walks back in.&quot;</li>
+<li><strong>Mechanic:</strong> Veteran (rank ≥3) units destroyed in battle have a chance to &quot;return from</li>
+</ul>
+<p>captivity&quot;: after a fixed timer (90–150 s), they re-spawn at HQ with reduced veterancy, once</p>
+<p>per unit. Mechanically: a revival/deploy-module pattern (the same module class already</p>
+<p>prototyped for the Ghost-of-Kyiv idea in 005, here applied as a veteran-wide rule).</p>
+<p>Balance: cap chance and once-per-unit so death still costs.</p>
+<ul>
+<li><strong>Tag:</strong> [MEDIUM] — revival module exists in retail class; needs veteran-rank gating wired.</li>
+<li><strong>Taste:</strong> HIGH — captivity that *ends in return* is the true story and the respectful one;</li>
+</ul>
+<p>it honours the swap institution without depicting capture events on screen. Tooltip should say</p>
+<p>plainly: exchanges are real, thousands have come back.</p>
+  <div class="decide" data-id="ukrmod-review-006-1.4">
+    <button class="yes"   onclick="mark(this,'yes')">Yes â€” build it</button>
+    <button class="maybe" onclick="mark(this,'maybe')">Maybe</button>
+    <button class="no"    onclick="mark(this,'no')">No</button>
+  </div>
+</article>
+<article class="card" data-top="0" data-flagged="1" data-search="1.5 sunflowers over the wrecks ⚑ flagged — taste decision required  - **source:** 24 feb 2022, henychesk: a ukrainian woman confronted russian soldiers, telling them   to put sunflower seeds in their pockets so sunflowers grow when you die — the video went   globally viral in the war's opening hours and the line became one of the war's most-quoted   civilian statements (documented at the time by major outlets; the woman and location were   verified by reporters). - **pitch:** the land takes the seeds back. - **mechanic:** environmental decal only: when an enemy vehicle is destroyed, a small sunflower   cluster fades in on the wreck site over ~30 s and stays. no stats, no buffs, no sound. pure   ground dressing on the existing wreck/decal framework, with a settings toggle to disable. - **tag:** [easy-medium] — decal-on-wreck pattern; needs one sunflower decal art pass. - **taste:** **flagged — user decides.** the line is beloved, but it is also a curse spoken about   the dead; turning it into ambient decoration could read as mocking dead men or as honoring the   woman who said it — the difference is execution. lab recommendation: implement only with the   toggle defaulting on, decal small and slow (growing, not erupting), zero audio, and a tooltip   nowhere — it should be discovered, not announced. if it reads as celebration of death in any   build, cut it. it is listed here because the user curates and because, done right, it is the   crop's biggest wait, what was that? moment.  --- ">
+  <div class="area"></div>
+  <h3>1.5 â€” Sunflowers over the Wrecks ⚑ FLAGGED — taste decision required</h3>
+  <div class="meta">
+    <span class="tag warn">NEEDS YOUR CALL</span>
+  </div>
+<ul>
+<li><strong>Source:</strong> 24 Feb 2022, Henychesk: a Ukrainian woman confronted Russian soldiers, telling them</li>
+</ul>
+<p>to put sunflower seeds in their pockets &quot;so sunflowers grow when you die&quot; — the video went</p>
+<p>globally viral in the war&#39;s opening hours and the line became one of the war&#39;s most-quoted</p>
+<p>civilian statements (documented at the time by major outlets; the woman and location were</p>
+<p>verified by reporters).</p>
+<ul>
+<li><strong>Pitch:</strong> &quot;The land takes the seeds back.&quot;</li>
+<li><strong>Mechanic:</strong> Environmental decal only: when an enemy vehicle is destroyed, a small sunflower</li>
+</ul>
+<p>cluster fades in on the wreck site over ~30 s and stays. No stats, no buffs, no sound. Pure</p>
+<p>ground dressing on the existing wreck/decal framework, with a settings toggle to disable.</p>
+<ul>
+<li><strong>Tag:</strong> [EASY-MEDIUM] — decal-on-wreck pattern; needs one sunflower decal art pass.</li>
+<li><strong>Taste:</strong> <strong>FLAGGED — user decides.</strong> The line is beloved, but it is also a curse spoken about</li>
+</ul>
+<p>the dead; turning it into ambient decoration could read as mocking dead men or as honoring the</p>
+<p>woman who said it — the difference is execution. Lab recommendation: implement ONLY with the</p>
+<p>toggle defaulting ON, decal small and slow (growing, not erupting), zero audio, and a tooltip</p>
+<p>nowhere — it should be discovered, not announced. If it reads as celebration of death in any</p>
+<p>build, cut it. It is listed here because the user curates and because, done right, it is the</p>
+<p>crop&#39;s biggest &quot;wait, what was that?&quot; moment.</p>
+<p>---</p>
+  <div class="decide" data-id="ukrmod-review-006-1.5">
+    <button class="yes"   onclick="mark(this,'yes')">Yes â€” build it</button>
+    <button class="maybe" onclick="mark(this,'maybe')">Maybe</button>
+    <button class="no"    onclick="mark(this,'no')">No</button>
+  </div>
+</article>
+<article class="card" data-top="0" data-flagged="0" data-search="2.1 baba yaga — the night bomber  - **source:** ukraine's night-bombing heavy-lift hexacopters — converted agricultural-spray   frames — were nicknamed **baba yaga** by crews and became famous for silent night munition   drops on dug-in positions (documented by 2023–2024 reporting, incl. frontline embeds; the   folklore name is standard in ukrainian reporting on these drones). - **pitch:** grandma flies at 2 a.m. and drops something heavier than a lullaby. - **mechanic:** a dedicated night-bomber drone unit: slow, high payload, drops munitions   (bomb-class weapon on a hovering object — retail drop-weapon patterns exist), strong at night,   fragile to aa. voice set: dry, elderly-woman folklore lines (lyubo, lyubo — dears, dears).   distinct from the shipped fpv swarm: this is an *artillery* drone, not a kamikaze. - **tag:** [medium] — new drone object; reuses hover-object + drop-weapon patterns. - **taste:** high — folklore as morale is genuinely ukrainian, and the real crews chose the name   themselves. keep the voice warm and wry, never a witch caricature; no cackling. ">
+  <div class="area"></div>
+  <h3>2.1 â€” Baba Yaga — the night bomber</h3>
+  <div class="meta">
+  </div>
+<ul>
+<li><strong>Source:</strong> Ukraine&#39;s night-bombing heavy-lift hexacopters — converted agricultural-spray</li>
+</ul>
+<p>frames — were nicknamed <strong>Baba Yaga</strong> by crews and became famous for silent night munition</p>
+<p>drops on dug-in positions (documented by 2023–2024 reporting, incl. frontline embeds; the</p>
+<p>folklore name is standard in Ukrainian reporting on these drones).</p>
+<ul>
+<li><strong>Pitch:</strong> &quot;Grandma flies at 2 a.m. and drops something heavier than a lullaby.&quot;</li>
+<li><strong>Mechanic:</strong> A dedicated night-bomber drone unit: slow, high payload, drops munitions</li>
+</ul>
+<p>(bomb-class weapon on a hovering object — retail drop-weapon patterns exist), strong at night,</p>
+<p>fragile to AA. Voice set: dry, elderly-woman folklore lines (&quot;lyubo, lyubo&quot; — dears, dears).</p>
+<p>Distinct from the shipped FPV swarm: this is an *artillery* drone, not a kamikaze.</p>
+<ul>
+<li><strong>Tag:</strong> [MEDIUM] — new drone object; reuses hover-object + drop-weapon patterns.</li>
+<li><strong>Taste:</strong> HIGH — folklore as morale is genuinely Ukrainian, and the real crews chose the name</li>
+</ul>
+<p>themselves. Keep the voice warm and wry, never a witch caricature; no cackling.</p>
+  <div class="decide" data-id="ukrmod-review-006-2.1">
+    <button class="yes"   onclick="mark(this,'yes')">Yes â€” build it</button>
+    <button class="maybe" onclick="mark(this,'maybe')">Maybe</button>
+    <button class="no"    onclick="mark(this,'no')">No</button>
+  </div>
+</article>
+<article class="card" data-top="0" data-flagged="0" data-search="2.2 the stugna operator watches tv  - **source:** in the war's early weeks a video went viral worldwide: a ukrainian **stugna-p**   atgm operator watching a tv soap on his laptop while the missile was in flight, then turning   calmly to watch the hit on screen (documented by major international outlets, feb–mar 2022).   the missile is guided from a remote console — the operator is genuinely not at the launch tube. - **pitch:** he fires, checks the telly, and turns back for the impact. - **mechanic:** personality-first atgm team: the remote-guided atgm platform gets (a) a distinct   guided-missile trace the player can steer-class feel from, and (b) an idle animation where one   crewman sits at a console watching a tiny screen; on firing, he settles in. if animation   budget is tight, the fallback is text-only: unit tooltip + a unique tv static voice line on   order-confirm. - **tag:** [medium] — idle-anim + weapon-trace work; text fallback is [easy]. - **taste:** high — the real crews made the joke themselves; the mod is retelling their joke with   them, not at them. keep the soap generic; no real actor/content shown. ">
+  <div class="area"></div>
+  <h3>2.2 â€” The Stugna Operator Watches TV</h3>
+  <div class="meta">
+  </div>
+<ul>
+<li><strong>Source:</strong> In the war&#39;s early weeks a video went viral worldwide: a Ukrainian <strong>Stugna-P</strong></li>
+</ul>
+<p>ATGM operator watching a TV soap on his laptop while the missile was in flight, then turning</p>
+<p>calmly to watch the hit on screen (documented by major international outlets, Feb–Mar 2022).</p>
+<p>The missile is guided from a remote console — the operator is genuinely not at the launch tube.</p>
+<ul>
+<li><strong>Pitch:</strong> &quot;He fires, checks the telly, and turns back for the impact.&quot;</li>
+<li><strong>Mechanic:</strong> Personality-first ATGM team: the remote-guided ATGM platform gets (a) a distinct</li>
+</ul>
+<p>guided-missile trace the player can steer-class feel from, and (b) an idle animation where one</p>
+<p>crewman sits at a console watching a tiny screen; on firing, he &quot;settles in.&quot; If animation</p>
+<p>budget is tight, the fallback is text-only: unit tooltip + a unique &quot;TV static&quot; voice line on</p>
+<p>order-confirm.</p>
+<ul>
+<li><strong>Tag:</strong> [MEDIUM] — idle-anim + weapon-trace work; text fallback is [EASY].</li>
+<li><strong>Taste:</strong> HIGH — the real crews made the joke themselves; the mod is retelling their joke with</li>
+</ul>
+<p>them, not at them. Keep the soap generic; no real actor/content shown.</p>
+  <div class="decide" data-id="ukrmod-review-006-2.2">
+    <button class="yes"   onclick="mark(this,'yes')">Yes â€” build it</button>
+    <button class="maybe" onclick="mark(this,'maybe')">Maybe</button>
+    <button class="no"    onclick="mark(this,'no')">No</button>
+  </div>
+</article>
+<article class="card" data-top="0" data-flagged="0" data-search="2.3 the base cat  - **source:** ukrainian positions adopt cats — trench cats are a standing photo-reportage genre   of this war (documented continuously 2022–2026 by embeds and unit social media). - **pitch:** there is a cat. it does nothing. it is the best unit in the game. - **mechanic:** a small cat ambient unit owned by the player, spawns once per base, wanders   between buildings, sleeps in sun spots, completely invulnerable and interactive with nothing.   absolutely no stats. discoverability is the mechanic: players find it 20 minutes in and lose   their minds. optional upgrade in the same spirit: infantry squads idle with a shared thermos   tea animation (trench-life texture, documented). - **tag:** [medium] — one ambient creature object + idle anims; no combat wiring. - **taste:** highest — pure charm, zero politics. the cat is never targetable by the ai; verify   pathing so it can't wander into fire lanes and get killed in a way that upsets. ">
+  <div class="area"></div>
+  <h3>2.3 â€” The Base Cat</h3>
+  <div class="meta">
+  </div>
+<ul>
+<li><strong>Source:</strong> Ukrainian positions adopt cats — trench cats are a standing photo-reportage genre</li>
+</ul>
+<p>of this war (documented continuously 2022–2026 by embeds and unit social media).</p>
+<ul>
+<li><strong>Pitch:</strong> &quot;There is a cat. It does nothing. It is the best unit in the game.&quot;</li>
+<li><strong>Mechanic:</strong> A small cat ambient unit owned by the player, spawns once per base, wanders</li>
+</ul>
+<p>between buildings, sleeps in sun spots, completely invulnerable and interactive with nothing.</p>
+<p>Absolutely no stats. Discoverability is the mechanic: players find it 20 minutes in and lose</p>
+<p>their minds. Optional upgrade in the same spirit: infantry squads idle with a shared thermos</p>
+<p>tea animation (trench-life texture, documented).</p>
+<ul>
+<li><strong>Tag:</strong> [MEDIUM] — one ambient creature object + idle anims; no combat wiring.</li>
+<li><strong>Taste:</strong> HIGHEST — pure charm, zero politics. The cat is never targetable by the AI; verify</li>
+</ul>
+<p>pathing so it can&#39;t wander into fire lanes and get &quot;killed&quot; in a way that upsets.</p>
+  <div class="decide" data-id="ukrmod-review-006-2.3">
+    <button class="yes"   onclick="mark(this,'yes')">Yes â€” build it</button>
+    <button class="maybe" onclick="mark(this,'maybe')">Maybe</button>
+    <button class="no"    onclick="mark(this,'no')">No</button>
+  </div>
+</article>
+<article class="card" data-top="0" data-flagged="0" data-search="2.4 roll of honour — veterans are named, and missed  - **source:** callsign culture is real and ubiquitous: ukrainian service members operate under   callsigns that appear in frontline reporting constantly (documented across 2022–2026 embeds).   no real individual names are used. - **pitch:** your veterans earn callsigns. when they fall, the game remembers. - **mechanic:** units reaching rank 5+ get a generated callsign (generic pool: kalyna,   kozak, sich, viter, batur — invented, folklore-flavored, never real callsigns of real   serving people). the score screen's end-of-match report lists fallen veterans by callsign and   kill count — a roll of honour block on the score screen (pairs with proposal 3.2). - **tag:** [easy] for callsigns (csf + veterancy titles); [medium] for score-screen wiring. - **taste:** high — naming the fallen (fictional callsigns only) is the dignity note the score   screen currently lacks. rule stands: no names of real, identifiable serving soldiers (same rule   as 005 §6.3).  --- ">
+  <div class="area"></div>
+  <h3>2.4 â€” Roll of Honour — veterans are named, and missed</h3>
+  <div class="meta">
+  </div>
+<ul>
+<li><strong>Source:</strong> Callsign culture is real and ubiquitous: Ukrainian service members operate under</li>
+</ul>
+<p>callsigns that appear in frontline reporting constantly (documented across 2022–2026 embeds).</p>
+<p>No real individual names are used.</p>
+<ul>
+<li><strong>Pitch:</strong> &quot;Your veterans earn callsigns. When they fall, the game remembers.&quot;</li>
+<li><strong>Mechanic:</strong> Units reaching rank 5+ get a generated callsign (generic pool: &quot;Kalyna,&quot;</li>
+</ul>
+<p>&quot;Kozak,&quot; &quot;Sich,&quot; &quot;Viter,&quot; &quot;Batur&quot; — invented, folklore-flavored, never real callsigns of real</p>
+<p>serving people). The score screen&#39;s end-of-match report lists fallen veterans by callsign and</p>
+<p>kill count — a roll of honour block on the score screen (pairs with proposal 3.2).</p>
+<ul>
+<li><strong>Tag:</strong> [EASY] for callsigns (csf + veterancy titles); [MEDIUM] for score-screen wiring.</li>
+<li><strong>Taste:</strong> HIGH — naming the fallen (fictional callsigns only) is the dignity note the score</li>
+</ul>
+<p>screen currently lacks. Rule stands: no names of real, identifiable serving soldiers (same rule</p>
+<p>as 005 &#167;6.3).</p>
+<p>---</p>
+  <div class="decide" data-id="ukrmod-review-006-2.4">
+    <button class="yes"   onclick="mark(this,'yes')">Yes â€” build it</button>
+    <button class="maybe" onclick="mark(this,'maybe')">Maybe</button>
+    <button class="no"    onclick="mark(this,'no')">No</button>
+  </div>
+</article>
+<article class="card" data-top="0" data-flagged="0" data-search="3.1 loading screens as stamps  - **source:** ukrposhta's wartime stamp programme became an art phenomenon in itself — small,   iconic, poster-composition designs (snake island stamp 2022 and the series that followed;   documented, incl. the 834,000-vote stamp contest covered in 005 §1.1). - **pitch:** every loading screen is a stamp that could be printed. - **mechanic:** art direction pass: loading screens composed as ukrposhta-style stamps — bold   minimal subject, perforated-frame border, small denomination corner (in hryvnia), one-line   caption. content = the mod's own units and moments (the decoy t-72, the night bomber, the   dragon's teeth line). no gameplay, pure presentation. - **tag:** [medium] — art only, no code. - **taste:** high — it borrows the *aesthetic discipline* of a beloved civic art programme. do   not fake ukrposhta logos or claim official connection; the framing text should say in the   style of. ">
+  <div class="area"></div>
+  <h3>3.1 â€” Loading Screens as Stamps</h3>
+  <div class="meta">
+  </div>
+<ul>
+<li><strong>Source:</strong> Ukrposhta&#39;s wartime stamp programme became an art phenomenon in itself — small,</li>
+</ul>
+<p>iconic, poster-composition designs (Snake Island stamp 2022 and the series that followed;</p>
+<p>documented, incl. the 834,000-vote stamp contest covered in 005 &#167;1.1).</p>
+<ul>
+<li><strong>Pitch:</strong> &quot;Every loading screen is a stamp that could be printed.&quot;</li>
+<li><strong>Mechanic:</strong> Art direction pass: loading screens composed as Ukrposhta-style stamps — bold</li>
+</ul>
+<p>minimal subject, perforated-frame border, small denomination corner (in hryvnia), one-line</p>
+<p>caption. Content = the mod&#39;s own units and moments (the decoy T-72, the night bomber, the</p>
+<p>dragon&#39;s teeth line). No gameplay, pure presentation.</p>
+<ul>
+<li><strong>Tag:</strong> [MEDIUM] — art only, no code.</li>
+<li><strong>Taste:</strong> HIGH — it borrows the *aesthetic discipline* of a beloved civic art programme. Do</li>
+</ul>
+<p>not fake Ukrposhta logos or claim official connection; the framing text should say &quot;in the</p>
+<p>style of.&quot;</p>
+  <div class="decide" data-id="ukrmod-review-006-3.1">
+    <button class="yes"   onclick="mark(this,'yes')">Yes â€” build it</button>
+    <button class="maybe" onclick="mark(this,'maybe')">Maybe</button>
+    <button class="no"    onclick="mark(this,'no')">No</button>
+  </div>
+</article>
+<article class="card" data-top="0" data-flagged="0" data-search="3.2 the score screen as trophy wall  - **source:** design-led; grounded in 005's own finding that the score screen is currently   generic (the mod already themes chrome elsewhere — v2.6/2.7 captures work by a-19). - **pitch:** end of match: not a spreadsheet. a war diary. - **mechanic:** score screen gains a themed report block alongside the stats: defence lines   held, drones flown, volunteers deployed, civilians delivered — plus the roll of honour   block (2.4) and one documentary-style line per category. the player's own match becomes a   story they screenshot and send to friends. - **tag:** [medium] — ui layout + csf strings; wiring to existing stat counters. - **taste:** high — the numbers are the player's own; the framing adds dignity, not propaganda.   avoid any casualties inflicted framing that reads as gore accounting; keep to units/vehicles. ">
+  <div class="area"></div>
+  <h3>3.2 â€” The Score Screen as Trophy Wall</h3>
+  <div class="meta">
+  </div>
+<ul>
+<li><strong>Source:</strong> design-led; grounded in 005&#39;s own finding that the score screen is currently</li>
+</ul>
+<p>generic (the mod already themes chrome elsewhere — v2.6/2.7 captures work by A-19).</p>
+<ul>
+<li><strong>Pitch:</strong> &quot;End of match: not a spreadsheet. A war diary.&quot;</li>
+<li><strong>Mechanic:</strong> Score screen gains a themed report block alongside the stats: &quot;Defence lines</li>
+</ul>
+<p>held,&quot; &quot;Drones flown,&quot; &quot;Volunteers deployed,&quot; &quot;Civilians delivered&quot; — plus the Roll of Honour</p>
+<p>block (2.4) and one documentary-style line per category. The player&#39;s own match becomes a</p>
+<p>story they screenshot and send to friends.</p>
+<ul>
+<li><strong>Tag:</strong> [MEDIUM] — UI layout + csf strings; wiring to existing stat counters.</li>
+<li><strong>Taste:</strong> HIGH — the numbers are the player&#39;s own; the framing adds dignity, not propaganda.</li>
+</ul>
+<p>Avoid any &quot;casualties inflicted&quot; framing that reads as gore accounting; keep to units/vehicles.</p>
+  <div class="decide" data-id="ukrmod-review-006-3.2">
+    <button class="yes"   onclick="mark(this,'yes')">Yes â€” build it</button>
+    <button class="maybe" onclick="mark(this,'maybe')">Maybe</button>
+    <button class="no"    onclick="mark(this,'no')">No</button>
+  </div>
+</article>
+<article class="card" data-top="1" data-flagged="0" data-search="3.3 chervona kalyna — the victory sting ⭐ (top 5, #5)  - **source:** **oi u luzi chervona kalyna** (oh, the red viburnum in the meadow) — a 1914   march-song (lyrics stepan charnetsky) revived in 2022 by musician andriy khlyvnyuk (of the   kiffness-collaborated a cappella version recorded while serving), sung by soldiers and crowds   worldwide, covered internationally through 2022–2024 (documented; khlyvnyuk later continued   recording from hospital after being wounded). - **pitch:** victory sounds like a song the whole world learned to sing. - **mechanic:** a bespoke victory sting: the kalyna chorus hook (the oi u luzi rise) as a short   a cappella-derived choral sting on the victory screen; defeat stays silent or low. audio work   only; no licensing claim — a short original recording inspired-by/hummed, or a licensed folk   arrangement if the user wants the real thing. - **tag:** [easy] — one audio asset + event wiring. - **taste:** highest — it is the war's sing-along anthem of resilience, and it earns the victory   screen an emotion. one rule: the sting is the *song's* melody (traditional/public-domain lyrical   line), not a commercial recording; credits line in the audio doc. ">
+  <div class="area"></div>
+  <h3>3.3 â€” Chervona Kalyna — the victory sting ⭐ (Top 5, #5)</h3>
+  <div class="meta">
+    <span class="tag top">TOP 5</span>
+  </div>
+<ul>
+<li><strong>Source:</strong> <strong>&quot;Oi u luzi chervona kalyna&quot;</strong> (&quot;Oh, the red viburnum in the meadow&quot;) — a 1914</li>
+</ul>
+<p>march-song (lyrics Stepan Charnetsky) revived in 2022 by musician Andriy Khlyvnyuk (of The</p>
+<p>Kiffness-collaborated a cappella version recorded while serving), sung by soldiers and crowds</p>
+<p>worldwide, covered internationally through 2022–2024 (documented; Khlyvnyuk later continued</p>
+<p>recording from hospital after being wounded).</p>
+<ul>
+<li><strong>Pitch:</strong> &quot;Victory sounds like a song the whole world learned to sing.&quot;</li>
+<li><strong>Mechanic:</strong> A bespoke victory sting: the Kalyna chorus hook (the &quot;oi u luzi&quot; rise) as a short</li>
+</ul>
+<p>a cappella-derived choral sting on the victory screen; defeat stays silent or low. Audio work</p>
+<p>only; no licensing claim — a short original recording inspired-by/hummed, or a licensed folk</p>
+<p>arrangement if the user wants the real thing.</p>
+<ul>
+<li><strong>Tag:</strong> [EASY] — one audio asset + event wiring.</li>
+<li><strong>Taste:</strong> HIGHEST — it is the war&#39;s sing-along anthem of resilience, and it earns the victory</li>
+</ul>
+<p>screen an emotion. One rule: the sting is the *song&#39;s* melody (traditional/public-domain lyrical</p>
+<p>line), not a commercial recording; credits line in the audio doc.</p>
+  <div class="decide" data-id="ukrmod-review-006-3.3">
+    <button class="yes"   onclick="mark(this,'yes')">Yes â€” build it</button>
+    <button class="maybe" onclick="mark(this,'maybe')">Maybe</button>
+    <button class="no"    onclick="mark(this,'no')">No</button>
+  </div>
+</article>
+<article class="card" data-top="0" data-flagged="0" data-search="3.4 shchedryk — the song the world forgot was ukrainian  - **source:** **shchedryk** — mykola leontovych's 1916 arrangement of a ukrainian folk chant,   premiered in kyiv; it toured the west, became known in english as **carol of the bells**   (english lyrics 1936), and is now hummed worldwide every december with most people unaware of   its origin (documented music history). - **pitch:** the world hums a ukrainian song and doesn't know it. you do. - **mechanic:** either (a) the defeat/loading sting, or (b) a december seasonal variant of the   victory sting (3.3) rendered in the shchedryk four-note figure. audio only. pairs with 3.3 as   the mod's two songs identity: kalyna for defiance, shchedryk for the wider world. - **tag:** [easy] — one audio asset. - **taste:** high — quiet cultural ownership, no lecture attached; the tooltip (if any) says one   sentence. do not belabour it.  --- ">
+  <div class="area"></div>
+  <h3>3.4 â€” Shchedryk — the song the world forgot was Ukrainian</h3>
+  <div class="meta">
+  </div>
+<ul>
+<li><strong>Source:</strong> <strong>Shchedryk</strong> — Mykola Leontovych&#39;s 1916 arrangement of a Ukrainian folk chant,</li>
+</ul>
+<p>premiered in Kyiv; it toured the West, became known in English as <strong>&quot;Carol of the Bells&quot;</strong></p>
+<p>(English lyrics 1936), and is now hummed worldwide every December with most people unaware of</p>
+<p>its origin (documented music history).</p>
+<ul>
+<li><strong>Pitch:</strong> &quot;The world hums a Ukrainian song and doesn&#39;t know it. You do.&quot;</li>
+<li><strong>Mechanic:</strong> Either (a) the defeat/loading sting, or (b) a December seasonal variant of the</li>
+</ul>
+<p>victory sting (3.3) rendered in the Shchedryk four-note figure. Audio only. Pairs with 3.3 as</p>
+<p>the mod&#39;s &quot;two songs&quot; identity: Kalyna for defiance, Shchedryk for the wider world.</p>
+<ul>
+<li><strong>Tag:</strong> [EASY] — one audio asset.</li>
+<li><strong>Taste:</strong> HIGH — quiet cultural ownership, no lecture attached; the tooltip (if any) says one</li>
+</ul>
+<p>sentence. Do not belabour it.</p>
+<p>---</p>
+  <div class="decide" data-id="ukrmod-review-006-3.4">
+    <button class="yes"   onclick="mark(this,'yes')">Yes â€” build it</button>
+    <button class="maybe" onclick="mark(this,'maybe')">Maybe</button>
+    <button class="no"    onclick="mark(this,'no')">No</button>
+  </div>
+</article>
+<article class="card" data-top="0" data-flagged="0" data-search="4.1 the road signs are gone  - **source:** in the invasion's first weeks ukraine removed, flipped and defaced road signs and   painted improvised directions to deny russian columns navigation; the state road agency   publicly asked citizens to help (documented feb–mar 2022, widely). sign warfare became one of   the invasion's opening images. - **pitch:** a map where the signs have been taken down — and one sign, spelled correctly. - **mechanic:** battlefield dressing set: (a) road-sign props with hanging blank faces / torn   posts along roads on mod maps; (b) one intact sign per map that reads correctly — kyiv (the   official spelling; the kyivnotkiev campaign is documented), never kiev; (c) small hand-painted   arrow props. pure props + tooltip lore line. - **tag:** [easy-medium] — prop/texturing pass on mod maps. - **taste:** high — it tells the invasion's first-week story without a single word of exposition.   never place a defaced sign that mocks the russian language itself; the joke is the absence. ">
+  <div class="area"></div>
+  <h3>4.1 â€” The Road Signs Are Gone</h3>
+  <div class="meta">
+  </div>
+<ul>
+<li><strong>Source:</strong> In the invasion&#39;s first weeks Ukraine removed, flipped and defaced road signs and</li>
+</ul>
+<p>painted improvised directions to deny Russian columns navigation; the state road agency</p>
+<p>publicly asked citizens to help (documented Feb–Mar 2022, widely). Sign warfare became one of</p>
+<p>the invasion&#39;s opening images.</p>
+<ul>
+<li><strong>Pitch:</strong> &quot;A map where the signs have been taken down — and one sign, spelled correctly.&quot;</li>
+<li><strong>Mechanic:</strong> Battlefield dressing set: (a) road-sign props with hanging blank faces / torn</li>
+</ul>
+<p>posts along roads on mod maps; (b) one intact sign per map that reads correctly — &quot;KYIV&quot; (the</p>
+<p>official spelling; the KyivNotKiev campaign is documented), never &quot;Kiev&quot;; (c) small hand-painted</p>
+<p>arrow props. Pure props + tooltip lore line.</p>
+<ul>
+<li><strong>Tag:</strong> [EASY-MEDIUM] — prop/texturing pass on mod maps.</li>
+<li><strong>Taste:</strong> HIGH — it tells the invasion&#39;s first-week story without a single word of exposition.</li>
+</ul>
+<p>Never place a defaced sign that mocks the Russian language itself; the joke is the absence.</p>
+  <div class="decide" data-id="ukrmod-review-006-4.1">
+    <button class="yes"   onclick="mark(this,'yes')">Yes â€” build it</button>
+    <button class="maybe" onclick="mark(this,'maybe')">Maybe</button>
+    <button class="no"    onclick="mark(this,'no')">No</button>
+  </div>
+</article>
+<article class="card" data-top="0" data-flagged="0" data-search="4.2 povitryana tryvoga — bilingual eva  - **source:** air-raid alert announcements are ukrainian-first by design in ukraine; the kyiv   (not kiev) spelling standard is official since 2019 (documented). a-18's english eva set   already shipped; this adds the ukrainian phrase before it. - **pitch:** eva speaks ukrainian first. then, for the guests, english. - **mechanic:** key alert events play a short ukrainian voice phrase, then the existing english   clip: повітряна тривога before air-attack warnings; слава україні reserved for victory   only (paired with 3.3, and only as the closing sting — never as a unit line). implementer note:   reuse a-18's band-limiting pipeline for consistency. - **tag:** [easy] — audio clips + event wiring on the existing eva chain. - **taste:** high with one boundary: ukrainian phrases as *alerts and ceremony only* — never as   combat chatter, which would slide into costume. friends hear real ukrainian; ukrainian players   hear their own language respected as the primary one. ">
+  <div class="area"></div>
+  <h3>4.2 â€” &quot;Povitryana tryvoga&quot; — bilingual EVA</h3>
+  <div class="meta">
+  </div>
+<ul>
+<li><strong>Source:</strong> Air-raid alert announcements are Ukrainian-first by design in Ukraine; the Kyiv</li>
+</ul>
+<p>(not Kiev) spelling standard is official since 2019 (documented). A-18&#39;s English EVA set</p>
+<p>already shipped; this adds the Ukrainian phrase before it.</p>
+<ul>
+<li><strong>Pitch:</strong> &quot;EVA speaks Ukrainian first. Then, for the guests, English.&quot;</li>
+<li><strong>Mechanic:</strong> Key alert events play a short Ukrainian voice phrase, then the existing English</li>
+</ul>
+<p>clip: &quot;Повітряна тривога&quot; before air-attack warnings; &quot;Слава Україні&quot; reserved for victory</p>
+<p>only (paired with 3.3, and only as the closing sting — never as a unit line). Implementer note:</p>
+<p>reuse A-18&#39;s band-limiting pipeline for consistency.</p>
+<ul>
+<li><strong>Tag:</strong> [EASY] — audio clips + event wiring on the existing EVA chain.</li>
+<li><strong>Taste:</strong> HIGH with one boundary: Ukrainian phrases as *alerts and ceremony only* — never as</li>
+</ul>
+<p>combat chatter, which would slide into costume. Friends hear real Ukrainian; Ukrainian players</p>
+<p>hear their own language respected as the primary one.</p>
+  <div class="decide" data-id="ukrmod-review-006-4.2">
+    <button class="yes"   onclick="mark(this,'yes')">Yes â€” build it</button>
+    <button class="maybe" onclick="mark(this,'maybe')">Maybe</button>
+    <button class="no"    onclick="mark(this,'no')">No</button>
+  </div>
+</article>
+<article class="card" data-top="0" data-flagged="0" data-search="4.3 the war has a weather: distant artillery ambience  - **source:** frontline audio record: artillery is audible for kilometres and becomes background   — the war weather documented in audio diaries and embed reporting throughout the war. - **pitch:** you hear the war before you see it — and farther away, you barely hear it. - **mechanic:** a positional ambient layer: low, randomized distant rumble that gets denser and   nearer the closer the camera is to contested ground, and stops entirely near the player's own   rear areas (where it is quiet — that quiet is the tell). pure ambience; modulates off the   existing ambient-audio chain. - **tag:** [easy-medium] — audio scripting; no objects. - **taste:** high — it makes the map itself narrate the front line. keep volume low; ambience   that fights the music mix is a bug, not a feature.  --- ">
+  <div class="area"></div>
+  <h3>4.3 â€” The War Has a Weather: distant artillery ambience</h3>
+  <div class="meta">
+  </div>
+<ul>
+<li><strong>Source:</strong> frontline audio record: artillery is audible for kilometres and becomes background</li>
+</ul>
+<p>— the &quot;war weather&quot; documented in audio diaries and embed reporting throughout the war.</p>
+<ul>
+<li><strong>Pitch:</strong> &quot;You hear the war before you see it — and farther away, you barely hear it.&quot;</li>
+<li><strong>Mechanic:</strong> A positional ambient layer: low, randomized distant rumble that gets denser and</li>
+</ul>
+<p>nearer the closer the camera is to contested ground, and stops entirely near the player&#39;s own</p>
+<p>rear areas (where it is quiet — that quiet is the tell). Pure ambience; modulates off the</p>
+<p>existing ambient-audio chain.</p>
+<ul>
+<li><strong>Tag:</strong> [EASY-MEDIUM] — audio scripting; no objects.</li>
+<li><strong>Taste:</strong> HIGH — it makes the map itself narrate the front line. Keep volume low; ambience</li>
+</ul>
+<p>that fights the music mix is a bug, not a feature.</p>
+<p>---</p>
+  <div class="decide" data-id="ukrmod-review-006-4.3">
+    <button class="yes"   onclick="mark(this,'yes')">Yes â€” build it</button>
+    <button class="maybe" onclick="mark(this,'maybe')">Maybe</button>
+    <button class="no"    onclick="mark(this,'no')">No</button>
+  </div>
+</article>
+<article class="card" data-top="1" data-flagged="0" data-search="5.1 the dread suite — shahed buzz + the siren ⭐ (top 5, #3)  - **source:** the shahed-type loitering munition's two-stroke engine earned the nickname   moped/шахедомобіль in ukrainian usage — people identify it by ear at night (documented   2022–2026 reporting). air-raid sirens: see 4.2. both sounds are instantly recognizable to   anyone who has followed this war at all. - **pitch:** two sounds your friends will already know: the moped in the dark, and the siren. - **mechanic:** (a) every enemy drone unit in the mod carries a distinctive looped buzz audible   at medium range — learned dread: players react to the sound before the minimap. (b) a one-shot   air-raid siren event (the actual siren *character*, not a stock klaxon) plays when the player's   base first comes under air attack each match, and a separate all-clear tone when the threat   ends. audio-event wiring on existing objects. - **tag:** [easy] — audio assets + event hooks; the buzz is a loop on the drone objects. - **taste:** high — dread by ear is the honest civilian experience of this war. rule: the siren   never plays as punishment mockery; it is information, exactly like the real thing. ">
+  <div class="area"></div>
+  <h3>5.1 â€” The Dread Suite — Shahed buzz + the siren ⭐ (Top 5, #3)</h3>
+  <div class="meta">
+    <span class="tag top">TOP 5</span>
+  </div>
+<ul>
+<li><strong>Source:</strong> The Shahed-type loitering munition&#39;s two-stroke engine earned the nickname</li>
+</ul>
+<p>&quot;moped&quot;/&quot;шахедомобіль&quot; in Ukrainian usage — people identify it by ear at night (documented</p>
+<p>2022–2026 reporting). Air-raid sirens: see 4.2. Both sounds are instantly recognizable to</p>
+<p>anyone who has followed this war at all.</p>
+<ul>
+<li><strong>Pitch:</strong> &quot;Two sounds your friends will already know: the moped in the dark, and the siren.&quot;</li>
+<li><strong>Mechanic:</strong> (a) Every enemy drone unit in the mod carries a distinctive looped buzz audible</li>
+</ul>
+<p>at medium range — learned dread: players react to the sound before the minimap. (b) A one-shot</p>
+<p>air-raid siren event (the actual siren *character*, not a stock klaxon) plays when the player&#39;s</p>
+<p>base first comes under air attack each match, and a separate &quot;all-clear&quot; tone when the threat</p>
+<p>ends. Audio-event wiring on existing objects.</p>
+<ul>
+<li><strong>Tag:</strong> [EASY] — audio assets + event hooks; the buzz is a loop on the drone objects.</li>
+<li><strong>Taste:</strong> HIGH — dread by ear is the honest civilian experience of this war. Rule: the siren</li>
+</ul>
+<p>never plays as punishment mockery; it is information, exactly like the real thing.</p>
+  <div class="decide" data-id="ukrmod-review-006-5.1">
+    <button class="yes"   onclick="mark(this,'yes')">Yes â€” build it</button>
+    <button class="maybe" onclick="mark(this,'maybe')">Maybe</button>
+    <button class="no"    onclick="mark(this,'no')">No</button>
+  </div>
+</article>
+<article class="card" data-top="0" data-flagged="0" data-search="5.2 the bayraktar song — kill-streak folk sting  - **source:** **bayraktar** — a folk-style song written by armed forces serviceman taras   borovok in mar 2022, celebrating the tb2; it went viral internationally within days   (documented by major outlets at the time). - **pitch:** every fifth drone kill hums the song. - **mechanic:** a kill-streak audio reward: when the player's drone units score n kills in a   window (say 5), a 2–3 second folk-guitar hook plays and a small on-screen text notes the   streak. cooldown-gated so it cannot loop. optional tie-in: the streak counter labels itself   with the unit's callsign (2.4 synergy). - **tag:** [easy] — audio asset + streak counter wiring. - **taste:** high — the song was written *by a soldier* as morale; using its hook credits that   tradition. rule: the hook is short and celebratory of the *aircraft*, never taunting the dead.  --- ">
+  <div class="area"></div>
+  <h3>5.2 â€” The Bayraktar Song — kill-streak folk sting</h3>
+  <div class="meta">
+  </div>
+<ul>
+<li><strong>Source:</strong> &quot;<strong>Bayraktar</strong>&quot; — a folk-style song written by Armed Forces serviceman Taras</li>
+</ul>
+<p>Borovok in Mar 2022, celebrating the TB2; it went viral internationally within days</p>
+<p>(documented by major outlets at the time).</p>
+<ul>
+<li><strong>Pitch:</strong> &quot;Every fifth drone kill hums the song.&quot;</li>
+<li><strong>Mechanic:</strong> A kill-streak audio reward: when the player&#39;s drone units score N kills in a</li>
+</ul>
+<p>window (say 5), a 2–3 second folk-guitar hook plays and a small on-screen text notes the</p>
+<p>streak. Cooldown-gated so it cannot loop. Optional tie-in: the streak counter labels itself</p>
+<p>with the unit&#39;s callsign (2.4 synergy).</p>
+<ul>
+<li><strong>Tag:</strong> [EASY] — audio asset + streak counter wiring.</li>
+<li><strong>Taste:</strong> HIGH — the song was written *by a soldier* as morale; using its hook credits that</li>
+</ul>
+<p>tradition. Rule: the hook is short and celebratory of the *aircraft*, never taunting the dead.</p>
+<p>---</p>
+  <div class="decide" data-id="ukrmod-review-006-5.2">
+    <button class="yes"   onclick="mark(this,'yes')">Yes â€” build it</button>
+    <button class="maybe" onclick="mark(this,'maybe')">Maybe</button>
+    <button class="no"    onclick="mark(this,'no')">No</button>
+  </div>
+</article>
+<article class="card" data-top="1" data-flagged="0" data-search="6.1 write on the shell ⭐ (top 5, #2)  - **source:** inscribing shells with messages before firing is a documented artillery tradition   of this war (photographed repeatedly in embed reporting 2022–2026; both the ritual and its   meaning — a message to the target — are part of frontline culture). the mod keeps it   soldier-to-soldier and player-voiced. - **pitch:** type your message once. your first barrage carries it. - **mechanic:** at match start (or via a one-time command) the player types up to ~24 characters;   their first artillery salvo of the match carries that text — displayed once as a brief floating   label on the first shell round / in the firing tooltip, then never again. implementation path:   a player-text variable surfaced through the existing floating-text / taunt-style text   machinery; needs one engineer probe to confirm the cleanest hook (b-10 domain). fallback if   text-on-shell proves dirty: the message appears once in the score screen diary (3.2) as the   first shell was written to: …. - **tag:** [medium] — text plumbing probe + display event. - **taste:** high with one guard: a small filter (no slurs; the war's actual vocabulary of   resistance is fine). messages are the player's own words to a military target — that is the   real tradition and the safe frame. never pre-fill suggested messages about anyone's death. ">
+  <div class="area"></div>
+  <h3>6.1 â€” Write on the Shell ⭐ (Top 5, #2)</h3>
+  <div class="meta">
+    <span class="tag top">TOP 5</span>
+  </div>
+<ul>
+<li><strong>Source:</strong> Inscribing shells with messages before firing is a documented artillery tradition</li>
+</ul>
+<p>of this war (photographed repeatedly in embed reporting 2022–2026; both the ritual and its</p>
+<p>meaning — a message to the target — are part of frontline culture). The mod keeps it</p>
+<p>soldier-to-soldier and player-voiced.</p>
+<ul>
+<li><strong>Pitch:</strong> &quot;Type your message once. Your first barrage carries it.&quot;</li>
+<li><strong>Mechanic:</strong> At match start (or via a one-time command) the player types up to ~24 characters;</li>
+</ul>
+<p>their first artillery salvo of the match carries that text — displayed once as a brief floating</p>
+<p>label on the first shell round / in the firing tooltip, then never again. Implementation path:</p>
+<p>a player-text variable surfaced through the existing floating-text / taunt-style text</p>
+<p>machinery; needs one engineer probe to confirm the cleanest hook (B-10 domain). Fallback if</p>
+<p>text-on-shell proves dirty: the message appears once in the score screen diary (3.2) as &quot;the</p>
+<p>first shell was written to: …&quot;.</p>
+<ul>
+<li><strong>Tag:</strong> [MEDIUM] — text plumbing probe + display event.</li>
+<li><strong>Taste:</strong> HIGH with one guard: a small filter (no slurs; the war&#39;s actual vocabulary of</li>
+</ul>
+<p>resistance is fine). Messages are the player&#39;s own words to a military target — that is the</p>
+<p>real tradition and the safe frame. Never pre-fill suggested messages about anyone&#39;s death.</p>
+  <div class="decide" data-id="ukrmod-review-006-6.1">
+    <button class="yes"   onclick="mark(this,'yes')">Yes â€” build it</button>
+    <button class="maybe" onclick="mark(this,'maybe')">Maybe</button>
+    <button class="no"    onclick="mark(this,'no')">No</button>
+  </div>
+</article>
+<article class="card" data-top="0" data-flagged="0" data-search="6.2 your callsign — name the hq, name the war  - **source:** callsign culture (see 2.4); plus the documented practice of units naming positions   and strongpoints (e.g., named strongpoint nicknames appear in frontline reporting throughout). - **pitch:** before the first shot, you choose the callsign. it follows you everywhere. - **mechanic:** match-start choice: the player picks or types a callsign (≤16 chars, filtered)   for their hq. it appears: on the hq tooltip (strongpoint [callsign]), in the score-screen   diary (3.2), on the roll of honour header (2.4), and in one eva-style line ([callsign] holds).   one persistent text variable; trivial per-match, huge ownership effect. - **tag:** [easy-medium] — text variable + tooltip/score-screen surfaces. - **taste:** high — it makes the army theirs in one field. same filter guard as 6.1. do not let   the ai players auto-generate offensive names.  --- ">
+  <div class="area"></div>
+  <h3>6.2 â€” Your Callsign — name the HQ, name the war</h3>
+  <div class="meta">
+  </div>
+<ul>
+<li><strong>Source:</strong> Callsign culture (see 2.4); plus the documented practice of units naming positions</li>
+</ul>
+<p>and strongpoints (e.g., named strongpoint nicknames appear in frontline reporting throughout).</p>
+<ul>
+<li><strong>Pitch:</strong> &quot;Before the first shot, you choose the callsign. It follows you everywhere.&quot;</li>
+<li><strong>Mechanic:</strong> Match-start choice: the player picks or types a callsign (≤16 chars, filtered)</li>
+</ul>
+<p>for their HQ. It appears: on the HQ tooltip (&quot;Strongpoint [callsign]&quot;), in the score-screen</p>
+<p>diary (3.2), on the Roll of Honour header (2.4), and in one EVA-style line (&quot;[callsign] holds&quot;).</p>
+<p>One persistent text variable; trivial per-match, huge ownership effect.</p>
+<ul>
+<li><strong>Tag:</strong> [EASY-MEDIUM] — text variable + tooltip/score-screen surfaces.</li>
+<li><strong>Taste:</strong> HIGH — it makes the army THEIRS in one field. Same filter guard as 6.1. Do not let</li>
+</ul>
+<p>the AI players auto-generate offensive names.</p>
+<p>---</p>
+  <div class="decide" data-id="ukrmod-review-006-6.2">
+    <button class="yes"   onclick="mark(this,'yes')">Yes â€” build it</button>
+    <button class="maybe" onclick="mark(this,'maybe')">Maybe</button>
+    <button class="no"    onclick="mark(this,'no')">No</button>
+  </div>
+</article>
+<article class="card" data-top="0" data-flagged="0" data-search="a.1 the last messages from azovstal ⚑  - **source:** final messages sent by defenders of the azovstal steelworks during the siege's end   (may 2022) are documented and were published with families' consent in specific cases. - **pitch (as proposed):** a death-sting or memorial moment using the words of real defenders. - **lab recommendation:** **do not implement as any in-match event.** real sacrifice of real,   named people is not a death animation. the honest outlet is textual and static: one loading-tip   memorial line (no names beyond those already publicly honored, or none at all), or nothing.   listed here because the mandate says propose everything; flagged because the discipline is   not optional. this is the crop's hard boundary case and it sets the pattern: **moments, not   monuments-to-the-dead-as-gameplay.**  --- ">
+  <div class="area"></div>
+  <h3>A.1 â€” The Last Messages from Azovstal ⚑</h3>
+  <div class="meta">
+  </div>
+<ul>
+<li><strong>Source:</strong> Final messages sent by defenders of the Azovstal steelworks during the siege&#39;s end</li>
+</ul>
+<p>(May 2022) are documented and were published with families&#39; consent in specific cases.</p>
+<ul>
+<li><strong>Pitch (as proposed):</strong> a death-sting or memorial moment using the words of real defenders.</li>
+<li><strong>Lab recommendation:</strong> <strong>Do not implement as any in-match event.</strong> Real sacrifice of real,</li>
+</ul>
+<p>named people is not a death animation. The honest outlet is textual and static: ONE loading-tip</p>
+<p>memorial line (no names beyond those already publicly honored, or none at all), or nothing.</p>
+<p>Listed here because the mandate says propose everything; flagged because the discipline is</p>
+<p>not optional. This is the crop&#39;s hard boundary case and it sets the pattern: **moments, not</p>
+<p>monuments-to-the-dead-as-gameplay.**</p>
+<p>---</p>
+  <div class="decide" data-id="ukrmod-review-006-A.1">
+    <button class="yes"   onclick="mark(this,'yes')">Yes â€” build it</button>
+    <button class="maybe" onclick="mark(this,'maybe')">Maybe</button>
+    <button class="no"    onclick="mark(this,'no')">No</button>
+  </div>
+</article>
+</div>
+  <div class="empty" id="none" style="display:none">Nothing matches that filter.</div>
+</main>
+<button class="export" onclick="exportChoices()">Export my choices</button>
+<script>
+  const KEY = 'ukrmod-review-combined';
+  const state = JSON.parse(localStorage.getItem(KEY) || '{}');
+  function paint(){
+    document.querySelectorAll('.decide').forEach(d => {
+      d.querySelectorAll('button').forEach(b => b.classList.remove('sel'));
+      if (state[d.dataset.id]) { const b = d.querySelector('button.' + state[d.dataset.id]); if (b) b.classList.add('sel'); }
+    });
+  }
+  function mark(btn, choice){
+    const d = btn.closest('.decide');
+    state[d.dataset.id] = choice;
+    localStorage.setItem(KEY, JSON.stringify(state));
+    paint();
+  }
+  function filterCards(){
+    const q = (document.getElementById('q').value || '').toLowerCase().trim();
+    const f = document.querySelector('.chip.on').dataset.f;
+    let shown = 0;
+    document.querySelectorAll('.card').forEach(c => {
+      let ok = !q || c.dataset.search.includes(q);
+      if (ok && f === 'top') ok = c.dataset.top === '1';
+      if (ok && f === 'flagged') ok = c.dataset.flagged === '1';
+      if (ok && f === 'new') ok = !state[c.querySelector('.decide').dataset.id];
+      c.style.display = ok ? '' : 'none';
+      if (ok) shown++;
+    });
+    document.getElementById('none').style.display = shown ? 'none' : '';
+  }
+  function setFilter(el){
+    document.querySelectorAll('.chip').forEach(c => c.classList.remove('on'));
+    el.classList.add('on'); filterCards();
+  }
+  function showSet(el, which){
+    document.querySelectorAll('.tab').forEach(t => t.classList.remove('on'));
+    el.classList.add('on');
+    document.querySelectorAll('.set').forEach(s => s.style.display = (s.dataset.set === which ? '' : 'none'));
+    filterCards();
+  }
+  function exportChoices(){
+    const order = Array.from(document.querySelectorAll('.decide')).map(d => d.dataset.id);
+    const lines = order.filter(id => state[id]).map(id => {
+      const card = document.querySelector('.decide[data-id="' + id + '"]').closest('.card');
+      const t = card.querySelector('h3').textContent.trim();
+      return id.padEnd(10) + state[id].toUpperCase().padEnd(6) + t;
+    });
+    if (!lines.length) { alert('No choices marked yet.'); return; }
+    const text = 'MY REVIEW CHOICES\n' + lines.join('\n');
+    navigator.clipboard.writeText(text).then(
+      () => alert('Copied â€” paste into chat.\n\n' + text),
+      () => { prompt('Copy this:', text); });
+  }
+  paint(); filterCards();
+</script>
+</body></html>

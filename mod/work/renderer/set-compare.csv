@@ -1,0 +1,3 @@
+"set","meanLum","meanSat","meanBgSD","maxPairCorr","maxPair","cellsAbove150","n"
+"RASTER (flat-look, shipped pipeline)","104.8","0.252","16.48","0.423","T64/T72","0","5"
+"GENERATED (grok-imagine-image-2.0, cropped)","55.5","0.18","4.51","0.174","T64/Pickup","0","5"

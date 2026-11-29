@@ -1,0 +1,15 @@
+# UKRCCX Track A texture manifest (authored by tools\CCXTextures.ps1)
+name	size	bytes	depicts
+ukr_ccx_dome.tga	128x128	65554	kaplytsia cupola: shingled wood + gold cross band (dome)
+ukr_ccx_dome_d.tga	128x128	65554	kaplytsia cupola, burnt (damaged)
+ukr_ccx_housetrim.tga	128x128	65554	khata whitewash parapet + cornice (player colour tints it gold)
+ukr_ccx_vyshyvanka.tga	128x128	65554	vyshyvanka cross-stitch frieze: diamonds + 8-point stars
+ukr_ccx_well.tga	128x128	65554	krynytsia timber: weathered posts + iron hoops
+ukr_ccx_tryzub.tga	128x128	65554	tryzub gilt relief plate on stone
+ukr_ccx_woodwall.tga	128x128	65554	Carpathian horizontal board sheathing
+ukr_ccx_sandbag.tga	128x128	65554	sandbag / HESCO courses
+ukr_ccx_conc.tga	128x128	65554	lime render + blue plinth band
+ukr_ccx_conc_d.tga	128x128	65554	lime render + blue plinth, burnt
+ukr_ccx_door.tga	128x128	65554	Carpathian plank door + iron straps + blue lintel
+ukr_ccx_door_d.tga	128x128	65554	Carpathian plank door, burnt (damaged)
+ukr_ccx_tower.tga	128x128	65554	bell tower: belfry opening / shingle spire / whitewashed shaft

@@ -1,0 +1,51 @@
+﻿=== What the four SideInfo SkillSets ask the AI to buy ===
+
+  Ukraine/set1             SCIENCE_ScudLauncher, SCIENCE_MarauderTank, SCIENCE_TechnicalTraining, SCIENCE_Hijacker, SCIENCE_RebelAmbush1, SCIENCE_EmergencyRepair1
+  Ukraine/set2             SCIENCE_ScudLauncher, SCIENCE_MarauderTank, SCIENCE_TechnicalTraining, SCIENCE_RebelAmbush2, SCIENCE_EmergencyRepair2, SCIENCE_GPSScrambler
+  UkraineHrom/set1         SCIENCE_ScudLauncher, SCIENCE_MarauderTank, SCIENCE_TechnicalTraining, SCIENCE_Hijacker, SCIENCE_RebelAmbush1, SCIENCE_EmergencyRepair1
+  UkraineHrom/set2         SCIENCE_ScudLauncher, SCIENCE_MarauderTank, SCIENCE_TechnicalTraining, SCIENCE_RebelAmbush2, SCIENCE_UkrDeepStrike, SCIENCE_EmergencyRepair2
+  UkraineMelnyk/set1       SCIENCE_ScudLauncher, SCIENCE_MarauderTank, SCIENCE_TechnicalTraining, SCIENCE_Hijacker, SCIENCE_RebelAmbush1, SCIENCE_EmergencyRepair1
+  UkraineMelnyk/set2       SCIENCE_ScudLauncher, SCIENCE_MarauderTank, SCIENCE_TechnicalTraining, SCIENCE_RebelAmbush2, SCIENCE_EmergencyRepair2, SCIENCE_GPSScrambler
+  UkraineZelenskyy/set1    SCIENCE_ScudLauncher, SCIENCE_MarauderTank, SCIENCE_TechnicalTraining, SCIENCE_Hijacker, SCIENCE_RebelAmbush1, SCIENCE_EmergencyRepair1
+  UkraineZelenskyy/set2    SCIENCE_ScudLauncher, SCIENCE_MarauderTank, SCIENCE_TechnicalTraining, SCIENCE_RebelAmbush2, SCIENCE_EmergencyRepair2, SCIENCE_GPSScrambler
+
+GLA science in SkillSet        consumer inside Ukraine?     verdict
+SCIENCE_ScudLauncher           none                         DEAD (no Ukraine consumer)
+SCIENCE_MarauderTank           none                         DEAD (no Ukraine consumer)
+SCIENCE_TechnicalTraining      none                         DEAD (no Ukraine consumer)
+SCIENCE_Hijacker               none                         DEAD (no Ukraine consumer)
+SCIENCE_RebelAmbush1           YES                          LIVE
+      -> = (UkraineHandwrittenButtons.ini)
+SCIENCE_RebelAmbush2           YES                          LIVE
+      -> = (UkraineHandwrittenButtons.ini); Ukr_GLACommandCenter/UpgradeOCL; Ukr_Hrom_UkraineCommandCenter/UpgradeOCL; Ukr_Melnik_UkraineCommandCenter/UpgradeOCL; Ukr_Zel_UkraineCommandCenter/UpgradeOCL
+SCIENCE_RebelAmbush3           YES                          LIVE
+      -> = (UkraineHandwrittenButtons.ini); Ukr_GLACommandCenter/UpgradeOCL; Ukr_Hrom_UkraineCommandCenter/UpgradeOCL; Ukr_Melnik_UkraineCommandCenter/UpgradeOCL; Ukr_Zel_UkraineCommandCenter/UpgradeOCL
+SCIENCE_EmergencyRepair1       none                         DEAD (no Ukraine consumer)
+SCIENCE_EmergencyRepair2       YES                          LIVE
+      -> Ukr_GLACommandCenter/UpgradeOCL; Ukr_Hrom_UkraineCommandCenter/UpgradeOCL; Ukr_Melnik_UkraineCommandCenter/UpgradeOCL; Ukr_Zel_UkraineCommandCenter/UpgradeOCL
+SCIENCE_EmergencyRepair3       YES                          LIVE
+      -> Ukr_GLACommandCenter/UpgradeOCL; Ukr_Hrom_UkraineCommandCenter/UpgradeOCL; Ukr_Melnik_UkraineCommandCenter/UpgradeOCL; Ukr_Zel_UkraineCommandCenter/UpgradeOCL
+SCIENCE_GPSScrambler           none                         DEAD (no Ukraine consumer)
+SCIENCE_CashBounty1            none                         DEAD (no Ukraine consumer)
+
+=== Ukraine sciences the AI never buys (in no SkillSet) ===
+  NOT-BOUGHT SCIENCE_UkrTerritorialDefence
+  NOT-BOUGHT SCIENCE_UkrRecon
+  NOT-BOUGHT SCIENCE_UkrSalvage
+  NOT-BOUGHT SCIENCE_UkrMotorPool
+  NOT-BOUGHT SCIENCE_UkrDrone1
+  NOT-BOUGHT SCIENCE_UkrDrone2
+  NOT-BOUGHT SCIENCE_UkrDrone3
+  NOT-BOUGHT SCIENCE_UkrArtillery1
+  NOT-BOUGHT SCIENCE_UkrArtillery2
+  NOT-BOUGHT SCIENCE_UkrSustainment1
+  NOT-BOUGHT SCIENCE_UkrSustainment2
+  NOT-BOUGHT SCIENCE_UkrSustainment3
+  NOT-BOUGHT SCIENCE_UkrAmmo
+  NOT-BOUGHT SCIENCE_UkrArmour
+  NOT-BOUGHT SCIENCE_UkrEW
+  NOT-BOUGHT SCIENCE_UkrCounterBattery
+  NOT-BOUGHT SCIENCE_UkrHimars
+  NOT-BOUGHT SCIENCE_UkrAir
+  NOT-BOUGHT SCIENCE_UkrDeepStrike2
+  NOT-BOUGHT SCIENCE_UkrMobilise

@@ -1,0 +1,280 @@
+﻿FILE: mod\work\baseart\Art\W3D\UVLiteTank.W3D  (38681 bytes)
++ HIERARCHY  id=0x00000100 size=2220 SUB
+  + HIERARCHY_HEADER  id=0x00000101 size=36 data
+    HIER_HEADER  V=262145 X=1229739605 NAME='TETANK'
+  + PIVOTS  id=0x00000102 size=1200 data
+  PIVOTS n=20: ROOTTRANSFORM, CHASSIS, TURRET01, MISSLERACK01, WEAPONA01, MISSILE, HOUSECOLOR02, TURRETEL, BARREL01, MUZZLE01, MUZZLEFX01, SMOKE01, TREADSL01, HOUSECOLOR01, TREADSR01, SMOKE04, SMOKE03, SMOKE02, TREADFX02, TREADFX01
+  + PIVOT_FIXUPS  id=0x00000103 size=960 data
++ MESH  id=0x00000000 size=1914 SUB
+  + MESH_HEADER3  id=0x0000001F size=116 data
+    MESH NAME='TREADSR01' CONTAINER='UVLITETANK' V=262146 Attr=0x0 Tris=18 Verts=26 VCh=0x1 FCh=0xC14E5CCA
+  + 0x00000002  id=0x00000002 size=312 data
+  + 0x00000003  id=0x00000003 size=312 data
+  + 0x00000020  id=0x00000020 size=576 data
+  + 0x00000022  id=0x00000022 size=104 data
+  + 0x00000028  id=0x00000028 size=16 data
+  + 0x0000002A  id=0x0000002A size=93 SUB
+  + 0x0000002B  id=0x0000002B size=85 SUB
+    + 0x0000002C  id=0x0000002C size=7 data
+    + 0x0000002D  id=0x0000002D size=32 data
+    + 0x0000002E  id=0x0000002E size=22 data
+  + 0x00000029  id=0x00000029 size=16 data
+  + TEXTURES  id=0x00000030 size=29 SUB
+  + TEXTURE  id=0x00000031 size=21 SUB
+    + TEXTURE_NAME  id=0x00000032 size=13 data
+    TEXTURE NAME='NVTreads.tga'
+  + 0x00000038  id=0x00000038 size=260 SUB
+  + 0x00000039  id=0x00000039 size=4 data
+  + 0x0000003A  id=0x0000003A size=4 data
+  + 0x00000048  id=0x00000048 size=228 SUB
+    + 0x00000049  id=0x00000049 size=4 data
+    + 0x0000004A  id=0x0000004A size=208 data
++ MESH  id=0x00000000 size=2391 SUB
+  + MESH_HEADER3  id=0x0000001F size=116 data
+    MESH NAME='HOUSECOLOR01' CONTAINER='UVLITETANK' V=262146 Attr=0x0 Tris=19 Verts=39 VCh=0x1 FCh=0xC0B6759B
+  + 0x00000002  id=0x00000002 size=468 data
+  + 0x00000003  id=0x00000003 size=468 data
+  + 0x00000020  id=0x00000020 size=608 data
+  + 0x00000022  id=0x00000022 size=156 data
+  + 0x00000028  id=0x00000028 size=16 data
+  + 0x0000002A  id=0x0000002A size=67 SUB
+  + 0x0000002B  id=0x0000002B size=59 SUB
+    + 0x0000002C  id=0x0000002C size=11 data
+    + 0x0000002D  id=0x0000002D size=32 data
+  + 0x00000029  id=0x00000029 size=16 data
+  + TEXTURES  id=0x00000030 size=32 SUB
+  + TEXTURE  id=0x00000031 size=24 SUB
+    + TEXTURE_NAME  id=0x00000032 size=16 data
+    TEXTURE NAME='Housecolor2.tga'
+  + 0x00000038  id=0x00000038 size=364 SUB
+  + 0x00000039  id=0x00000039 size=4 data
+  + 0x0000003A  id=0x0000003A size=4 data
+  + 0x00000048  id=0x00000048 size=332 SUB
+    + 0x00000049  id=0x00000049 size=4 data
+    + 0x0000004A  id=0x0000004A size=312 data
++ MESH  id=0x00000000 size=1914 SUB
+  + MESH_HEADER3  id=0x0000001F size=116 data
+    MESH NAME='TREADSL01' CONTAINER='UVLITETANK' V=262146 Attr=0x0 Tris=18 Verts=26 VCh=0x1 FCh=0xC14E5CCA
+  + 0x00000002  id=0x00000002 size=312 data
+  + 0x00000003  id=0x00000003 size=312 data
+  + 0x00000020  id=0x00000020 size=576 data
+  + 0x00000022  id=0x00000022 size=104 data
+  + 0x00000028  id=0x00000028 size=16 data
+  + 0x0000002A  id=0x0000002A size=93 SUB
+  + 0x0000002B  id=0x0000002B size=85 SUB
+    + 0x0000002C  id=0x0000002C size=7 data
+    + 0x0000002D  id=0x0000002D size=32 data
+    + 0x0000002E  id=0x0000002E size=22 data
+  + 0x00000029  id=0x00000029 size=16 data
+  + TEXTURES  id=0x00000030 size=29 SUB
+  + TEXTURE  id=0x00000031 size=21 SUB
+    + TEXTURE_NAME  id=0x00000032 size=13 data
+    TEXTURE NAME='NVTreads.tga'
+  + 0x00000038  id=0x00000038 size=260 SUB
+  + 0x00000039  id=0x00000039 size=4 data
+  + 0x0000003A  id=0x0000003A size=4 data
+  + 0x00000048  id=0x00000048 size=228 SUB
+    + 0x00000049  id=0x00000049 size=4 data
+    + 0x0000004A  id=0x0000004A size=208 data
++ MESH  id=0x00000000 size=785 SUB
+  + MESH_HEADER3  id=0x0000001F size=116 data
+    MESH NAME='MUZZLEFX01' CONTAINER='UVLITETANK' V=262146 Attr=0x1000 Tris=4 Verts=8 VCh=0x1 FCh=0xBBFDED58
+  + 0x00000002  id=0x00000002 size=96 data
+  + 0x00000003  id=0x00000003 size=96 data
+  + 0x00000020  id=0x00000020 size=128 data
+  + 0x00000022  id=0x00000022 size=32 data
+  + 0x00000028  id=0x00000028 size=16 data
+  + 0x0000002A  id=0x0000002A size=58 SUB
+  + 0x0000002B  id=0x0000002B size=50 SUB
+    + 0x0000002C  id=0x0000002C size=2 data
+    + 0x0000002D  id=0x0000002D size=32 data
+  + 0x00000029  id=0x00000029 size=16 data
+  + TEXTURES  id=0x00000030 size=31 SUB
+  + TEXTURE  id=0x00000031 size=23 SUB
+    + TEXTURE_NAME  id=0x00000032 size=15 data
+    TEXTURE NAME='EXTnkMzl01.tga'
+  + 0x00000038  id=0x00000038 size=116 SUB
+  + 0x00000039  id=0x00000039 size=4 data
+  + 0x0000003A  id=0x0000003A size=4 data
+  + 0x00000048  id=0x00000048 size=84 SUB
+    + 0x00000049  id=0x00000049 size=4 data
+    + 0x0000004A  id=0x0000004A size=64 data
++ MESH  id=0x00000000 size=1131 SUB
+  + MESH_HEADER3  id=0x0000001F size=116 data
+    MESH NAME='BARREL01' CONTAINER='UVLITETANK' V=262146 Attr=0x0 Tris=10 Verts=12 VCh=0x1 FCh=0x3EAC6FC2
+  + 0x00000002  id=0x00000002 size=144 data
+  + 0x00000003  id=0x00000003 size=144 data
+  + 0x00000020  id=0x00000020 size=320 data
+  + 0x00000022  id=0x00000022 size=48 data
+  + 0x00000028  id=0x00000028 size=16 data
+  + 0x0000002A  id=0x0000002A size=68 SUB
+  + 0x0000002B  id=0x0000002B size=60 SUB
+    + 0x0000002C  id=0x0000002C size=12 data
+    + 0x0000002D  id=0x0000002D size=32 data
+  + 0x00000029  id=0x00000029 size=16 data
+  + TEXTURES  id=0x00000030 size=31 SUB
+  + TEXTURE  id=0x00000031 size=23 SUB
+    + TEXTURE_NAME  id=0x00000032 size=15 data
+    TEXTURE NAME='UVLiteTank.tga'
+  + 0x00000038  id=0x00000038 size=148 SUB
+  + 0x00000039  id=0x00000039 size=4 data
+  + 0x0000003A  id=0x0000003A size=4 data
+  + 0x00000048  id=0x00000048 size=116 SUB
+    + 0x00000049  id=0x00000049 size=4 data
+    + 0x0000004A  id=0x0000004A size=96 data
++ MESH  id=0x00000000 size=1347 SUB
+  + MESH_HEADER3  id=0x0000001F size=116 data
+    MESH NAME='TURRETEL' CONTAINER='UVLITETANK' V=262146 Attr=0x0 Tris=10 Verts=18 VCh=0x1 FCh=0xBDFFC211
+  + 0x00000002  id=0x00000002 size=216 data
+  + 0x00000003  id=0x00000003 size=216 data
+  + 0x00000020  id=0x00000020 size=320 data
+  + 0x00000022  id=0x00000022 size=72 data
+  + 0x00000028  id=0x00000028 size=16 data
+  + 0x0000002A  id=0x0000002A size=68 SUB
+  + 0x0000002B  id=0x0000002B size=60 SUB
+    + 0x0000002C  id=0x0000002C size=12 data
+    + 0x0000002D  id=0x0000002D size=32 data
+  + 0x00000029  id=0x00000029 size=16 data
+  + TEXTURES  id=0x00000030 size=31 SUB
+  + TEXTURE  id=0x00000031 size=23 SUB
+    + TEXTURE_NAME  id=0x00000032 size=15 data
+    TEXTURE NAME='UVLiteTank.tga'
+  + 0x00000038  id=0x00000038 size=196 SUB
+  + 0x00000039  id=0x00000039 size=4 data
+  + 0x0000003A  id=0x0000003A size=4 data
+  + 0x00000048  id=0x00000048 size=164 SUB
+    + 0x00000049  id=0x00000049 size=4 data
+    + 0x0000004A  id=0x0000004A size=144 data
++ MESH  id=0x00000000 size=3164 SUB
+  + MESH_HEADER3  id=0x0000001F size=116 data
+    MESH NAME='HOUSECOLOR02' CONTAINER='UVLITETANK' V=262146 Attr=0x0 Tris=24 Verts=56 VCh=0x1 FCh=0xC08788AD
+  + 0x00000002  id=0x00000002 size=672 data
+  + 0x00000003  id=0x00000003 size=672 data
+  + 0x00000020  id=0x00000020 size=768 data
+  + 0x00000022  id=0x00000022 size=224 data
+  + 0x00000028  id=0x00000028 size=16 data
+  + 0x0000002A  id=0x0000002A size=68 SUB
+  + 0x0000002B  id=0x0000002B size=60 SUB
+    + 0x0000002C  id=0x0000002C size=12 data
+    + 0x0000002D  id=0x0000002D size=32 data
+  + 0x00000029  id=0x00000029 size=16 data
+  + TEXTURES  id=0x00000030 size=32 SUB
+  + TEXTURE  id=0x00000031 size=24 SUB
+    + TEXTURE_NAME  id=0x00000032 size=16 data
+    TEXTURE NAME='Housecolor2.tga'
+  + 0x00000038  id=0x00000038 size=500 SUB
+  + 0x00000039  id=0x00000039 size=4 data
+  + 0x0000003A  id=0x0000003A size=4 data
+  + 0x00000048  id=0x00000048 size=468 SUB
+    + 0x00000049  id=0x00000049 size=4 data
+    + 0x0000004A  id=0x0000004A size=448 data
++ MESH  id=0x00000000 size=1294 SUB
+  + MESH_HEADER3  id=0x0000001F size=116 data
+    MESH NAME='MISSILE' CONTAINER='UVLITETANK' V=262146 Attr=0x0 Tris=14 Verts=13 VCh=0x1 FCh=0xC07DB354
+  + 0x00000002  id=0x00000002 size=156 data
+  + 0x00000003  id=0x00000003 size=156 data
+  + 0x00000020  id=0x00000020 size=448 data
+  + 0x00000022  id=0x00000022 size=52 data
+  + 0x00000028  id=0x00000028 size=16 data
+  + 0x0000002A  id=0x0000002A size=65 SUB
+  + 0x0000002B  id=0x0000002B size=57 SUB
+    + 0x0000002C  id=0x0000002C size=9 data
+    + 0x0000002D  id=0x0000002D size=32 data
+  + 0x00000029  id=0x00000029 size=16 data
+  + TEXTURES  id=0x00000030 size=33 SUB
+  + TEXTURE  id=0x00000031 size=25 SUB
+    + TEXTURE_NAME  id=0x00000032 size=17 data
+    TEXTURE NAME='UVScorpion_m.tga'
+  + 0x00000038  id=0x00000038 size=156 SUB
+  + 0x00000039  id=0x00000039 size=4 data
+  + 0x0000003A  id=0x0000003A size=4 data
+  + 0x00000048  id=0x00000048 size=124 SUB
+    + 0x00000049  id=0x00000049 size=4 data
+    + 0x0000004A  id=0x0000004A size=104 data
++ MESH  id=0x00000000 size=1835 SUB
+  + MESH_HEADER3  id=0x0000001F size=116 data
+    MESH NAME='MISSLERACK01' CONTAINER='UVLITETANK' V=262146 Attr=0x0 Tris=14 Verts=28 VCh=0x1 FCh=0xBFFA885D
+  + 0x00000002  id=0x00000002 size=336 data
+  + 0x00000003  id=0x00000003 size=336 data
+  + 0x00000020  id=0x00000020 size=448 data
+  + 0x00000022  id=0x00000022 size=112 data
+  + 0x00000028  id=0x00000028 size=16 data
+  + 0x0000002A  id=0x0000002A size=68 SUB
+  + 0x0000002B  id=0x0000002B size=60 SUB
+    + 0x0000002C  id=0x0000002C size=12 data
+    + 0x0000002D  id=0x0000002D size=32 data
+  + 0x00000029  id=0x00000029 size=16 data
+  + TEXTURES  id=0x00000030 size=31 SUB
+  + TEXTURE  id=0x00000031 size=23 SUB
+    + TEXTURE_NAME  id=0x00000032 size=15 data
+    TEXTURE NAME='UVLiteTank.tga'
+  + 0x00000038  id=0x00000038 size=276 SUB
+  + 0x00000039  id=0x00000039 size=4 data
+  + 0x0000003A  id=0x0000003A size=4 data
+  + 0x00000048  id=0x00000048 size=244 SUB
+    + 0x00000049  id=0x00000049 size=4 data
+    + 0x0000004A  id=0x0000004A size=224 data
++ MESH  id=0x00000000 size=2187 SUB
+  + MESH_HEADER3  id=0x0000001F size=116 data
+    MESH NAME='TURRET01' CONTAINER='UVLITETANK' V=262146 Attr=0x0 Tris=16 Verts=36 VCh=0x1 FCh=0xC044C78C
+  + 0x00000002  id=0x00000002 size=432 data
+  + 0x00000003  id=0x00000003 size=432 data
+  + 0x00000020  id=0x00000020 size=512 data
+  + 0x00000022  id=0x00000022 size=144 data
+  + 0x00000028  id=0x00000028 size=16 data
+  + 0x0000002A  id=0x0000002A size=68 SUB
+  + 0x0000002B  id=0x0000002B size=60 SUB
+    + 0x0000002C  id=0x0000002C size=12 data
+    + 0x0000002D  id=0x0000002D size=32 data
+  + 0x00000029  id=0x00000029 size=16 data
+  + TEXTURES  id=0x00000030 size=31 SUB
+  + TEXTURE  id=0x00000031 size=23 SUB
+    + TEXTURE_NAME  id=0x00000032 size=15 data
+    TEXTURE NAME='UVLiteTank.tga'
+  + 0x00000038  id=0x00000038 size=340 SUB
+  + 0x00000039  id=0x00000039 size=4 data
+  + 0x0000003A  id=0x0000003A size=4 data
+  + 0x00000048  id=0x00000048 size=308 SUB
+    + 0x00000049  id=0x00000049 size=4 data
+    + 0x0000004A  id=0x0000004A size=288 data
++ MESH  id=0x00000000 size=17839 SUB
+  + MESH_HEADER3  id=0x0000001F size=116 data
+    MESH NAME='CHASSIS' CONTAINER='UVLITETANK' V=262146 Attr=0x0 Tris=180 Verts=325 VCh=0x1 FCh=0xC168F1DE
+  + 0x00000002  id=0x00000002 size=3900 data
+  + 0x00000003  id=0x00000003 size=3900 data
+  + 0x00000020  id=0x00000020 size=5760 data
+  + 0x00000022  id=0x00000022 size=1300 data
+  + 0x00000028  id=0x00000028 size=16 data
+  + 0x0000002A  id=0x0000002A size=68 SUB
+  + 0x0000002B  id=0x0000002B size=60 SUB
+    + 0x0000002C  id=0x0000002C size=12 data
+    + 0x0000002D  id=0x0000002D size=32 data
+  + 0x00000029  id=0x00000029 size=16 data
+  + TEXTURES  id=0x00000030 size=31 SUB
+  + TEXTURE  id=0x00000031 size=23 SUB
+    + TEXTURE_NAME  id=0x00000032 size=15 data
+    TEXTURE NAME='UVLiteTank.tga'
+  + 0x00000038  id=0x00000038 size=2652 SUB
+  + 0x00000039  id=0x00000039 size=4 data
+  + 0x0000003A  id=0x0000003A size=4 data
+  + 0x00000048  id=0x00000048 size=2620 SUB
+    + 0x00000049  id=0x00000049 size=4 data
+    + 0x0000004A  id=0x0000004A size=2600 data
++ HLOD  id=0x00000700 size=556 SUB
+  + HLOD_HEADER  id=0x00000701 size=40 data
+    HLOD NAME='UVLITETANK'  HIERARCHY='UVLITETANK'  Version=65536  LODs=1
+  + HLOD_LOD_ARRAY  id=0x00000702 size=500 SUB
+  + HLOD_ARRAY_HEADER  id=0x00000703 size=8 data
+  + HLOD_SUB_OBJECT  id=0x00000704 size=36 data
+  + HLOD_SUB_OBJECT  id=0x00000704 size=36 data
+  + HLOD_SUB_OBJECT  id=0x00000704 size=36 data
+  + HLOD_SUB_OBJECT  id=0x00000704 size=36 data
+  + HLOD_SUB_OBJECT  id=0x00000704 size=36 data
+  + HLOD_SUB_OBJECT  id=0x00000704 size=36 data
+  + HLOD_SUB_OBJECT  id=0x00000704 size=36 data
+  + HLOD_SUB_OBJECT  id=0x00000704 size=36 data
+  + HLOD_SUB_OBJECT  id=0x00000704 size=36 data
+  + HLOD_SUB_OBJECT  id=0x00000704 size=36 data
+  + HLOD_SUB_OBJECT  id=0x00000704 size=36 data
+
+DCG total vertices with color: 0

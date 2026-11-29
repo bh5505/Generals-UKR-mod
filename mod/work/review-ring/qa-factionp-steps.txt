@@ -1,0 +1,17 @@
+## Faction/general picker capture. The Solo Play pane rows (measured, 800x600):
+##   USA 142, GLA 174, CHINA 213, CHALLENGE 254, SKIRMISH 294, BACK 333
+## CHALLENGE is the general-picker screen that shows GeneralImage portraits and
+## MedallionRegular/Hilite/Select art per template - which is exactly the screen
+## the question "do Ukraine and Zelenskyy show the same image?" is about.
+size:0
+wait:1200
+nav:664,134
+wait:4500
+cap:FP-solo
+click:673,254
+wait:2500
+click:673,254
+wait:6000
+cap:FP-challenge
+wait:2000
+shot:FP-challenge2

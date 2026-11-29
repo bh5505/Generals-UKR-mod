@@ -1,0 +1,10 @@
+flag_128.png | 128x128 | 49.2 | 50.0 | flat flag, top blue #0057B7 / bottom yellow #FFD700, 1px AA divider at row 63
+flag_wave_256.png | 256x256 | 50.0 | 50.0 | waving flag, 2 sine folds, 20px Y distortion, luminance shading +15% crests / -15% fold backs
+cloth_128.png | 128x128 | 70.3 | 29.7 | blue canvas, yellow stripe lower 30%, woven crosshatch 2px lines +/-6%, 3 diagonal crease shadows -12%
+cloth_d_128.png | 128x128 | 70.3 | 29.7 | cloth variant dark weathered, -10% luminance overall
+cloth_e_128.png | 128x128 | 70.3 | 29.7 | cloth variant light, +5% luminance overall
+crate_128.png | 128x128 | 17.9 | 82.1 | yellow crate, plank seams every 32px 2px #2E3238 50% blend, blue border 6px thick inset 8px
+crate_r_128.png | 128x128 | 82.1 | 17.9 | inverted crate, blue base with yellow border, same seams
+sandbag_128.png | 128x128 | 44.3 | 2.6 | 3 rows staggered blue bags 40x24 r8, bottom 30% shade -30%, 2px dark gaps, 1px yellow rope at bag middles, gray #6E7A86 bg
+sandbag_d_128.png | 128x128 | 44.3 | 2.6 | sandbag variant dark weathered, -15% luminance overall
+tarp_256.png | 256x256 | 82.1 | 17.9 | blue tarp, 12px yellow border, trident watermark centered -20% luminance same hue, GDI+ paths

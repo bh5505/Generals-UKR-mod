@@ -1,0 +1,36 @@
+Ukr_HimarsBattery
+   GATE (inside Prerequisites) : SCIENCE_UkrHimars
+   prereq Object list          : Ukr_GLAArmsDealer Ukr_Zel_GLAArmsDealer Ukr_Hrom_GLAArmsDealer
+
+Ukr_GLAInfantryHijacker
+   GATE (inside Prerequisites) : SCIENCE_UkrSalvage
+   prereq Object list          : Ukr_GLABarracks Ukr_Melnik_GLABarracks | Ukr_GLAPalace
+
+Ukr_Vesna
+   GATE (inside Prerequisites) : SCIENCE_Rank3
+   prereq Object list          : Ukr_GLABarracks Ukr_Melnik_GLABarracks
+
+Ukr_GALightTank
+   GATE (inside Prerequisites) : SCIENCE_UkrMotorPool
+   prereq Object list          : Ukr_GLAArmsDealer Ukr_Zel_GLAArmsDealer Ukr_Hrom_GLAArmsDealer
+
+Ukr_GATankMarauder
+   GATE (inside Prerequisites) : SCIENCE_UkrMotorPool
+   prereq Object list          : Ukr_GLAArmsDealer Ukr_Zel_GLAArmsDealer Ukr_Hrom_GLAArmsDealer
+
+Ukr_ChinaJetMIG
+   GATE (inside Prerequisites) : SCIENCE_Rank3
+   prereq Object list          : Ukr_Airfield
+
+Ukr_FPVDrone
+   GATE (inside Prerequisites) : SCIENCE_UkrDrone1
+   prereq Object list          : Ukr_GLAArmsDealer Ukr_Zel_GLAArmsDealer Ukr_Hrom_GLAArmsDealer
+
+Ukr_SpyDrone
+   GATE (inside Prerequisites) : SCIENCE_UkrRecon
+   prereq Object list          : Ukr_Airfield Ukr_GLAArmsDealer Ukr_Zel_GLAArmsDealer Ukr_Hrom_GLAArmsDealer
+
+Ukr_Liutyi
+   GATE (inside Prerequisites) : SCIENCE_UkrDeepStrike
+   prereq Object list          : Ukr_GLACommandCenter Ukr_Zel_UkraineCommandCenter Ukr_Hrom_UkraineCommandCenter Ukr_Melnik_UkraineCommandCenter
+

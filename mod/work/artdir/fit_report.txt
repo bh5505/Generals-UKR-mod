@@ -1,0 +1,36 @@
+search window x 60..790  y 10..590
+
+=== per-row gold span (every 20th row) ===
+  rows containing gold: 427
+  widest row: y=292  x 121..676  span 556
+  topmost gold row: y=84  x 379..417
+  bottom gold row:  y=510  x 381..417
+
+=== per-column gold span at x=398 (every 10th row) ===
+  gold along the centre column: y 84..510
+
+=== fitted outer ring ===
+  centre (398.50, 297.00)   rx 278.00   ry 213.50   rx/ry 1.3021
+
+=== vertical band map through centre x=398.5 (0=black . / 1=gold G / 2=blue B / 3=other) ===
+  y    0..  82  ( 83 px)  black
+  y   83..  83  (  1 px)  other
+  y   84..  96  ( 13 px)  gold
+  y   97..  97  (  1 px)  other
+  y   98.. 184  ( 87 px)  black
+  y  185.. 186  (  2 px)  other
+  y  187.. 214  ( 28 px)  gold
+  y  215.. 215  (  1 px)  other
+  y  216.. 257  ( 42 px)  black
+  y  258.. 258  (  1 px)  other
+  y  259.. 268  ( 10 px)  gold
+  y  269.. 269  (  1 px)  other
+  y  270.. 333  ( 64 px)  black
+  y  334.. 334  (  1 px)  other
+  y  335.. 347  ( 13 px)  gold
+  y  348.. 496  (149 px)  black
+  y  497.. 497  (  1 px)  other
+  y  498.. 510  ( 13 px)  gold
+  y  511.. 598  ( 88 px)  black
+  y  599.. 599  (  1 px)  blue
+  y  600.. 617  ( 18 px)  black

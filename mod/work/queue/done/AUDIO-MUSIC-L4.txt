@@ -1,0 +1,66 @@
+# AUDIO-MUSIC-L4 — wire the Ukraine music tracks
+
+**Lane:** `Data\INI\PlayerTemplate\*` is **NOT mine** (L9 is the four audio INIs only).
+**Audio-lead proposes, integrator writes.** Nothing here has been applied.
+
+**Requested by:** audio-lead, 2026-11-29 (review round 6).
+**Reason:** all four Ukraine templates point `LoadScreenMusic` and `ScoreScreenMusic` at
+`Credits`, which resolves to retail `End_Credits.mp3` (Music.ini:209-210). The only music a
+Ukraine player hears is the game's outro cue, played on the way in. There is no in-match
+Ukraine music, and that is a *script* gap (see AUDIO-MUSIC-SCRIPT-L4.txt), not this one.
+
+## Preconditions (already done by audio-lead, in lane)
+
+1. `mod\work\audio\payload\Data\Audio\Tracks\UKR_Theme.mp3` — 3 078 940 bytes, 128.22 s
+2. `mod\work\audio\payload\Data\Audio\Tracks\UKR_Score.mp3` — 497 206 bytes, 20.65 s
+3. `mod\work\audio\payload\Data\INI\Music\UkrMusic.ini` — declares `UkrTheme`, `UkrScore`
+
+The payload directory is a ready overlay fragment: copy it over `mod\uk\` and those three
+files land at the correct paths. Nothing overwrites a retail file.
+
+## Exact edits — 8 lines, 4 files
+
+`mod\uk\Data\INI\PlayerTemplate\UkrainePlayerTemplate.ini`
+
+| Line | Current | New |
+|---|---|---|
+| 30 | `LoadScreenMusic   = Credits` | `LoadScreenMusic   = UkrTheme` |
+| 31 | `ScoreScreenMusic  = Credits` | `ScoreScreenMusic  = UkrScore` |
+| 63 | `LoadScreenMusic   = Credits` | `LoadScreenMusic   = UkrTheme` |
+| 64 | `ScoreScreenMusic  = Credits` | `ScoreScreenMusic  = UkrScore` |
+| 96 | `LoadScreenMusic   = Credits` | `LoadScreenMusic   = UkrTheme` |
+| 97 | `ScoreScreenMusic  = Credits` | `ScoreScreenMusic  = UkrScore` |
+| 129 | `LoadScreenMusic   = Credits` | `LoadScreenMusic   = UkrTheme` |
+| 130 | `ScoreScreenMusic  = Credits` | `ScoreScreenMusic  = UkrScore` |
+
+All four templates (Ukraine, UkraineZelenskyy, UkraineHrom, UkraineMelnyk) use the same
+track. Per-general variants are possible later by rendering a second theme; not needed for
+this pass.
+
+## Why this is safe
+
+- `LoadScreenMusic`/`ScoreScreenMusic` are plain `parseAsciiString` fields
+  (`PlayerTemplate.cpp:102-103`, GeneralsMD). They accept any track name.
+- Resolution is by name through `AudioManager::newAudioEventInfo`; an unknown name yields no
+  event info and therefore no sound, **not** a load error. So the failure mode of a typo is
+  silence, not a crash — which is why the byte-size check below matters.
+- `MultiPlayerLoadScreen::init` reads the value and starts the track, fading it when the
+  match begins (`LoadScreen.cpp:1311-1321`). Single-player load screen has no music call at
+  all (`LoadScreen.cpp:378`), so this field only affects multiplayer/skirmish loads.
+
+## Verification for whoever applies it
+
+After deploy, confirm inside the packed archive:
+
+```
+tools\BigIndex.ps1  -> Data\Audio\Tracks\UKR_Theme.mp3   3078940
+                       Data\Audio\Tracks\UKR_Score.mp3    497206
+                       Data\INI\Music\UkrMusic.ini
+```
+
+and confirm retail tracks are still present (the merge must not have dropped them):
+`Data\Audio\Tracks\GLA_02.mp3` etc. must still be listed.
+
+Audible check needs the game: start a skirmish as Ukraine and listen during the load screen.
+If nothing plays, the cause is a name mismatch, not a missing file — check the exact
+spelling `UkrTheme` against `UkrMusic.ini`.

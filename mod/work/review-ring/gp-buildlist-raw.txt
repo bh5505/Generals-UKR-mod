@@ -1,0 +1,43 @@
+﻿=== SkirmishBuildList Ukraine (from mod\uk\...\UkraineAIData.ini) ===
+  Ukr_GLACommandCenter               AutomaticallyBuild=Yes  InitiallyBuilt=No
+  Ukr_GLAArmsDealer                  AutomaticallyBuild=No   InitiallyBuilt=No
+  Ukr_GLAArmsDealer                  AutomaticallyBuild=No   InitiallyBuilt=No
+  Ukr_GLAArmsDealer                  AutomaticallyBuild=No   InitiallyBuilt=No
+  Ukr_GLABarracks                    AutomaticallyBuild=No   InitiallyBuilt=No
+  Ukr_GLABlackMarket                 AutomaticallyBuild=No   InitiallyBuilt=No
+  Ukr_GLABlackMarket                 AutomaticallyBuild=No   InitiallyBuilt=No
+  Ukr_GLABlackMarket                 AutomaticallyBuild=No   InitiallyBuilt=No
+  Ukr_GLABlackMarket                 AutomaticallyBuild=No   InitiallyBuilt=No
+  Ukr_HimarsBattery                  AutomaticallyBuild=No   InitiallyBuilt=No
+  Ukr_GLAPalace                      AutomaticallyBuild=No   InitiallyBuilt=No
+  Ukr_GLATunnelNetwork               AutomaticallyBuild=No   InitiallyBuilt=No
+  Ukr_GLABlackMarket                 AutomaticallyBuild=No   InitiallyBuilt=No
+  Ukr_GLATunnelNetwork               AutomaticallyBuild=No   InitiallyBuilt=No
+  ----
+  TOTAL entries                      14
+    Ukr_GLAArmsDealer              x3
+    Ukr_GLABarracks                x1
+    Ukr_GLABlackMarket             x5
+    Ukr_GLACommandCenter           x1
+    Ukr_GLAPalace                  x1
+    Ukr_GLATunnelNetwork           x2
+    Ukr_HimarsBattery              x1
+
+=== SkirmishBuildList GLA (retail) ===
+  TOTAL entries                      14
+    GLAArmsDealer                  x3
+    GLABarracks                    x1
+    GLABlackMarket                 x5
+    GLACommandCenter               x1
+    GLAPalace                      x1
+    GLAScudStorm                   x1
+    GLATunnelNetwork               x2
+
+=== DIFF: building classes retail GLA has that Ukraine's list lacks (normalised) ===
+  MISSING CLASS: GLAArmsDealer (retail x3)
+  MISSING CLASS: GLABarracks (retail x1)
+  MISSING CLASS: GLABlackMarket (retail x5)
+  MISSING CLASS: GLACommandCenter (retail x1)
+  MISSING CLASS: GLAPalace (retail x1)
+  MISSING CLASS: GLAScudStorm (retail x1)
+  MISSING CLASS: GLATunnelNetwork (retail x2)

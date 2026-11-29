@@ -1,0 +1,4 @@
+mod\work\round6\out\ukr_port_cmdcenter.tga
+mod\work\round6\out\ukr_port_officershouse.tga
+mod\work\round6\out\ukr_port_shtab.tga
+mod\work\round6\out\ukr_port_ccrear.tga

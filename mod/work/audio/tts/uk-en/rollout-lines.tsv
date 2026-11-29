@@ -1,0 +1,137 @@
+ukwsea	UkrWorkerVoiceSelect	Builder here.
+ukwseb	UkrWorkerVoiceSelect	Ready to work.
+ukwmoa	UkrWorkerVoiceMove	Going to site.
+ukwmob	UkrWorkerVoiceMove	Moving.
+ukwmua	UkrWorkerVoiceMoveUpgraded	Quick march!
+ukwfea	UkrWorkerVoiceFear	We must run!
+ukwbca	UkrWorkerVoiceBuildComplete	Building complete.
+ukwbna	UkrWorkerVoiceBuildNot	Cannot build there.
+ukwcma	UkrWorkerVoiceClearMine	Clearing mines.
+ukwcra	UkrWorkerVoiceCreate	Builder ready.
+ukwrea	UkrWorkerVoiceRepair	Repairing.
+ukwsua	UkrWorkerVoiceSupply	Collecting supplies.
+ukwbua	UkrWorkerVoiceBuild	Building now.
+ukwgaa	UkrWorkerVoiceGarrison	Going inside.
+ukwsda	UkrWorkerVoiceSuppliesDepleted	Supplies are gone.
+ukmsea	UkrAngryMobVoiceSelect	We are many!
+ukmseb	UkrAngryMobVoiceSelect	The crowd is angry.
+ukmmoa	UkrAngryMobVoiceMove	Forward!
+ukmmob	UkrAngryMobVoiceMove	This way!
+ukmata	UkrAngryMobVoiceAttack	Get them!
+ukmcra	UkrAngryMobVoiceCreate	The mob rises!
+uklhab	UkrBlackLotusVoiceHackBuilding	Hacking the building.
+uklhav	UkrBlackLotusVoiceHackVehicle	Disabling the vehicle.
+uklhac	UkrBlackLotusVoiceHackCash	Stealing the funds.
+ukbsea	UkrBombTruckVoiceSelect	Bomb truck here.
+ukbseb	UkrBombTruckVoiceSelect	Cargo checked.
+ukbmoa	UkrBombTruckVoiceMove	Moving the cargo.
+ukbmob	UkrBombTruckVoiceMove	En route.
+ukbata	UkrBombTruckVoiceAttack	Ramming target!
+ukbatb	UkrBombTruckVoiceAttack	Armed and ready!
+ukbcra	UkrBombTruckVoiceCreate	Bomb truck ready.
+ukbdsa	UkrBombTruckVoiceDisguise	Disguise engaged.
+ukasea	UkrCrusaderTankVoiceSelect	Armor here.
+ukaseb	UkrCrusaderTankVoiceSelect	Tank reporting.
+ukamoa	UkrCrusaderTankVoiceMove	Rolling out.
+ukamob	UkrCrusaderTankVoiceMove	Treads moving.
+ukaata	UkrCrusaderTankVoiceAttack	Firing main gun!
+ukabatb	UkrCrusaderTankVoiceAttack	Target in sights.
+ukacra	UkrCrusaderTankVoiceCreate	Tank ready.
+ukacua	UkrCrusaderTankVoiceCrush	Crushing.
+ukhsea	UkrHijackerVoiceSelect	Trophy team here.
+ukhseb	UkrHijackerVoiceSelect	Looking for a ride.
+ukhmoa	UkrHijackerVoiceMove	Moving quiet.
+ukhmob	UkrHijackerVoiceMove	On foot.
+ukhata	UkrHijackerVoiceAttack	Taking them down!
+ukhcra	UkrHijackerVoiceCreate	Trophy team ready.
+ukheaa	UkrHijackerVoiceEnter	Getting in.
+ukheha	UkrHijackerVoiceEnterHostile	Carjacking!
+ukhfea	UkrHijackerVoiceFear	We must run!
+ukhgaa	UkrHijackerVoiceGarrison	Hiding inside.
+ukmrsea	UkrMarauderTankVoiceSelect	Big gun ready.
+ukmrseb	UkrMarauderTankVoiceSelect	Marauder here.
+ukmrmoa	UkrMarauderTankVoiceMove	Repositioning.
+ukmrmob	UkrMarauderTankVoiceMove	Rolling.
+ukmrata	UkrMarauderTankVoiceAttack	Firing main gun!
+ukmrcra	UkrMarauderTankVoiceCreate	Marauder ready.
+ukmrcua	UkrMarauderTankVoiceCrush	Crushing.
+ukmrsaa	UkrMarauderTankVoiceSalvage	Salvaging parts.
+ukgsea	UkrMigVoiceSelect	MiG here.
+ukgseb	UkrMigVoiceSelect	Pilot reporting.
+ukgmoa	UkrMigVoiceMove	Vectoring in.
+ukgmob	UkrMigVoiceMove	Proceeding.
+ukgata	UkrMigVoiceAttack	Firing missiles!
+ukgatb	UkrMigVoiceAttack	Fox two!
+ukgaaa	UkrMigVoiceAttackAir	Engaging aircraft!
+ukgapa	UkrMigVoiceAirPatrol	On patrol.
+ukgcra	UkrMigVoiceCreate	MiG airborne.
+ukpeja	UkrPilotVoiceEject	Ejecting!
+ukqsea	UkrQuadCannonVoiceSelect	Shilka here.
+ukqseb	UkrQuadCannonVoiceSelect	Guns ready.
+ukqmoa	UkrQuadCannonVoiceMove	Repositioning.
+ukqmob	UkrQuadCannonVoiceMove	Moving.
+ukqata	UkrQuadCannonVoiceAttack	Firing!
+ukqatb	UkrQuadCannonVoiceAttack	Engaging!
+ukqaaa	UkrQuadCannonVoiceAttackAir	Aircraft targeted!
+ukqaab	UkrQuadCannonVoiceAttackAir	Guns up!
+ukqcra	UkrQuadCannonVoiceCreate	Shilka ready.
+ukqcua	UkrQuadCannonVoiceCrush	Crushing.
+ukqsaa	UkrQuadCannonVoiceSalvage	Salvaging parts.
+ukrgsea	UkrRPGTrooperVoiceSelect	Grenadier here.
+ukrgseb	UkrRPGTrooperVoiceSelect	RPG ready.
+ukrgmoa	UkrRPGTrooperVoiceMove	Moving.
+ukrgmob	UkrRPGTrooperVoiceMove	Relocating.
+ukrgata	UkrRPGTrooperVoiceAttack	Rocket away!
+ukrgatb	UkrRPGTrooperVoiceAttack	Firing!
+ukrgcra	UkrRPGTrooperVoiceCreate	Grenadier ready.
+ukrgfea	UkrRPGTrooperVoiceFear	Fall back!
+ukrggaa	UkrRPGTrooperVoiceGarrison	Going inside.
+ukssea	UkrSaboteurVoiceSelect	Diversant here.
+uksseb	UkrSaboteurVoiceSelect	Silent and ready.
+uksmoa	UkrSaboteurVoiceMove	Moving unseen.
+uksmob	UkrSaboteurVoiceMove	Quietly now.
+uksata	UkrSaboteurVoiceAttack	Sabotage!
+uksatb	UkrSaboteurVoiceAttack	Striking now.
+ukscra	UkrSaboteurVoiceCreate	Diversant ready.
+uksfea	UkrSaboteurVoiceFear	We must run!
+ukcsea	UkrScorpionTankVoiceSelect	Armor here.
+ukcseb	UkrScorpionTankVoiceSelect	Crew ready.
+ukcmoa	UkrScorpionTankVoiceMove	Rolling out.
+ukcmob	UkrScorpionTankVoiceMove	Moving.
+ukcata	UkrScorpionTankVoiceAttack	Firing!
+ukcatb	UkrScorpionTankVoiceAttack	Target acquired.
+ukccra	UkrScorpionTankVoiceCreate	Vehicle ready.
+ukccua	UkrScorpionTankVoiceCrush	Crushing.
+ukhmsea	UkrScudLauncherVoiceSelect	HIMARS here.
+ukhmseb	UkrScudLauncherVoiceSelect	Battery ready.
+ukhmmoa	UkrScudLauncherVoiceMove	Redeploying.
+ukhmmob	UkrScudLauncherVoiceMove	Moving.
+ukhmata	UkrScudLauncherVoiceAttack	Rockets away!
+ukhmatb	UkrScudLauncherVoiceAttack	Firing volley!
+ukhmcra	UkrScudLauncherVoiceCreate	HIMARS ready.
+ukhmcua	UkrScudLauncherVoiceCrush	Crushing.
+ukhmha	UkrScudLauncherVoiceModeHiEx	High-explosive rockets.
+ukhmaa	UkrScudLauncherVoiceModeAnthrax	Switching rocket type.
+ukzsea	UkrStingerSiteSelect	Stinger site ready.
+uktsa	UkrTechnicalVoiceSelect	Pickup here.
+uktsb	UkrTechnicalVoiceSelect	Gunner ready.
+uktma	UkrTechnicalVoiceMove	Rolling.
+uktmb	UkrTechnicalVoiceMove	Moving out.
+uktaa	UkrTechnicalVoiceAttack	Opening fire!
+uktab	UkrTechnicalVoiceAttack	Suppression fire!
+uktca	UkrTechnicalVoiceCreate	Pickup ready.
+uktva	UkrTechnicalVoiceSalvage	Salvaging parts.
+uktua	UkrTechnicalVoiceCrush	Crushing.
+uktla	UkrTechnicalVoiceUnload	Disembarking.
+ukfsea	UkrRaptorVoiceSelect	F-16 here.
+ukfseb	UkrRaptorVoiceSelect	Pilot ready.
+ukfmoa	UkrRaptorVoiceMove	Vectoring.
+ukfmob	UkrRaptorVoiceMove	Proceeding.
+ukfata	UkrRaptorVoiceAttack	Missiles away!
+ukfatb	UkrRaptorVoiceAttack	Fox two!
+ukfaaa	UkrRaptorVoiceAttackAir	Bogey engaged!
+ukfapa	UkrRaptorVoiceAirPatrol	On patrol.
+ukfcra	UkrRaptorVoiceCreate	F-16 airborne.
+ukflfa	UkrRaptorVoiceLowFuel	Fuel low.
+ukura	UkrScorpionTankVoiceUpgradeRocket	Armour-piercing shells loaded.
+ukurb	UkrRadarVanVoiceUpgradeRadarScan	Counter-battery systems online.

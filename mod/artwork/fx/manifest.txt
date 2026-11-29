@@ -1,0 +1,5 @@
+campfire_128.png | 128x128 | 58.1 | FF861FC3 | warm fire glow, radial cosine falloff, glow center (64,84), vertical stretch 1.6, +/-10% warm flicker noise
+lightbeam_128.png | 128x128 | 68.7 | FFFAD7C8 | searchlight beam, horizontal cosine falloff, center alpha 200 at x=64, +/-8% shimmer
+coplight_128.png | 128x128 | 28.0 | EBE6C878 | soft light pool, centered radial cosine-squared falloff, peak alpha 120
+damage_bits_128.png | 128x128 | 23.6 | 00000000 | 4 irregular charred smudges (55,48,44) + 12 scorch specks, middle-lower half
+atgradient_128.png | 128x128 | 127.5 | FFFFFF7E | vertical ambient ramp, white opaque top to transparent bottom, linear

@@ -1,0 +1,12 @@
+Data\Audio\Speech\ccruise01.wav	496	328744
+Data\Audio\Speech\ccruise02.wav	329240	610344
+Data\Audio\Speech\ccruise03.wav	939584	745624
+Data\Audio\Speech\ccruise04.wav	1685208	349956
+Data\Audio\Speech\cjetdiva.wav	2035164	562326
+Data\Audio\Speech\cjettaka.wav	2597492	209050
+Data\Audio\Speech\cplane01.wav	2806544	297130
+Data\Audio\Speech\cplane02.wav	3103676	635034
+Data\Audio\Speech\cplane03.wav	3738712	512154
+Data\Audio\Speech\csquflya.wav	4250868	863382
+Data\Audio\Speech\csquflyb.wav	5114252	1034726
+Data\Audio\Speech\usilence.wav	6148980	25572

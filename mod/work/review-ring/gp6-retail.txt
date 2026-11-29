@@ -1,0 +1,238 @@
+===== Object GLACommandCenter   [FactionBuilding.ini:1336]
+  BuildCost           = 2000
+  BuildTime           = 45.0
+  CommandSet          = GLACommandCenterCommandSet
+  VisionRange         = 300.0
+  KindOf              = PRELOAD STRUCTURE SELECTABLE IMMOBILE COMMANDCENTER CAPTURABLE FS_FACTORY AUTO_RALLYPOINT MP_COUNT_FOR_VICTORY SCORE_CREATE
+
+===== Object GLASupplyStash   [FactionBuilding.ini:19355]
+  BuildCost           = 1500
+  BuildTime           = 10.0
+  CommandSet          = GLASupplyStashCommandSet
+  VisionRange         = 200.0
+  KindOf              = PRELOAD STRUCTURE SELECTABLE IMMOBILE CASH_GENERATOR CAPTURABLE AUTO_RALLYPOINT MP_COUNT_FOR_VICTORY SCORE_CREATE CANNOT_BUILD_NEAR_SUPPLIES FS_SUPPLY_CENTER IGNORE_DOCKING_BONES
+
+===== Object GLABarracks   [FactionBuilding.ini:21987]
+  BuildCost        = 500
+  BuildTime        = 10.0
+  CommandSet       = GLABarracksCommandSet
+  VisionRange      = 200.0
+  KindOf          = PRELOAD STRUCTURE SELECTABLE IMMOBILE HEAL_PAD CAPTURABLE FS_FACTORY AUTO_RALLYPOINT MP_COUNT_FOR_VICTORY SCORE_CREATE FS_BARRACKS
+
+===== Object GLAArmsDealer   [FactionBuilding.ini:25030]
+  BuildCost        = 2500
+  BuildTime        = 15.0
+  CommandSet       = GLAArmsDealerCommandSet
+  VisionRange     = 200.0
+  KindOf            = PRELOAD STRUCTURE SELECTABLE IMMOBILE REPAIR_PAD CAPTURABLE FS_TECHNOLOGY AUTO_RALLYPOINT MP_COUNT_FOR_VICTORY SCORE_CREATE FS_FACTORY FS_WARFACTORY
+
+===== Object GLAPalace   [FactionBuilding.ini:16261]
+  BuildCost        = 2500
+  BuildTime        = 45.0
+  VisionRange     = 300.0
+  CommandSet = GLAPalaceCommandSet
+  KindOf          = PRELOAD STRUCTURE SELECTABLE IMMOBILE FS_TECHNOLOGY GARRISONABLE_UNTIL_DESTROYED IMMUNE_TO_CAPTURE MP_COUNT_FOR_VICTORY SCORE_CREATE FS_ADVANCED_TECH
+
+===== Object GLABlackMarket   [FactionBuilding.ini:9421]
+  BuildCost           = 2500
+  BuildTime           = 30.0
+  CommandSet          = GLABlackMarketCommandSet
+  VisionRange         = 200.0
+  KindOf              = PRELOAD STRUCTURE SELECTABLE IMMOBILE CAPTURABLE FS_TECHNOLOGY MP_COUNT_FOR_VICTORY SCORE_CREATE FS_BLACK_MARKET
+
+===== Object GLATunnelNetwork   [FactionBuilding.ini:14663]
+  BuildCost        = 800
+  BuildTime        = 15.0
+  VisionRange     = 200.0
+  Weapon = PRIMARY TunnelNetworkGun
+  CommandSet       = GLATunnelNetworkCommandSet
+  KindOf          = PRELOAD STRUCTURE SELECTABLE CAN_ATTACK ATTACK_NEEDS_LINE_OF_SIGHT IMMOBILE FS_BASE_DEFENSE IMMUNE_TO_CAPTURE SCORE_CREATE AUTO_RALLYPOINT
+
+===== Object GLAStingerSite   [FactionBuilding.ini:15717]
+  BuildCost           = 900
+  BuildTime           = 15.0
+  VisionRange         = 600.0
+  CommandSet          = GLAStingerSiteCommandSet
+  KindOf               = PRELOAD STRUCTURE SELECTABLE IMMOBILE FS_BASE_DEFENSE IMMUNE_TO_CAPTURE SPAWNS_ARE_THE_WEAPONS SCORE_CREATE
+
+===== Object GLAInfantryWorker   [GLAInfantry.ini:3490]
+  TransportSlotCount = 1
+  Weapon = PRIMARY None
+  Weapon = PRIMARY WorkerMineDisarmingWeapon
+  VisionRange = 100
+  BuildCost = 200
+  BuildTime = 3.0
+  CommandSet = GLAWorkerCommandSet
+  KindOf = PRELOAD SELECTABLE CAN_CAST_REFLECTIONS INFANTRY SALVAGER DOZER HARVESTER SCORE
+
+===== Object GLAInfantryRebel   [GLAInfantry.ini:3]
+  TransportSlotCount  = 1
+  Weapon = PRIMARY GLARebelMachineGun
+  VisionRange         = 150
+  BuildCost = 150
+  BuildTime = 5.0
+  CommandSet          = GLAInfantryRebelCommandSet
+  KindOf = PRELOAD SELECTABLE CAN_ATTACK ATTACK_NEEDS_LINE_OF_SIGHT CAN_CAST_REFLECTIONS INFANTRY SALVAGER SCORE
+
+===== Object GLAInfantryRPGTrooper  NOT FOUND
+===== Object GLAInfantryTerrorist   [GLAInfantry.ini:1207]
+  TransportSlotCount = 1
+  Weapon = PRIMARY TerroristSuicideWeapon
+  VisionRange = 150
+  BuildCost = 200
+  BuildTime = 5.0
+  CommandSet    = GLAInfantryTerroristCommandSet
+  KindOf = PRELOAD SELECTABLE CAN_ATTACK ATTACK_NEEDS_LINE_OF_SIGHT CAN_CAST_REFLECTIONS INFANTRY SALVAGER SCORE
+
+===== Object GLATankScorpion   [GLAVehicle.ini:3]
+  TransportSlotCount    = 3
+  Weapon = PRIMARY ScorpionTankGun
+  Weapon = SECONDARY None
+  Weapon = PRIMARY ScorpionTankGun
+  Weapon = SECONDARY ScorpionMissileWeapon
+  Weapon = PRIMARY ScorpionTankGunPlusOne
+  Weapon = SECONDARY None
+  Weapon = PRIMARY ScorpionTankGunPlusOne
+  Weapon = SECONDARY ScorpionMissileWeapon
+  Weapon = PRIMARY ScorpionTankGunPlusOne
+  Weapon = SECONDARY None
+  Weapon = PRIMARY ScorpionTankGunPlusOne
+  Weapon = SECONDARY ScorpionMissileWeaponPlusTwo
+  BuildCost       = 600
+  BuildTime       = 7.0
+  VisionRange     = 125
+  CommandSet      = GLATankScorpionCommandSet
+  KindOf = PRELOAD SELECTABLE CAN_ATTACK ATTACK_NEEDS_LINE_OF_SIGHT CAN_CAST_REFLECTIONS VEHICLE SALVAGER WEAPON_SALVAGER SCORE
+
+===== Object GLATankMarauder   [GLAVehicle.ini:5564]
+  TransportSlotCount    = 3
+  Weapon = PRIMARY MarauderTankGun
+  Weapon = PRIMARY MarauderTankGunUpgradeOne
+  Weapon = PRIMARY MarauderTankGunUpgradeTwo
+  BuildCost       = 800
+  BuildTime       = 10.0
+  VisionRange     = 125
+  CommandSet           = GLATankMarauderCommandSet
+  KindOf = PRELOAD SELECTABLE CAN_ATTACK ATTACK_NEEDS_LINE_OF_SIGHT CAN_CAST_REFLECTIONS SALVAGER WEAPON_SALVAGER VEHICLE SCORE
+
+===== Object GLAVehicleTechnical   [GLAVehicle.ini:4407]
+  BuildCost       = 500
+  BuildTime       = 5.0
+  KindOf = PRELOAD SELECTABLE CAN_ATTACK ATTACK_NEEDS_LINE_OF_SIGHT CAN_CAST_REFLECTIONS SALVAGER WEAPON_SALVAGER VEHICLE TRANSPORT
+
+===== Object GLAVehicleQuadCannon   [GLAVehicle.ini:3028]
+  TransportSlotCount = 3
+  Weapon = PRIMARY QuadCannonGun
+  Weapon = SECONDARY QuadCannonGunAir
+  Weapon = PRIMARY QuadCannonGunUpgradeOne
+  Weapon = SECONDARY QuadCannonGunUpgradeOneAir
+  Weapon = PRIMARY QuadCannonGunUpgradeTwo
+  Weapon = SECONDARY QuadCannonGunUpgradeTwoAir
+  BuildCost       = 700
+  BuildTime       = 6.0
+  VisionRange     = 150
+  CommandSet          = GLAVehicleQuadCannon
+  KindOf = PRELOAD SELECTABLE CAN_ATTACK ATTACK_NEEDS_LINE_OF_SIGHT CAN_CAST_REFLECTIONS SALVAGER WEAPON_SALVAGER VEHICLE SCORE
+
+===== Object GLAVehicleBombTruck   [GLAVehicle.ini:3739]
+  TransportSlotCount = 3
+  Weapon = PRIMARY SuicideWeapon
+  BuildCost       = 1200
+  BuildTime       = 15.0
+  VisionRange     = 150
+  CommandSet = GLAVehicleBombTruckCommandSet
+  KindOf = PRELOAD SELECTABLE CAN_ATTACK CAN_CAST_REFLECTIONS VEHICLE SALVAGER SCORE DISGUISER CANNOT_RETALIATE
+
+===== Object GLAVehicleScudLauncher   [GLAVehicle.ini:4094]
+  TransportSlotCount = 3
+  Weapon = PRIMARY SCUDLauncherGunExplosive
+  Weapon = SECONDARY SCUDLauncherGunToxin
+  Weapon = PRIMARY SCUDLauncherGunExplosive
+  Weapon = SECONDARY SCUDLauncherGunAnthrax
+  Weapon = PRIMARY SCUDLauncherGunExplosivePlusOne
+  Weapon = SECONDARY SCUDLauncherGunToxinPlusOne
+  Weapon = PRIMARY SCUDLauncherGunExplosivePlusOne
+  Weapon = SECONDARY SCUDLauncherGunAnthraxPlusOne
+  Weapon = PRIMARY SCUDLauncherGunExplosivePlusTwo
+  Weapon = SECONDARY SCUDLauncherGunToxinPlusTwo
+  Weapon = PRIMARY SCUDLauncherGunExplosivePlusTwo
+  Weapon = SECONDARY SCUDLauncherGunAnthraxPlusTwo
+  BuildCost       = 1200
+  BuildTime       = 15.0
+  VisionRange     = 180
+  CommandSet           = GLAVehicleScudLauncherCommandSet
+  KindOf = PRELOAD SELECTABLE CAN_ATTACK DONT_AUTO_CRUSH_INFANTRY CAN_CAST_REFLECTIONS VEHICLE SALVAGER WEAPON_SALVAGER SCORE
+
+===== Object ChinaJetMIG   [ChinaAir.ini:636]
+  TransportSlotCount      = 0
+  VisionRange             = 200.0
+  Weapon            = PRIMARY     NapalmMissileWeapon
+  Weapon            = PRIMARY     BlackNapalmMissileWeapon
+  BuildCost               = 1200
+  BuildTime               = 10
+  CommandSet             = ChinaJetMIGCommandSet
+  KindOf                 = PRELOAD CAN_CAST_REFLECTIONS CAN_ATTACK SELECTABLE VEHICLE SCORE AIRCRAFT
+
+===== Object AmericaJetF16  NOT FOUND
+===== Object AmericaJetRaptor   [AmericaAir.ini:477]
+  TransportSlotCount      = 0
+  VisionRange             = 200.0
+  Weapon                = PRIMARY RaptorJetMissileWeapon
+  BuildCost               = 1400
+  BuildTime               = 20
+  CommandSet              = AmericaJetRaptorCommandSet
+  KindOf                 = PRELOAD CAN_CAST_REFLECTIONS CAN_ATTACK SELECTABLE VEHICLE SCORE AIRCRAFT
+
+===== Object AmericaTankCrusader   [AmericaVehicle.ini:1371]
+  TransportSlotCount     = 3
+  Weapon               = PRIMARY CrusaderTankGun
+  BuildCost              = 900
+  BuildTime              = 10.0
+  VisionRange            = 150
+  CommandSet             = AmericaTankCrusaderCommandSet
+  KindOf                 = PRELOAD SELECTABLE CAN_ATTACK ATTACK_NEEDS_LINE_OF_SIGHT CAN_CAST_REFLECTIONS VEHICLE SCORE
+
+===== Object AmericaPatriotBattery   [FactionBuilding.ini:28472]
+  BuildCost        = 1000
+  BuildTime        = 25.0
+  Weapon              = PRIMARY     PatriotMissileWeapon
+  Weapon              = SECONDARY   PatriotMissileAssistWeapon
+  Weapon              = TERTIARY    PatriotMissileWeaponAir
+  VisionRange    = 360.0
+  CommandSet        = AmericaPatriotBatteryCommandSet
+  KindOf          = PRELOAD STRUCTURE SELECTABLE CAN_ATTACK ATTACK_NEEDS_LINE_OF_SIGHT IMMOBILE SCORE FS_TECHNOLOGY POWERED FS_BASE_DEFENSE IMMUNE_TO_CAPTURE
+
+===== Object AirF_AmericaPatriotBattery   [AirforceGeneral.ini:16206]
+  BuildCost        = 1000
+  BuildTime        = 25.0
+  Weapon              = PRIMARY     PatriotMissileWeapon
+  Weapon              = SECONDARY   PatriotMissileAssistWeapon
+  Weapon              = TERTIARY    PatriotMissileWeaponAir
+  VisionRange    = 360.0
+  CommandSet        = AmericaPatriotBatteryCommandSet
+  KindOf          = PRELOAD STRUCTURE SELECTABLE CAN_ATTACK ATTACK_NEEDS_LINE_OF_SIGHT IMMOBILE SCORE FS_TECHNOLOGY POWERED FS_BASE_DEFENSE IMMUNE_TO_CAPTURE
+
+===== Object GLAInfantrySaboteur   [GLAInfantry.ini:3878]
+  TransportSlotCount  = 1
+  VisionRange         = 150
+  BuildCost = 800
+  BuildTime = 15.0
+  CommandSet          = GLAInfantrySaboteurCommandSet
+  KindOf = PRELOAD SELECTABLE CAN_ATTACK ATTACK_NEEDS_LINE_OF_SIGHT CAN_CAST_REFLECTIONS INFANTRY SALVAGER SCORE
+
+===== Object GLAInfantryJarmenKell   [GLAInfantry.ini:371]
+  TransportSlotCount    = 1
+  Weapon = PRIMARY GLAJarmenKellRifle
+  Weapon = SECONDARY GLAJarmenKellVehiclePilotSniperRifle
+  VisionRange         = 200
+  BuildCost = 1500
+  BuildTime = 20.0
+  CommandSet          = GLAInfantryJarmenKellCommandSet
+  KindOf = PRELOAD SELECTABLE CAN_ATTACK ATTACK_NEEDS_LINE_OF_SIGHT CAN_CAST_REFLECTIONS INFANTRY SALVAGER STEALTH_GARRISON SCORE HERO CANNOT_RETALIATE
+
+===== Object GLAInfantryAngryMob  NOT FOUND
+===== Object GLAVehicleTechnical   [GLAVehicle.ini:4407]
+  BuildCost       = 500
+  BuildTime       = 5.0
+  KindOf = PRELOAD SELECTABLE CAN_ATTACK ATTACK_NEEDS_LINE_OF_SIGHT CAN_CAST_REFLECTIONS SALVAGER WEAPON_SALVAGER VEHICLE TRANSPORT
+

@@ -1,0 +1,414 @@
+toc entries   : 148   tocEnd=3791   filesize=2013170
+chunk    1 PlayerScriptsList  ver 5 size   1426302 at 3791
+chunk   98 ScriptsPlayers     ver 2 size       364 at 1430103
+chunk   99 ObjectsList        ver 3 size         0 at 1430477
+chunk  100 PolygonTriggers    ver 3 size         4 at 1430487
+chunk  101 ScriptTeams        ver 1 size    582645 at 1430501
+chunk  148 WaypointsList      ver 1 size         4 at 2013156
+PlayerScriptsList: 16 ScriptList entries
+ScriptsPlayers: dictCount=0 nameCount=16 ver=2
+   players[0] = ''
+   players[1] = 'SkirmishAmerica'
+   players[2] = 'SkirmishChina'
+   players[3] = 'SkirmishGLA'
+   players[4] = 'SkirmishAmericaAirForceGeneral'
+   players[5] = 'SkirmishAmericaLaserGeneral'
+   players[6] = 'SkirmishAmericaSuperWeaponGeneral'
+   players[7] = 'SkirmishChinaTankGeneral'
+   players[8] = 'SkirmishChinaNukeGeneral'
+   players[9] = 'SkirmishChinaInfantryGeneral'
+   players[10] = 'SkirmishGLADemolitionGeneral'
+   players[11] = 'SkirmishUkraineZelenskyy'
+   players[12] = 'SkirmishUkraineHrom'
+   players[13] = 'PlyrCivilian'
+   players[14] = 'SkirmishUkraine'
+   players[15] = 'SkirmishUkraineMelnyk'
+  ScriptList[ 0] side='' groups=0 loose=0 scripts=0
+  ScriptList[ 1] side='SkirmishAmerica' groups=32 loose=0 scripts=323
+  ScriptList[ 2] side='SkirmishChina' groups=31 loose=0 scripts=316
+  ScriptList[ 3] side='SkirmishGLA' groups=30 loose=0 scripts=320
+  ScriptList[ 4] side='SkirmishAmericaAirForceGeneral' groups=32 loose=0 scripts=330
+  ScriptList[ 5] side='SkirmishAmericaLaserGeneral' groups=32 loose=0 scripts=328
+  ScriptList[ 6] side='SkirmishAmericaSuperWeaponGeneral' groups=31 loose=0 scripts=326
+  ScriptList[ 7] side='SkirmishChinaTankGeneral' groups=31 loose=0 scripts=321
+  ScriptList[ 8] side='SkirmishChinaNukeGeneral' groups=31 loose=0 scripts=323
+  ScriptList[ 9] side='SkirmishChinaInfantryGeneral' groups=31 loose=0 scripts=326
+  ScriptList[10] side='SkirmishGLADemolitionGeneral' groups=30 loose=0 scripts=317
+  ScriptList[11] side='SkirmishUkraineZelenskyy' groups=0 loose=1 scripts=1
+  ScriptList[12] side='SkirmishUkraineHrom' groups=0 loose=1 scripts=1
+  ScriptList[13] side='PlyrCivilian' groups=7 loose=4 scripts=84
+  ScriptList[14] side='SkirmishUkraine' groups=0 loose=1 scripts=1
+  ScriptList[15] side='SkirmishUkraineMelnyk' groups=0 loose=1 scripts=1
+=== ScriptList[13] side='PlyrCivilian' FULL ===
+  [loose] 'Set America Faction' E=1 N=1 H=1 active=1 delay=0
+      IF SKIRMISH_PLAYER_FACTION(<Local Player>, America)
+      IF SKIRMISH_PLAYER_FACTION(<Local Player>, AmericaSuperWeaponGeneral)
+      IF SKIRMISH_PLAYER_FACTION(<Local Player>, AmericaLaserGeneral)
+      IF SKIRMISH_PLAYER_FACTION(<Local Player>, AmericaAirForceGeneral)
+      DO SET_COUNTER(Music - Faction, 0)
+  [loose] 'Set China Faction' E=1 N=1 H=1 active=1 delay=0
+      IF SKIRMISH_PLAYER_FACTION(<Local Player>, China)
+      IF SKIRMISH_PLAYER_FACTION(<Local Player>, ChinaNukeGeneral)
+      IF SKIRMISH_PLAYER_FACTION(<Local Player>, ChinaInfantryGeneral)
+      IF SKIRMISH_PLAYER_FACTION(<Local Player>, ChinaTankGeneral)
+      DO SET_COUNTER(Music - Faction, 1)
+  [loose] 'Set GLA Faction' E=1 N=1 H=1 active=1 delay=0
+      IF SKIRMISH_PLAYER_FACTION(<Local Player>, GLA)
+      IF SKIRMISH_PLAYER_FACTION(<Local Player>, GLAToxinGeneral)
+      IF SKIRMISH_PLAYER_FACTION(<Local Player>, GLADemolitionGeneral)
+      IF SKIRMISH_PLAYER_FACTION(<Local Player>, GLAStealthGeneral)
+      DO SET_COUNTER(Music - Faction, 2)
+  [loose] 'Start Music Timer' E=1 N=1 H=1 active=1 delay=0
+      IF CONDITION_TRUE
+      DO SET_MILLISECOND_TIMER(MUSIC_TIMER, 10)
+  GROUP 'USA Music' active=1 sub=0 scripts=23
+    'USA Set Default Music Track' E=1 N=1 H=1 active=1 delay=0
+        IF COUNTER(Music - Faction, 2, 0) AND TIMER_EXPIRED(MUSIC_TIMER)
+        DO SET_COUNTER(USA Music Track, 1)
+    'USA Play Music Track 1' E=1 N=1 H=1 active=1 delay=0
+        IF COUNTER(USA Music Track, 2, 1)
+        IF COUNTER(USA Music Track, 2, 10) AND TIMER_EXPIRED(USA Music Restart Cycle)
+        DO MUSIC_SET_TRACK(Game_USA_01, 1, 1)
+        DO SET_MILLISECOND_TIMER(USA Music Track 2 Start, 210)
+        DO SET_COUNTER(USA Music Track, 2)
+    'USA Post Track 1 Silence' E=1 N=1 H=1 active=1 delay=0
+        IF MUSIC_TRACK_HAS_COMPLETED(Game_USA_01, 1)
+        DO MUSIC_SET_TRACK(Game_Silent, 1, 1)
+    'USA Play Music Track 2' E=1 N=1 H=1 active=1 delay=0
+        IF TIMER_EXPIRED(USA Music Track 2 Start) AND COUNTER(USA Music Track, 2, 2)
+        DO MUSIC_SET_TRACK(Game_USA_02, 1, 1)
+        DO SET_MILLISECOND_TIMER(USA Music Track 3 Start, 220)
+        DO SET_COUNTER(USA Music Track, 3)
+    'USA Post Track 2 Silence' E=1 N=1 H=1 active=1 delay=0
+        IF MUSIC_TRACK_HAS_COMPLETED(Game_USA_02, 1)
+        DO MUSIC_SET_TRACK(Game_Silent, 1, 1)
+    'USA Play Music Track 3' E=1 N=1 H=1 active=1 delay=0
+        IF TIMER_EXPIRED(USA Music Track 3 Start) AND COUNTER(USA Music Track, 2, 3)
+        DO MUSIC_SET_TRACK(Game_USA_03, 1, 1)
+        DO SET_MILLISECOND_TIMER(USA Music Track 4 Start, 230)
+        DO SET_COUNTER(USA Music Track, 4)
+    'USA Post Track 3 Silence' E=1 N=1 H=1 active=1 delay=0
+        IF MUSIC_TRACK_HAS_COMPLETED(Game_USA_03, 1)
+        DO MUSIC_SET_TRACK(Game_Silent, 1, 1)
+    'USA Play Music Track 4' E=1 N=1 H=1 active=1 delay=0
+        IF TIMER_EXPIRED(USA Music Track 4 Start) AND COUNTER(USA Music Track, 2, 4)
+        DO MUSIC_SET_TRACK(Game_USA_04, 1, 1)
+        DO SET_MILLISECOND_TIMER(USA Music Track 5 Start, 220)
+        DO SET_COUNTER(USA Music Track, 5)
+    'USA Post Track 4 Silence' E=1 N=1 H=1 active=1 delay=0
+        IF MUSIC_TRACK_HAS_COMPLETED(Game_USA_04, 1)
+        DO MUSIC_SET_TRACK(Game_Silent, 1, 1)
+    'USA Play Music Track 5' E=1 N=1 H=1 active=1 delay=0
+        IF TIMER_EXPIRED(USA Music Track 5 Start) AND COUNTER(USA Music Track, 2, 5)
+        DO MUSIC_SET_TRACK(Game_USA_05, 1, 1)
+        DO SET_COUNTER(USA Music Track, 6)
+        DO SET_MILLISECOND_TIMER(USA Music Track 6 Start, 200)
+    'USA Post Track 5 Silence' E=1 N=1 H=1 active=1 delay=0
+        IF MUSIC_TRACK_HAS_COMPLETED(Game_USA_05, 1)
+        DO MUSIC_SET_TRACK(Game_Silent, 1, 1)
+    'USA Play Music Track 6' E=1 N=1 H=1 active=1 delay=0
+        IF TIMER_EXPIRED(USA Music Track 6 Start) AND COUNTER(USA Music Track, 2, 6)
+        DO MUSIC_SET_TRACK(Game_USA_06, 1, 1)
+        DO SET_COUNTER(USA Music Track, 7)
+        DO SET_MILLISECOND_TIMER(USA Music Track 7 Start, 200)
+    'USA Post Track 6 Silence' E=1 N=1 H=1 active=1 delay=0
+        IF MUSIC_TRACK_HAS_COMPLETED(Game_USA_06, 1)
+        DO MUSIC_SET_TRACK(Game_Silent, 1, 1)
+    'USA Play Music Track 7' E=1 N=1 H=1 active=1 delay=0
+        IF TIMER_EXPIRED(USA Music Track 7 Start) AND COUNTER(USA Music Track, 2, 7)
+        DO MUSIC_SET_TRACK(Game_USA_07, 1, 1)
+        DO SET_COUNTER(USA Music Track, 8)
+        DO SET_MILLISECOND_TIMER(USA Music Track 8 Start, 220)
+    'USA Post Track 7 Silence ' E=1 N=1 H=1 active=1 delay=0
+        IF MUSIC_TRACK_HAS_COMPLETED(Game_USA_07, 1)
+        DO MUSIC_SET_TRACK(Game_Silent, 1, 1)
+    'USA Play Music Track 8' E=1 N=1 H=1 active=1 delay=0
+        IF TIMER_EXPIRED(USA Music Track 8 Start) AND COUNTER(USA Music Track, 2, 8)
+        DO MUSIC_SET_TRACK(Game_USA_08, 1, 1)
+        DO SET_COUNTER(USA Music Track, 9)
+        DO SET_MILLISECOND_TIMER(USA Music Track 9 Start, 200)
+    'USA Post Track 8 Silence' E=1 N=1 H=1 active=1 delay=0
+        IF MUSIC_TRACK_HAS_COMPLETED(Game_USA_08, 1)
+        DO MUSIC_SET_TRACK(Game_Silent, 1, 1)
+    'USA Play Music Track 9' E=1 N=1 H=1 active=1 delay=0
+        IF TIMER_EXPIRED(USA Music Track 9 Start) AND COUNTER(USA Music Track, 2, 9)
+        DO MUSIC_SET_TRACK(Game_USA_09, 1, 1)
+        DO SET_COUNTER(USA Music Track, 10)
+        DO SET_MILLISECOND_TIMER(USA Music Track 10 Start, 200)
+    'USA Post Track 9 Silence' E=1 N=1 H=1 active=1 delay=0
+        IF MUSIC_TRACK_HAS_COMPLETED(Game_USA_09, 1)
+        DO MUSIC_SET_TRACK(Game_Silent, 1, 1)
+    'USA Play Music Track 10' E=1 N=1 H=1 active=1 delay=0
+        IF TIMER_EXPIRED(USA Music Track 10 Start) AND COUNTER(USA Music Track, 2, 10)
+        DO MUSIC_SET_TRACK(Game_USA_10, 1, 1)
+        DO SET_COUNTER(USA Music Track, 11)
+        DO SET_MILLISECOND_TIMER(USA Music Track 11 Start, 200)
+    'USA Post Track 10 Silence' E=1 N=1 H=1 active=1 delay=0
+        IF MUSIC_TRACK_HAS_COMPLETED(Game_USA_10, 1)
+        DO MUSIC_SET_TRACK(Game_Silent, 1, 1)
+    'USA Play Music Track 11' E=1 N=1 H=1 active=1 delay=0
+        IF TIMER_EXPIRED(USA Music Track 11 Start) AND COUNTER(USA Music Track, 2, 11)
+        DO MUSIC_SET_TRACK(Game_USA_11, 1, 1)
+        DO SET_COUNTER(USA Music Track, 12)
+        DO SET_MILLISECOND_TIMER(USA Music Silence, 200)
+    'USA Music Silence End' E=1 N=1 H=1 active=1 delay=0
+        IF COUNTER(USA Music Track, 2, 12) AND MUSIC_TRACK_HAS_COMPLETED(Game_USA_11, 1)
+        DO MUSIC_SET_TRACK(Game_Silent, 1, 1)
+        DO SET_MILLISECOND_TIMER(USA Music Restart Cycle, 30)
+  GROUP 'USA Music Events' active=1 sub=0 scripts=4
+    'USA Music Player Built Particle Cannon' E=1 N=1 H=1 active=0 delay=0
+        IF COUNTER(USA Music Particle Cannon, 2, 0) AND PLAYER_HAS_OBJECT_COMPARISON(<Local Player>, 3, 1, Super Weapons) AND COUNTER(Music - Faction, 2, 0)
+        DO MUSIC_SET_TRACK(End_USA, 1, 1)
+        DO SET_MILLISECOND_TIMER(USA Music Track 6 Start, 50)
+        DO SET_COUNTER(USA Music Track, 6)
+        DO SET_COUNTER(USA Music Particle Cannon, 1)
+        DO SET_COUNTER(USA Lost Important 1, 0)
+    'USA Music Particle Cannon Silence' E=1 N=1 H=1 active=0 delay=0
+        IF COUNTER(USA Music Particle Cannon, 2, 1) AND COUNTER(Music - Faction, 2, 0) AND MUSIC_TRACK_HAS_COMPLETED(End_USA, 1)
+        DO MUSIC_SET_TRACK(Game_Silent, 1, 1)
+    'USA Music Player Lost Building' E=1 N=1 H=1 active=1 delay=0
+        IF COUNTER(USA Lost Important 1, 2, 0) AND COUNTER(Music - Faction, 2, 0) AND PLAYER_LOST_OBJECT_TYPE(<Local Player>, AmericaWarFactory)
+        IF COUNTER(USA Lost Important 1, 2, 0) AND COUNTER(Music - Faction, 2, 0) AND PLAYER_LOST_OBJECT_TYPE(<Local Player>, AmericaStrategyCenter)
+        IF COUNTER(USA Lost Important 1, 2, 0) AND COUNTER(Music - Faction, 2, 0) AND PLAYER_LOST_OBJECT_TYPE(<Local Player>, AmericaSupplyCenter)
+        IF COUNTER(USA Lost Important 1, 2, 0) AND COUNTER(Music - Faction, 2, 0) AND PLAYER_LOST_OBJECT_TYPE(<Local Player>, AmericaCommandCenter)
+        DO MUSIC_SET_TRACK(End_USA_Failure, 1, 1)
+        DO SET_MILLISECOND_TIMER(USA Music Track 9 Start, 60)
+        DO SET_COUNTER(USA Music Track, 9)
+        DO SET_COUNTER(USA Lost Important 1, 1)
+    'USA Music Lost Important Silence' E=1 N=1 H=1 active=1 delay=0
+        IF COUNTER(USA Lost Important 1, 2, 1) AND MUSIC_TRACK_HAS_COMPLETED(End_USA_Failure, 1)
+        DO MUSIC_SET_TRACK(Game_Silent, 1, 1)
+        DO SET_COUNTER(USA Lost Important 1, 0)
+  GROUP 'China Music' active=1 sub=0 scripts=21
+    'China Set Default Music Track' E=1 N=1 H=1 active=1 delay=0
+        IF COUNTER(Music - Faction, 2, 1) AND TIMER_EXPIRED(MUSIC_TIMER)
+        DO SET_COUNTER(China Music Track, 1)
+    'China Play Music Track 1' E=1 N=1 H=1 active=1 delay=0
+        IF COUNTER(China Music Track, 2, 1)
+        IF COUNTER(China Music Track, 2, 9) AND TIMER_EXPIRED(China Music Restart Cycle)
+        DO MUSIC_SET_TRACK(Game_CHI_01, 1, 1)
+        DO SET_MILLISECOND_TIMER(China Music Track 2 Start, 210)
+        DO SET_COUNTER(China Music Track, 2)
+    'China Post Track 1 Silence' E=1 N=1 H=1 active=1 delay=0
+        IF MUSIC_TRACK_HAS_COMPLETED(Game_CHI_01, 1)
+        DO MUSIC_SET_TRACK(Game_Silent, 1, 1)
+    'China Play Music Track 2' E=1 N=1 H=1 active=1 delay=0
+        IF TIMER_EXPIRED(China Music Track 2 Start) AND COUNTER(China Music Track, 2, 2)
+        DO MUSIC_SET_TRACK(Game_CHI_02, 1, 1)
+        DO SET_MILLISECOND_TIMER(China Music Track 3 Start, 210)
+        DO SET_COUNTER(China Music Track, 3)
+    'China Post Track 2 Silence ' E=1 N=1 H=1 active=1 delay=0
+        IF MUSIC_TRACK_HAS_COMPLETED(Game_CHI_02, 1)
+        DO MUSIC_SET_TRACK(Game_Silent, 1, 1)
+    'China Play Music Track 3' E=1 N=1 H=1 active=1 delay=0
+        IF TIMER_EXPIRED(China Music Track 3 Start) AND COUNTER(China Music Track, 2, 3)
+        DO MUSIC_SET_TRACK(Game_CHI_03, 1, 1)
+        DO SET_MILLISECOND_TIMER(China Music Track 4 Start, 210)
+        DO SET_COUNTER(China Music Track, 4)
+    'China Post Track 3 Silence' E=1 N=1 H=1 active=1 delay=0
+        IF MUSIC_TRACK_HAS_COMPLETED(Game_CHI_03, 1)
+        DO MUSIC_SET_TRACK(Game_Silent, 1, 1)
+    'China Play Music Track 4' E=1 N=1 H=1 active=1 delay=0
+        IF TIMER_EXPIRED(China Music Track 4 Start) AND COUNTER(China Music Track, 2, 4)
+        DO MUSIC_SET_TRACK(Game_CHI_04, 1, 1)
+        DO SET_MILLISECOND_TIMER(China Music Track 5 Start, 210)
+        DO SET_COUNTER(China Music Track, 5)
+    'China Post Track 4 Silence' E=1 N=1 H=1 active=1 delay=0
+        IF MUSIC_TRACK_HAS_COMPLETED(Game_CHI_04, 1)
+        DO MUSIC_SET_TRACK(Game_Silent, 1, 1)
+    'China Play Music Track 5' E=1 N=1 H=1 active=1 delay=0
+        IF TIMER_EXPIRED(China Music Track 5 Start) AND COUNTER(China Music Track, 2, 5)
+        DO MUSIC_SET_TRACK(Game_CHI_05, 1, 1)
+        DO SET_COUNTER(China Music Track, 6)
+        DO SET_MILLISECOND_TIMER(China Music Track 6 Start, 220)
+    'China Post Track 5 Silence' E=1 N=1 H=1 active=1 delay=0
+        IF MUSIC_TRACK_HAS_COMPLETED(Game_CHI_05, 1)
+        DO MUSIC_SET_TRACK(Game_Silent, 1, 1)
+    'China Play Music Track 6' E=1 N=1 H=1 active=1 delay=0
+        IF TIMER_EXPIRED(China Music Track 6 Start) AND COUNTER(China Music Track, 2, 6)
+        DO MUSIC_SET_TRACK(Game_CHI_06, 1, 1)
+        DO SET_MILLISECOND_TIMER(China Music Track 7 Start, 210)
+        DO SET_COUNTER(China Music Track, 7)
+    'China Post Track 6 Silence' E=1 N=1 H=1 active=1 delay=0
+        IF MUSIC_TRACK_HAS_COMPLETED(Game_CHI_06, 1)
+        DO MUSIC_SET_TRACK(Game_Silent, 1, 1)
+    'China Play Music Track 7' E=1 N=1 H=1 active=1 delay=0
+        IF TIMER_EXPIRED(China Music Track 7 Start) AND COUNTER(China Music Track, 2, 7)
+        DO MUSIC_SET_TRACK(Game_CHI_07, 1, 1)
+        DO SET_MILLISECOND_TIMER(China Music Track 8 Start, 220)
+        DO SET_COUNTER(China Music Track, 8)
+    'China Post Track 7 Silence' E=1 N=1 H=1 active=1 delay=0
+        IF MUSIC_TRACK_HAS_COMPLETED(Game_CHI_07, 1)
+        DO MUSIC_SET_TRACK(Game_Silent, 1, 1)
+    'China Play Music Track 8' E=1 N=1 H=1 active=1 delay=0
+        IF TIMER_EXPIRED(China Music Track 8 Start) AND COUNTER(China Music Track, 2, 8)
+        DO MUSIC_SET_TRACK(Game_CHI_08, 1, 1)
+        DO SET_COUNTER(China Music Track, 9)
+        DO SET_MILLISECOND_TIMER(China Music Track 9 Start, 220)
+    'China Post Track 8 Silence' E=1 N=1 H=1 active=1 delay=0
+        IF MUSIC_TRACK_HAS_COMPLETED(Game_CHI_08, 1)
+        DO MUSIC_SET_TRACK(Game_Silent, 1, 1)
+    'China Play Music Track 9' E=1 N=1 H=1 active=1 delay=0
+        IF TIMER_EXPIRED(China Music Track 9 Start) AND COUNTER(China Music Track, 2, 9)
+        DO MUSIC_SET_TRACK(Game_CHI_09, 1, 1)
+        DO SET_COUNTER(China Music Track, 10)
+        DO SET_MILLISECOND_TIMER(China Music Track 10 Start, 220)
+    'China Post Track 9 Silence' E=1 N=1 H=1 active=1 delay=0
+        IF MUSIC_TRACK_HAS_COMPLETED(Game_CHI_09, 1)
+        DO MUSIC_SET_TRACK(Game_Silent, 1, 1)
+    'China Play Music Track 10' E=1 N=1 H=1 active=1 delay=0
+        IF TIMER_EXPIRED(China Music Track 10 Start) AND COUNTER(China Music Track, 2, 10)
+        DO MUSIC_SET_TRACK(Game_CHI_10, 1, 1)
+        DO SET_COUNTER(China Music Track, 11)
+        DO SET_MILLISECOND_TIMER(China Music Silence, 220)
+    'China Music Silence' E=1 N=1 H=1 active=1 delay=0
+        IF COUNTER(China Music Track, 2, 11) AND MUSIC_TRACK_HAS_COMPLETED(Game_CHI_10, 1)
+        DO MUSIC_SET_TRACK(Game_Silent, 1, 1)
+        DO SET_MILLISECOND_TIMER(China Music Restart Cycle, 30)
+  GROUP 'China Music Events' active=1 sub=0 scripts=4
+    'China Music Player Built Nuke' E=1 N=1 H=1 active=0 delay=0
+        IF PLAYER_HAS_OBJECT_COMPARISON(<Local Player>, 2, 1, Super Weapons) AND COUNTER(China Music Nuke, 2, 0) AND COUNTER(Music - Faction, 2, 1)
+        DO MUSIC_SET_TRACK(End_Chi, 1, 1)
+        DO SET_MILLISECOND_TIMER(China Music Track 6 Start, 50)
+        DO SET_COUNTER(China Music Track, 6)
+        DO SET_COUNTER(China Music Nuke, 1)
+        DO SET_COUNTER(China Lost Important 1, 0)
+    'China Music Nuke Silence' E=1 N=1 H=1 active=0 delay=0
+        IF COUNTER(China Music Nuke, 2, 1) AND MUSIC_TRACK_HAS_COMPLETED(End_Chi, 1)
+        DO MUSIC_SET_TRACK(Game_Silent, 1, 1)
+    'China Music Player Lost Building' E=1 N=1 H=1 active=1 delay=0
+        IF COUNTER(China Lost Important 1, 2, 0) AND COUNTER(Music - Faction, 2, 1) AND PLAYER_LOST_OBJECT_TYPE(<Local Player>, ChinaWarFactory)
+        IF COUNTER(China Lost Important 1, 2, 0) AND COUNTER(Music - Faction, 2, 1) AND PLAYER_LOST_OBJECT_TYPE(<Local Player>, ChinaPropagandaCenter)
+        IF COUNTER(China Lost Important 1, 2, 0) AND COUNTER(Music - Faction, 2, 1) AND PLAYER_LOST_OBJECT_TYPE(<Local Player>, ChinaSupplyCenter)
+        IF COUNTER(China Lost Important 1, 2, 0) AND COUNTER(Music - Faction, 2, 1) AND PLAYER_LOST_OBJECT_TYPE(<Local Player>, ChinaCommandCenter)
+        DO MUSIC_SET_TRACK(End_Chi_Failure, 1, 1)
+        DO SET_MILLISECOND_TIMER(China Music Track 6 Start, 70)
+        DO SET_COUNTER(China Music Track, 6)
+        DO SET_COUNTER(China Lost Important 1, 1)
+    'China Music Lost Important Silence' E=1 N=1 H=1 active=1 delay=0
+        IF COUNTER(China Lost Important 1, 2, 1) AND MUSIC_TRACK_HAS_COMPLETED(End_Chi_Failure, 1)
+        DO MUSIC_SET_TRACK(Game_Silent, 1, 1)
+        DO SET_COUNTER(China Lost Important 1, 0)
+  GROUP 'GLA Music' active=1 sub=0 scripts=23
+    'GLA Set Default Music Track' E=1 N=1 H=1 active=1 delay=0
+        IF COUNTER(Music - Faction, 2, 2) AND TIMER_EXPIRED(MUSIC_TIMER)
+        DO SET_COUNTER(GLA Music Track, 1)
+    'GLA Play Music Track 1' E=1 N=1 H=1 active=1 delay=0
+        IF COUNTER(GLA Music Track, 2, 1)
+        IF COUNTER(GLA Music Track, 2, 10) AND TIMER_EXPIRED(GLA Music Restart Cycle)
+        DO MUSIC_SET_TRACK(Game_GLA_01, 1, 1)
+        DO SET_MILLISECOND_TIMER(GLA Music Track 2 Start, 210)
+        DO SET_COUNTER(GLA Music Track, 2)
+    'GLA Post Track 1 Silence' E=1 N=1 H=1 active=1 delay=0
+        IF MUSIC_TRACK_HAS_COMPLETED(Game_GLA_01, 1)
+        DO MUSIC_SET_TRACK(Game_Silent, 1, 1)
+    'GLA Play Music Track 2' E=1 N=1 H=1 active=1 delay=0
+        IF TIMER_EXPIRED(GLA Music Track 2 Start) AND COUNTER(GLA Music Track, 2, 2)
+        DO MUSIC_SET_TRACK(Game_GLA_02, 1, 1)
+        DO SET_MILLISECOND_TIMER(GLA Music Track 3 Start, 240)
+        DO SET_COUNTER(GLA Music Track, 3)
+    'GLA Post Track 2 Silence' E=1 N=1 H=1 active=1 delay=0
+        IF MUSIC_TRACK_HAS_COMPLETED(Game_GLA_02, 1)
+        DO MUSIC_SET_TRACK(Game_Silent, 1, 1)
+    'GLA Play Music Track 3' E=1 N=1 H=1 active=1 delay=0
+        IF TIMER_EXPIRED(GLA Music Track 3 Start) AND COUNTER(GLA Music Track, 2, 3)
+        DO MUSIC_SET_TRACK(Game_GLA_03, 1, 1)
+        DO SET_MILLISECOND_TIMER(GLA Music Track 4 Start, 210)
+        DO SET_COUNTER(GLA Music Track, 4)
+    'GLA Post Track 3 Silence' E=1 N=1 H=1 active=1 delay=0
+        IF MUSIC_TRACK_HAS_COMPLETED(Game_GLA_03, 1)
+        DO MUSIC_SET_TRACK(Game_Silent, 1, 1)
+    'GLA Play Music Track 4' E=1 N=1 H=1 active=1 delay=0
+        IF TIMER_EXPIRED(GLA Music Track 4 Start) AND COUNTER(GLA Music Track, 2, 4)
+        DO MUSIC_SET_TRACK(Game_GLA_04, 1, 1)
+        DO SET_MILLISECOND_TIMER(GLA Music Track 5 Start, 210)
+        DO SET_COUNTER(GLA Music Track, 5)
+    'GLA Post Track 4 Silence' E=1 N=1 H=1 active=1 delay=0
+        IF MUSIC_TRACK_HAS_COMPLETED(Game_GLA_04, 1)
+        DO MUSIC_SET_TRACK(Game_Silent, 1, 1)
+    'GLA Play Music Track 5' E=1 N=1 H=1 active=1 delay=0
+        IF TIMER_EXPIRED(GLA Music Track 5 Start) AND COUNTER(GLA Music Track, 2, 5)
+        DO MUSIC_SET_TRACK(Game_GLA_05, 1, 1)
+        DO SET_COUNTER(GLA Music Track, 6)
+        DO SET_MILLISECOND_TIMER(GLA Music Track 6 Start, 220)
+    'GLA Post Track 5 Silence' E=1 N=1 H=1 active=1 delay=0
+        IF MUSIC_TRACK_HAS_COMPLETED(Game_GLA_05, 1)
+        DO MUSIC_SET_TRACK(Game_Silent, 1, 1)
+    'GLA Play Music Track 6' E=1 N=1 H=1 active=1 delay=0
+        IF TIMER_EXPIRED(GLA Music Track 6 Start) AND COUNTER(GLA Music Track, 2, 6)
+        DO MUSIC_SET_TRACK(Game_GLA_06, 1, 1)
+        DO SET_COUNTER(GLA Music Track, 7)
+        DO SET_MILLISECOND_TIMER(GLA Music Track 7 Start, 220)
+    'GLA Post Track 6 Silence' E=1 N=1 H=1 active=1 delay=0
+        IF MUSIC_TRACK_HAS_COMPLETED(Game_GLA_06, 1)
+        DO MUSIC_SET_TRACK(Game_Silent, 1, 1)
+    'GLA Play Music Track 7' E=1 N=1 H=1 active=1 delay=0
+        IF TIMER_EXPIRED(GLA Music Track 7 Start) AND COUNTER(GLA Music Track, 2, 7)
+        DO MUSIC_SET_TRACK(Game_GLA_07, 1, 1)
+        DO SET_COUNTER(GLA Music Track, 8)
+        DO SET_MILLISECOND_TIMER(GLA Music Track 8 Start, 220)
+    'GLA Post Track 7 Silence' E=1 N=1 H=1 active=1 delay=0
+        IF MUSIC_TRACK_HAS_COMPLETED(Game_GLA_07, 1)
+        DO MUSIC_SET_TRACK(Game_Silent, 1, 1)
+    'GLA Play Music Track 8' E=1 N=1 H=1 active=1 delay=0
+        IF TIMER_EXPIRED(GLA Music Track 8 Start) AND COUNTER(GLA Music Track, 2, 8)
+        DO MUSIC_SET_TRACK(Game_GLA_08, 1, 1)
+        DO SET_COUNTER(GLA Music Track, 9)
+        DO SET_MILLISECOND_TIMER(GLA Music Track 9 Start, 200)
+    'GLA Post Track 8 Silence' E=1 N=1 H=1 active=1 delay=0
+        IF MUSIC_TRACK_HAS_COMPLETED(Game_GLA_08, 1)
+        DO MUSIC_SET_TRACK(Game_Silent, 1, 1)
+    'GLA Play Music Track 9' E=1 N=1 H=1 active=1 delay=0
+        IF TIMER_EXPIRED(GLA Music Track 9 Start) AND COUNTER(GLA Music Track, 2, 9)
+        DO MUSIC_SET_TRACK(Game_GLA_09, 1, 1)
+        DO SET_COUNTER(GLA Music Track, 10)
+        DO SET_MILLISECOND_TIMER(GLA Music Track 10 Start, 200)
+    'GLA Post Track 9 Silence' E=1 N=1 H=1 active=1 delay=0
+        IF MUSIC_TRACK_HAS_COMPLETED(Game_GLA_09, 1)
+        DO MUSIC_SET_TRACK(Game_Silent, 1, 1)
+    'GLA Play Music Track 10' E=1 N=1 H=1 active=1 delay=0
+        IF TIMER_EXPIRED(GLA Music Track 10 Start) AND COUNTER(GLA Music Track, 2, 10)
+        DO MUSIC_SET_TRACK(Game_GLA_10, 1, 1)
+        DO SET_COUNTER(GLA Music Track, 11)
+        DO SET_MILLISECOND_TIMER(GLA Music Track 11 Start, 200)
+    'GLA Post Track 10 Silence' E=1 N=1 H=1 active=1 delay=0
+        IF MUSIC_TRACK_HAS_COMPLETED(Game_GLA_10, 1)
+        DO MUSIC_SET_TRACK(Game_Silent, 1, 1)
+    'GLA Play Music Track 11' E=1 N=1 H=1 active=1 delay=0
+        IF TIMER_EXPIRED(GLA Music Track 11 Start) AND COUNTER(GLA Music Track, 2, 11)
+        DO MUSIC_SET_TRACK(Game_GLA_11, 1, 1)
+        DO SET_COUNTER(GLA Music Track, 12)
+        DO SET_MILLISECOND_TIMER(GLA Music Silence, 200)
+    'GLA Music Silence' E=1 N=1 H=1 active=1 delay=0
+        IF COUNTER(GLA Music Track, 2, 12) AND MUSIC_TRACK_HAS_COMPLETED(Game_GLA_11, 1)
+        DO MUSIC_SET_TRACK(Game_Silent, 1, 1)
+        DO SET_MILLISECOND_TIMER(GLA Music Restart Cycle, 30)
+  GROUP 'GLA Music Events' active=1 sub=0 scripts=4
+    'GLA Music Player Build SCUD' E=1 N=1 H=1 active=0 delay=0
+        IF PLAYER_HAS_OBJECT_COMPARISON(<Local Player>, 2, 1, Super Weapons) AND COUNTER(GLA Music Scud, 2, 0) AND COUNTER(Music - Faction, 2, 2)
+        DO MUSIC_SET_TRACK(End_GLA, 1, 1)
+        DO SET_MILLISECOND_TIMER(GLA Music Track 6 Start, 50)
+        DO SET_COUNTER(GLA Music Track, 6)
+        DO SET_COUNTER(GLA Music Scud, 1)
+        DO SET_COUNTER(GLA Lost Important 1, 0)
+    'GLA Music SCUD Silence' E=1 N=1 H=1 active=0 delay=0
+        IF COUNTER(GLA Music Scud, 2, 1) AND MUSIC_TRACK_HAS_COMPLETED(End_GLA, 1)
+        DO MUSIC_SET_TRACK(Game_Silent, 1, 1)
+    'GLA Music Player Lost Building' E=1 N=1 H=1 active=1 delay=0
+        IF COUNTER(GLA Lost Important 1, 2, 0) AND COUNTER(Music - Faction, 2, 2) AND PLAYER_LOST_OBJECT_TYPE(<Local Player>, GLAArmsDealer)
+        IF COUNTER(GLA Lost Important 1, 2, 0) AND COUNTER(Music - Faction, 2, 2) AND PLAYER_LOST_OBJECT_TYPE(<Local Player>, GLAPalace)
+        IF COUNTER(GLA Lost Important 1, 2, 0) AND COUNTER(Music - Faction, 2, 2) AND PLAYER_LOST_OBJECT_TYPE(<Local Player>, GLASupplyStash)
+        IF COUNTER(GLA Lost Important 1, 2, 0) AND COUNTER(Music - Faction, 2, 2) AND PLAYER_LOST_OBJECT_TYPE(<Local Player>, GLACommandCenter)
+        DO MUSIC_SET_TRACK(End_GLA_Failure, 1, 1)
+        DO SET_MILLISECOND_TIMER(GLA Music Track 9 Start, 70)
+        DO SET_COUNTER(GLA Music Track, 9)
+        DO SET_COUNTER(GLA Lost Important 1, 1)
+    'GLA Music Lost Important Silence' E=1 N=1 H=1 active=1 delay=0
+        IF COUNTER(GLA Lost Important 1, 2, 1) AND MUSIC_TRACK_HAS_COMPLETED(End_GLA_Failure, 1)
+        DO MUSIC_SET_TRACK(Game_Silent, 1, 1)
+        DO SET_COUNTER(GLA Lost Important 1, 0)
+  GROUP 'Observer Music' active=1 sub=0 scripts=1
+    'Observer Set Default Music Track' E=1 N=1 H=1 active=1 delay=0
+        IF SKIRMISH_PLAYER_FACTION(<Local Player>, Observer)
+        DO SET_COUNTER(USA Music Track, 1)
+  total scripts in list: 84

@@ -1,0 +1,4 @@
+﻿RETAIL: blocks that are SELECTABLE = 1015 ; of those with NO CommandSet = 410
+  examples: AirF_AmericaJetSpectreGunship1 (nobuild); AirF_AmericaJetSpectreGunship2 (nobuild); AirF_AmericaJetSpectreGunship3 (nobuild); AirF_AmericaVehicleBattleDrone (buildable); AirF_AmericaVehicleScoutDrone (buildable); AirF_AmericaVehicleHellfireDrone (buildable); AirF_AmericaVehicleSpyDrone (nobuild); AirF_AmericaSupplyDropZone (buildable); AmericaJetSpectreGunship (nobuild); CINE_U06_CruiseMissileFLY (nobuild); AmericaVehiclePOWTruck (nobuild); CINE_AmericaInfantryOfficer (buildable)
+
+=== UKRAINE: SELECTABLE objects with no CommandSet ===

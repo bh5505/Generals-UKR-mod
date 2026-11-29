@@ -1,0 +1,59 @@
+# InitTimeLabels.txt
+#
+# Every game-text label the Zero Hour engine asks for during GameEngine::init(),
+# i.e. before the first frame. Derived by walking the bodies of every
+# ::init() / ::postProcessLoad() in the engine source and collecting
+# TheGameText->fetch / FETCH_OR_SUBSTITUTE call sites.
+#
+# FORMAT
+#   bare line   = REQUIRED   (plain fetch(); missing -> "MISSING: '<label>'")
+#   "sub:LABEL" = SUBSTITUTE (FETCH_OR_SUBSTITUTE; has a compiled-in literal
+#                 fallback, so missing only degrades, never breaks)
+#
+# A missing REQUIRED label does NOT crash init either: fetch() is total and
+# returns "MISSING: '<label>'". The only true init-time crash inside
+# GameText is the struct corruption path (see CheckCsfFatal.ps1). These are
+# therefore correctness gates, not crash gates - but they are cheap and they
+# catch "we thought we had the whole file" mistakes.
+#
+# Keep this list in sync with the ENGINE, not with the INI files.
+
+# --- Version.cpp, consumed by updateWindowTitle() called at
+#     GameEngine.cpp:490, immediately AFTER TheGameText->init() (:489) ---
+Version:Format2
+Version:Format3
+Version:Format4
+Version:BuildTime
+Version:BuildMachine
+Version:BuildUser
+GUI:Command&ConquerGenerals
+
+sub:Version:GameTitle
+sub:Version:ProductTitle
+sub:Version:ProductVersion
+sub:Version:ProductAuthor
+
+# --- W3DDisplayStringManager::postProcessLoad() : group numerals + formation ---
+NUMBER:0
+NUMBER:1
+NUMBER:2
+NUMBER:3
+NUMBER:4
+NUMBER:5
+NUMBER:6
+NUMBER:7
+NUMBER:8
+NUMBER:9
+LABEL:FORMATION
+
+# --- InGameUI::PlayerInfoList::init() : FETCH_OR_SUBSTITUTE_FORMAT ---
+sub:GUI:PlayerInfoListLabelTeam
+sub:GUI:PlayerInfoListLabelMoney
+sub:GUI:PlayerInfoListLabelMoneyPerMinute
+sub:GUI:PlayerInfoListLabelRank
+sub:GUI:PlayerInfoListLabelXp
+
+# --- ReleaseCrashLocalized() : fetched only on the crash path, but a missing
+#     entry here can make the crash box itself misreport. Keep them. ---
+ERROR:D3DFailurePrompt
+ERROR:D3DFailureMessage

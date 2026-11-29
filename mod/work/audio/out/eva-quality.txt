@@ -1,0 +1,11 @@
+=== EVA / UNIT VOICE QUALITY ===
+
+set                               clips   >3.6kHz%  600-1200%   RMS spread   crest
+-------------------------------- ------ ---------- ---------- ------------ -------
+Ukraine EVA (shipped)                43       0.12       65.2        1.09x    6.13
+Retail GLA voice (reference)        277       0.98       36.3        3.95x    6.13
+
+top-end ratio (retail / ukraine): 8.4x
+
+EVA duration range: 1.03s .. 2.40s
+Retail duration range: 0.36s .. 3.34s

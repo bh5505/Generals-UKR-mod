@@ -1,0 +1,66 @@
+﻿--- Ukr_GATankScorpion   vs   GLATankScorpion
+  UKR     cost=   600 time=    7s hp=    370 dps= 20.0 range= 150 [ScorpionTankGun]
+  RETAIL  cost=   600 time=    7s hp=    370 dps= 20.0 range= 150 [ScorpionTankGun]
+--- Ukr_GATankMarauder   vs   GLATankMarauder
+  UKR     cost=   800 time=   10s hp=    500 dps= 30.0 range= 170 [MarauderTankGun]
+  RETAIL  cost=   800 time=   10s hp=    500 dps= 30.0 range= 170 [MarauderTankGun]
+--- Ukr_GALightTank   vs   ChinaTankBattlemaster
+  UKR     cost=   900 time=   10s hp=    450 dps= 30.0 range= 150 [CrusaderTankGun]
+  RETAIL  cost=   800 time=   10s hp=    400 dps= 30.0 range= 150 [BattleMasterTankGun]
+--- Ukr_GALightTank   vs   AmericaTankCrusader
+  UKR     cost=   900 time=   10s hp=    450 dps= 30.0 range= 150 [CrusaderTankGun]
+  RETAIL  cost=   900 time=   10s hp=    480 dps= 30.0 range= 150 [CrusaderTankGun]
+--- Ukr_AmericaTankAbrams   vs   AmericaTankAbrams
+  UKR     cost=   900 time=   10s hp=    480 dps= 30.0 range= 150 [CrusaderTankGun]
+  RETAIL  (not found)
+--- Ukr_GAVehicleQuadCannon   vs   GLAVehicleQuadCannon
+  UKR     cost=   700 time=    6s hp=    300 dps=100.0 range= 150 [QuadCannonGun]
+  RETAIL  cost=   700 time=    6s hp=    300 dps=100.0 range= 150 [QuadCannonGun]
+--- Ukr_GAVehicleTechnical   vs   GLAVehicleTechnical
+  UKR     cost=   500 time=   10s hp=    180 dps=  n/a range= n/a []
+  RETAIL  cost=   500 time=    5s hp=     -1 dps=  n/a range= n/a []
+--- Ukr_GAVehicleBombTruck   vs   GLAVehicleBombTruck
+  UKR     cost=  1200 time=   15s hp=    220 dps=  n/a range=   1 [SuicideWeapon]
+  RETAIL  cost=  1200 time=   15s hp=    220 dps=  n/a range=   1 [SuicideWeapon]
+--- Ukr_GAVehicleHimarsTruck   vs   GLAVehicleScudLauncher
+  UKR     cost=  1200 time=   15s hp=    180 dps= 30.0 range= 350 [SCUDLauncherGunExplosive]
+  RETAIL  cost=  1200 time=   15s hp=    180 dps= 30.0 range= 350 [SCUDLauncherGunExplosive]
+--- Ukr_GLAInfantryRebel   vs   GLAInfantryRebel
+  UKR     cost=   150 time=    5s hp=    120 dps= 15.0 range= 100 [GLARebelMachineGun]
+  RETAIL  cost=   150 time=    5s hp=    120 dps= 15.0 range= 100 [GLARebelMachineGun]
+--- Ukr_StormVolunteer   vs   GLAInfantryRebel
+  UKR     cost=   250 time=    5s hp=    120 dps= 15.0 range= 100 [GLARebelMachineGun]
+  RETAIL  cost=   150 time=    5s hp=    120 dps= 15.0 range= 100 [GLARebelMachineGun]
+--- Ukr_Sokol   vs   GLAInfantryJarmenKell
+  UKR     cost=  1500 time=   15s hp=    350 dps=  n/a range= n/a []
+  RETAIL  cost=  1500 time=   20s hp=    200 dps=180.0 range= 225 [GLAJarmenKellRifle]
+--- Ukr_GLAInfantryRPGTrooper   vs   GLAInfantryRPGTrooper
+  UKR     cost=   300 time=    5s hp=    100 dps= 40.0 range= 175 [TunnelDefenderRocketWeapon]
+  RETAIL  (not found)
+--- Ukr_ChinaJetMIG   vs   ChinaJetMIG
+  UKR     cost=  1200 time=   10s hp=    160 dps= 17.4 range= 320 [NapalmMissileWeapon]
+  RETAIL  cost=  1200 time=   10s hp=    160 dps= 17.4 range= 320 [NapalmMissileWeapon]
+--- Ukr_GLAStingerSite   vs   GLAStingerSite
+  UKR     cost=   900 time=   15s hp=   1000 dps=  n/a range= n/a []
+  RETAIL  cost=   900 time=   15s hp=   1000 dps=  n/a range= n/a []
+--- Ukr_PatriotBattery   vs   AirF_AmericaPatriotBattery
+  UKR     cost=   900 time=   25s hp=   1000 dps= 40.0 range= 225 [PatriotMissileWeapon]
+  RETAIL  cost=  1000 time=   25s hp=   1000 dps= 40.0 range= 225 [PatriotMissileWeapon]
+--- Ukr_GLABarracks   vs   GLABarracks
+  UKR     cost=   500 time=   10s hp=   1000 dps=  n/a range= n/a []
+  RETAIL  cost=   500 time=   10s hp=   1000 dps=  n/a range= n/a []
+--- Ukr_GLAArmsDealer   vs   GLAArmsDealer
+  UKR     cost=  2500 time=   15s hp=   2000 dps=  n/a range= n/a []
+  RETAIL  cost=  2500 time=   15s hp=   2000 dps=  n/a range= n/a []
+--- Ukr_GLAPalace   vs   GLAPalace
+  UKR     cost=  2500 time=   45s hp=   3000 dps=  n/a range= n/a []
+  RETAIL  cost=  2500 time=   45s hp=   3000 dps=  n/a range= n/a []
+--- Ukr_GLABlackMarket   vs   GLABlackMarket
+  UKR     cost=  2500 time=   30s hp=   1000 dps=  n/a range= n/a []
+  RETAIL  cost=  2500 time=   30s hp=   1000 dps=  n/a range= n/a []
+--- Ukr_GLATunnelNetwork   vs   GLATunnelNetwork
+  UKR     cost=   800 time=   15s hp=   1000 dps= 60.0 range= 175 [TunnelNetworkGun]
+  RETAIL  cost=   800 time=   15s hp=   1000 dps= 60.0 range= 175 [TunnelNetworkGun]
+--- Ukr_GLAStingerSite   vs   GLAStingerSite
+  UKR     cost=   900 time=   15s hp=   1000 dps=  n/a range= n/a []
+  RETAIL  cost=   900 time=   15s hp=   1000 dps=  n/a range= n/a []

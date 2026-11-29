@@ -1,0 +1,37 @@
+EvaUkr_LowPower	Low power.
+EvaUkr_InsufficientFunds	Insufficient funds.
+EvaUkr_UnitLost	Unit lost.
+EvaUkr_BuildingLost	Building lost.
+EvaUkr_BaseUnderAttack	Base under attack.
+EvaUkr_AllyUnderAttack	Ally under attack.
+EvaUkr_BeaconDetected	Beacon detected.
+EvaUkr_GeneralLevelUp	New rank achieved.
+EvaUkr_UpgradeComplete	Upgrade complete.
+EvaUkr_CashStolen	Funds stolen.
+EvaUkr_VehicleStolen	Vehicle stolen.
+EvaUkr_BuildingStolen	Building captured.
+EvaUkr_BuildingBeingStolen	Building being captured.
+EvaUkr_BuildingSabotaged	Building sabotaged.
+EvaUkr_SuperweaponDetected_Enemy_Nuke	Enemy nuclear missile detected.
+EvaUkr_SuperweaponDetected_Enemy_ParticleCannon	Enemy particle cannon detected.
+EvaUkr_SuperweaponDetected_Enemy_ScudStorm	Enemy scud storm detected.
+EvaUkr_SuperweaponLaunched_Own_Nuke	Our nuclear missile is away.
+EvaUkr_SuperweaponLaunched_Own_ParticleCannon	Our particle cannon has fired.
+EvaUkr_SuperweaponLaunched_Own_ScudStorm	Our scud storm is away.
+EvaUkr_SuperweaponLaunched_Ally_Nuke	Ally launched nuclear missile.
+EvaUkr_SuperweaponLaunched_Ally_ParticleCannon	Ally particle cannon fired.
+EvaUkr_SuperweaponLaunched_Ally_ScudStorm	Ally scud storm launched.
+EvaUkr_SuperweaponLaunched_Enemy_Nuke	Enemy nuclear missile in the air.
+EvaUkr_SuperweaponLaunched_Enemy_ParticleCannon	Enemy particle cannon firing.
+EvaUkr_SuperweaponLaunched_Enemy_ScudStorm	Enemy scud storm launched.
+EvaUkr_SuperweaponReady_Own_Nuke	Nuclear missile ready.
+EvaUkr_SuperweaponReady_Own_ParticleCannon	Particle cannon ready.
+EvaUkr_SuperweaponReady_Own_ScudStorm	Scud storm ready.
+EvaUkr_EnemyBlackLotusDetected	Enemy infiltrator detected.
+EvaUkr_EnemyJarmenKellDetected	Enemy sniper detected.
+EvaUkr_EnemyColonelBurtonDetected	Enemy commando detected.
+EvaUkr_OwnBlackLotusDetected	Our agent is compromised.
+EvaUkr_OwnJarmenKellDetected	Our sniper is compromised.
+EvaUkr_OwnColonelBurtonDetected	Our commando is compromised.
+EvaUkr_SuperweaponLaunched_Enemy_Sneak_Attack	Enemy attack from behind.
+EvaUkr_SuperweaponLaunched_Enemy_GPS_Scrambler	Enemy jamming our radar.

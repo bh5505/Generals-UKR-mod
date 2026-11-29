@@ -1,0 +1,5 @@
+C:\Users\libby\Default Project\mod\work\round6\before-ccp.png|BEFORE (all 4 cells)
+C:\Users\libby\Default Project\mod\uk\Art\Textures\ukr_port_cmdcenter.tga|AFTER CmdPost
+C:\Users\libby\Default Project\mod\uk\Art\Textures\ukr_port_officershouse.tga|AFTER Officers
+C:\Users\libby\Default Project\mod\uk\Art\Textures\ukr_port_shtab.tga|AFTER Shtab
+C:\Users\libby\Default Project\mod\uk\Art\Textures\ukr_port_ccrear.tga|AFTER CmdPost rear

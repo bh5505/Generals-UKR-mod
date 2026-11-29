@@ -1,0 +1,4 @@
+C:\Users\libby\Default Project\mod\uk\Art\Textures\ZelenskyPortrait.tga
+C:\Users\libby\Default Project\mod\uk\Art\Textures\HromPortrait.tga
+C:\Users\libby\Default Project\mod\uk\Art\Textures\MelnykPortrait.tga
+C:\Users\libby\Default Project\mod\uk\Art\Textures\ukr_faction_emblem.tga

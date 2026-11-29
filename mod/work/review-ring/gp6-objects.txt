@@ -1,0 +1,808 @@
+===== Object Ukr_GLAHoleBase  (Ukr-001_Ukr_GLAHoleBase.ini)
+  BuildCost         = 100
+  BuildTime         = 10.0
+  MaxHealth       = 9999999.9
+  VisionRange       = 50.0
+  KindOf            = PRELOAD STRUCTURE SELECTABLE IMMOBILE REBUILD_HOLE CAN_SEE_THROUGH_STRUCTURE IMMUNE_TO_CAPTURE SCORE_DESTROY MP_COUNT_FOR_VICTORY
+  Armor           = StructureArmor
+  ShroudClearingRange = 50
+  RadarPriority     = STRUCTURE
+  DisplayName = OBJECT:UkrRebuildSite
+  Side              = Ukraine
+  EditorSorting     = SYSTEM
+
+===== Object Ukr_Zel_GLAHoleBase  (Ukr-002_Ukr_Zel_GLAHoleBase.ini)
+  BuildCost         = 100
+  BuildTime         = 10.0
+  MaxHealth       = 9999999.9
+  VisionRange       = 50.0
+  KindOf            = PRELOAD STRUCTURE SELECTABLE IMMOBILE REBUILD_HOLE CAN_SEE_THROUGH_STRUCTURE IMMUNE_TO_CAPTURE SCORE_DESTROY MP_COUNT_FOR_VICTORY
+  Armor           = StructureArmor
+  ShroudClearingRange = 50
+  RadarPriority     = STRUCTURE
+  DisplayName = OBJECT:UkrRebuildSite
+  Side              = UkraineZelenskyy
+  EditorSorting     = SYSTEM
+
+===== Object Ukr_Hrom_GLAHoleBase  (Ukr-003_Ukr_Hrom_GLAHoleBase.ini)
+  BuildCost         = 100
+  BuildTime         = 10.0
+  MaxHealth       = 9999999.9
+  VisionRange       = 50.0
+  KindOf            = PRELOAD STRUCTURE SELECTABLE IMMOBILE REBUILD_HOLE CAN_SEE_THROUGH_STRUCTURE IMMUNE_TO_CAPTURE SCORE_DESTROY MP_COUNT_FOR_VICTORY
+  Armor           = StructureArmor
+  ShroudClearingRange = 50
+  RadarPriority     = STRUCTURE
+  DisplayName = OBJECT:UkrRebuildSite
+  Side              = UkraineHrom
+  EditorSorting     = SYSTEM
+
+===== Object Ukr_Melnik_GLAHoleBase  (Ukr-004_Ukr_Melnik_GLAHoleBase.ini)
+  BuildCost         = 100
+  BuildTime         = 10.0
+  MaxHealth       = 9999999.9
+  VisionRange       = 50.0
+  KindOf            = PRELOAD STRUCTURE SELECTABLE IMMOBILE REBUILD_HOLE CAN_SEE_THROUGH_STRUCTURE IMMUNE_TO_CAPTURE SCORE_DESTROY MP_COUNT_FOR_VICTORY
+  Armor           = StructureArmor
+  ShroudClearingRange = 50
+  RadarPriority     = STRUCTURE
+  DisplayName = OBJECT:UkrRebuildSite
+  Side              = UkraineMelnyk
+  EditorSorting     = SYSTEM
+
+===== Object Ukr_GLACommandCenter  (Ukr-005_Ukr_GLACommandCenter.ini)
+  BuildCost           = 2000
+  BuildTime           = 45.0
+  MaxHealth         = 5000.0
+  CommandSet          = Ukr_GLACommandCenterCommandSet
+  CommandSet  = Ukr_GLACommandCenterCommandSetStarlink
+  VisionRange         = 300.0
+  KindOf              = PRELOAD STRUCTURE SELECTABLE IMMOBILE COMMANDCENTER CAPTURABLE FS_FACTORY AUTO_RALLYPOINT MP_COUNT_FOR_VICTORY SCORE_CREATE
+  Armor             = StructureArmorTough
+  Armor             = GLAUpgradedStructureArmorTough
+  ShroudClearingRange = 300
+  RadarPriority       = STRUCTURE
+  DisplayName         = OBJECT:UkrCommandCenter
+  Side                = Ukraine
+  EditorSorting       = STRUCTURE
+
+===== Object Ukr_Zel_UkraineCommandCenter  (Ukr-007_Ukr_Zel_UkraineCommandCenter.ini)
+  BuildCost           = 2000
+  BuildTime           = 45.0
+  MaxHealth         = 5000.0
+  CommandSet          = Ukr_Zel_GLACommandCenterCommandSet
+  VisionRange         = 300.0
+  KindOf              = PRELOAD STRUCTURE SELECTABLE IMMOBILE COMMANDCENTER CAPTURABLE FS_FACTORY AUTO_RALLYPOINT MP_COUNT_FOR_VICTORY SCORE_CREATE
+  Armor             = StructureArmorTough
+  Armor             = GLAUpgradedStructureArmorTough
+  ShroudClearingRange = 300
+  RadarPriority       = STRUCTURE
+  DisplayName = OBJECT:UkrCommandCenter
+  Side                = UkraineZelenskyy
+  EditorSorting       = STRUCTURE
+
+===== Object Ukr_Hrom_UkraineCommandCenter  (Ukr-009_Ukr_Hrom_UkraineCommandCenter.ini)
+  BuildCost           = 2000
+  BuildTime           = 45.0
+  MaxHealth         = 5000.0
+  CommandSet          = Ukr_Hrom_GLACommandCenterCommandSet
+  VisionRange         = 300.0
+  KindOf              = PRELOAD STRUCTURE SELECTABLE IMMOBILE COMMANDCENTER CAPTURABLE FS_FACTORY AUTO_RALLYPOINT MP_COUNT_FOR_VICTORY SCORE_CREATE
+  Armor             = StructureArmorTough
+  Armor             = GLAUpgradedStructureArmorTough
+  ShroudClearingRange = 300
+  RadarPriority       = STRUCTURE
+  DisplayName = OBJECT:UkrCommandCenter
+  Side                = UkraineHrom
+  EditorSorting       = STRUCTURE
+
+===== Object Ukr_Melnik_UkraineCommandCenter  (Ukr-011_Ukr_Melnik_UkraineCommandCenter.ini)
+  BuildCost           = 2000
+  BuildTime           = 45.0
+  MaxHealth         = 5000.0
+  CommandSet          = Ukr_Melnik_GLACommandCenterCommandSet
+  VisionRange         = 300.0
+  KindOf              = PRELOAD STRUCTURE SELECTABLE IMMOBILE COMMANDCENTER CAPTURABLE FS_FACTORY AUTO_RALLYPOINT MP_COUNT_FOR_VICTORY SCORE_CREATE
+  Armor             = StructureArmorTough
+  Armor             = GLAUpgradedStructureArmorTough
+  ShroudClearingRange = 300
+  RadarPriority       = STRUCTURE
+  DisplayName = OBJECT:UkrCommandCenter
+  Side                = UkraineMelnyk
+  EditorSorting       = STRUCTURE
+
+===== Object Ukr_GLABarracks  (Ukr-013_Ukr_GLABarracks.ini)
+  BuildCost        = 500
+  BuildTime        = 10.0
+  MaxHealth     = 1000.0
+  CommandSet       = Ukr_GLABarracksCommandSet
+  VisionRange      = 200.0
+  KindOf          = PRELOAD STRUCTURE SELECTABLE IMMOBILE HEAL_PAD CAPTURABLE FS_FACTORY AUTO_RALLYPOINT MP_COUNT_FOR_VICTORY SCORE_CREATE FS_BARRACKS
+  Armor           = StructureArmor
+  Armor           = GLAUpgradedStructureArmor
+  ShroudClearingRange = 200
+  RadarPriority   = STRUCTURE
+  DisplayName = OBJECT:UkrKazarma
+  Side             = Ukraine
+  EditorSorting    = STRUCTURE
+
+===== Object Ukr_Melnik_GLABarracks  (Ukr-015_Ukr_Melnik_GLABarracks.ini)
+  BuildCost        = 500
+  BuildTime        = 10.0
+  MaxHealth     = 1000.0
+  CommandSet       = Ukr_Melnik_GLABarracksCommandSet
+  VisionRange      = 200.0
+  KindOf          = PRELOAD STRUCTURE SELECTABLE IMMOBILE HEAL_PAD CAPTURABLE FS_FACTORY AUTO_RALLYPOINT MP_COUNT_FOR_VICTORY SCORE_CREATE FS_BARRACKS
+  Armor           = StructureArmor
+  Armor           = GLAUpgradedStructureArmor
+  ShroudClearingRange = 200
+  RadarPriority   = STRUCTURE
+  DisplayName = OBJECT:UkrKazarma
+  Side             = UkraineMelnyk
+  EditorSorting    = STRUCTURE
+
+===== Object Ukr_GLAPalace  (Ukr-017_Ukr_GLAPalace.ini)
+  BuildCost        = 2500
+  BuildTime        = 45.0
+  MaxHealth       = 3000.0
+  CommandSet = Ukr_GLAPalaceCommandSet
+  VisionRange     = 300.0
+  KindOf          = PRELOAD STRUCTURE SELECTABLE IMMOBILE FS_TECHNOLOGY GARRISONABLE_UNTIL_DESTROYED IMMUNE_TO_CAPTURE MP_COUNT_FOR_VICTORY SCORE_CREATE FS_ADVANCED_TECH
+  Armor           = StructureArmor
+  Armor             = GLAUpgradedStructureArmor
+  ShroudClearingRange = 300
+  RadarPriority   = STRUCTURE
+  DisplayName = OBJECT:UkrOfficersHouse
+  Side = Ukraine
+  EditorSorting    = STRUCTURE
+
+===== Object Ukr_GLAArmsDealer  (Ukr-019_Ukr_GLAArmsDealer.ini)
+  BuildCost        = 2500
+  BuildTime        = 15.0
+  MaxHealth       = 2000.0
+  CommandSet       = Ukr_GLAArmsDealerCommandSet
+  CommandSet = Ukr_GLAArmsDealerCommandSetDelivered
+  VisionRange     = 200.0
+  KindOf            = PRELOAD STRUCTURE SELECTABLE IMMOBILE REPAIR_PAD CAPTURABLE FS_TECHNOLOGY AUTO_RALLYPOINT MP_COUNT_FOR_VICTORY SCORE_CREATE FS_FACTORY FS_WARFACTORY
+  Armor               = StructureArmor
+  Armor             = GLAUpgradedStructureArmor
+  ShroudClearingRange = 200
+  RadarPriority     = STRUCTURE
+  DisplayName = OBJECT:UkrArmourPlant
+  Side             = Ukraine
+  EditorSorting    = STRUCTURE
+
+===== Object Ukr_Zel_GLAArmsDealer  (Ukr-021_Ukr_Zel_GLAArmsDealer.ini)
+  BuildCost        = 2500
+  BuildTime        = 15.0
+  MaxHealth       = 2000.0
+  CommandSet       = Ukr_Zel_GLAArmsDealerCommandSet
+  CommandSet = Ukr_Zel_GLAArmsDealerCommandSetDelivered
+  VisionRange     = 200.0
+  KindOf            = PRELOAD STRUCTURE SELECTABLE IMMOBILE REPAIR_PAD CAPTURABLE FS_TECHNOLOGY AUTO_RALLYPOINT MP_COUNT_FOR_VICTORY SCORE_CREATE FS_FACTORY FS_WARFACTORY
+  Armor               = StructureArmor
+  Armor             = GLAUpgradedStructureArmor
+  ShroudClearingRange = 200
+  RadarPriority     = STRUCTURE
+  DisplayName = OBJECT:UkrArmourPlant
+  Side             = UkraineZelenskyy
+  EditorSorting    = STRUCTURE
+
+===== Object Ukr_Hrom_GLAArmsDealer  (Ukr-023_Ukr_Hrom_GLAArmsDealer.ini)
+  BuildCost        = 2500
+  BuildTime        = 15.0
+  MaxHealth       = 2000.0
+  CommandSet       = Ukr_Hrom_GLAArmsDealerCommandSet
+  CommandSet = Ukr_Hrom_GLAArmsDealerCommandSetDelivered
+  VisionRange     = 200.0
+  KindOf            = PRELOAD STRUCTURE SELECTABLE IMMOBILE REPAIR_PAD CAPTURABLE FS_TECHNOLOGY AUTO_RALLYPOINT MP_COUNT_FOR_VICTORY SCORE_CREATE FS_FACTORY FS_WARFACTORY
+  Armor               = StructureArmor
+  Armor             = GLAUpgradedStructureArmor
+  ShroudClearingRange = 200
+  RadarPriority     = STRUCTURE
+  DisplayName = OBJECT:UkrArmourPlant
+  Side             = UkraineHrom
+  EditorSorting    = STRUCTURE
+
+===== Object Ukr_GLASupplyStash  (Ukr-025_Ukr_GLASupplyStash.ini)
+  BuildCost           = 1500
+  BuildTime           = 10.0
+  MaxHealth       = 2000.0
+  CommandSet          = Ukr_GLASupplyStashCommandSet
+  VisionRange         = 200.0
+  KindOf              = PRELOAD STRUCTURE SELECTABLE IMMOBILE CASH_GENERATOR CAPTURABLE AUTO_RALLYPOINT MP_COUNT_FOR_VICTORY SCORE_CREATE CANNOT_BUILD_NEAR_SUPPLIES FS_SUPPLY_CENTER IGNORE_DOCKING_BONES
+  Armor             = StructureArmor
+  Armor             = GLAUpgradedStructureArmor
+  ShroudClearingRange = 200
+  RadarPriority       = STRUCTURE
+  DisplayName = OBJECT:UkrAidDepot
+  Side                = Ukraine
+  EditorSorting       = STRUCTURE
+
+===== Object Ukr_GLABlackMarket  (Ukr-027_Ukr_GLABlackMarket.ini)
+  BuildCost           = 2500
+  BuildTime           = 30.0
+  MaxHealth         = 1000.0
+  CommandSet          = Ukr_GLABlackMarketCommandSet
+  VisionRange         = 200.0
+  KindOf              = PRELOAD STRUCTURE SELECTABLE IMMOBILE CAPTURABLE FS_TECHNOLOGY MP_COUNT_FOR_VICTORY SCORE_CREATE FS_BLACK_MARKET
+  Armor             = StructureArmor
+  Armor             = GLAUpgradedStructureArmor
+  ShroudClearingRange = 200
+  RadarPriority       = STRUCTURE
+  DisplayName = OBJECT:UkrVolunteerCentre
+  Side                = Ukraine
+  EditorSorting       = STRUCTURE
+
+===== Object Ukr_GLATunnelNetwork  (Ukr-029_Ukr_GLATunnelNetwork.ini)
+  BuildCost        = 800
+  BuildTime        = 15.0
+  MaxHealth       = 1000.0
+  CommandSet       = GLATunnelNetworkCommandSet
+  VisionRange     = 200.0
+  KindOf          = PRELOAD STRUCTURE SELECTABLE CAN_ATTACK ATTACK_NEEDS_LINE_OF_SIGHT IMMOBILE FS_BASE_DEFENSE IMMUNE_TO_CAPTURE SCORE_CREATE AUTO_RALLYPOINT
+  Armor           = StructureArmor
+  ShroudClearingRange = 200
+  RadarPriority   = STRUCTURE
+  DisplayName = OBJECT:UkrPidpillia
+  Side = Ukraine
+  EditorSorting    = STRUCTURE
+
+===== Object Ukr_GLAStingerSite  (Ukr-031_Ukr_GLAStingerSite.ini)
+  BuildCost           = 900
+  BuildTime           = 15.0
+  MaxHealth          = 1000.0
+  CommandSet          = Ukr_GLAStingerSiteCommandSet
+  VisionRange         = 600.0
+  KindOf               = PRELOAD STRUCTURE SELECTABLE IMMOBILE FS_BASE_DEFENSE IMMUNE_TO_CAPTURE SPAWNS_ARE_THE_WEAPONS SCORE_CREATE
+  Armor             = StingerSiteArmor
+  ShroudClearingRange = 400
+  RadarPriority        = STRUCTURE
+  DisplayName = OBJECT:UkrIglaPost
+  Side                = Ukraine
+  EditorSorting       = STRUCTURE
+
+===== Object Ukr_GLADemoTrap  (Ukr-033_Ukr_GLADemoTrap.ini)
+  BuildCost        = 400
+  BuildTime        = 5.0
+  MaxHealth       = 100.0
+  CommandSet = GLADemoTrapCommandSet
+  VisionRange     = 150.0
+  KindOf          = PRELOAD STRUCTURE SELECTABLE IMMOBILE IMMUNE_TO_CAPTURE DEMOTRAP
+  Armor           = StructureArmor
+  ShroudClearingRange     = 150.0
+  RadarPriority   = STRUCTURE
+  DisplayName = OBJECT:UkrControlledMine
+  Side             = Ukraine
+  EditorSorting    = STRUCTURE
+
+===== Object Ukr_HimarsBattery  (Ukr-035_Ukr_HimarsBattery.ini)
+  BuildCost        = 5000
+  BuildTime        = 60.0
+  MaxHealth       = 4000.0
+  CommandSet       = Ukr_HimarsBatteryCommandSet
+  VisionRange     = 200.0
+  Science = SCIENCE_UkrHimars
+  KindOf          = PRELOAD STRUCTURE SELECTABLE IMMOBILE CAPTURABLE FS_TECHNOLOGY MP_COUNT_FOR_VICTORY SCORE_CREATE FS_SUPERWEAPON
+  Armor           = StructureArmorTough
+  Armor         = GLAUpgradedStructureArmorTough
+  ShroudClearingRange = 200
+  MaxSimultaneousOfType = DeterminedBySuperweaponRestriction
+  RadarPriority   = STRUCTURE
+  DisplayName      = OBJECT:UkrHimars
+  Side = Ukraine
+  EditorSorting    = STRUCTURE
+
+===== Object Ukr_PatriotBattery  (Ukr-037_Ukr_PatriotBattery.ini)
+  BuildCost        = 900
+  BuildTime        = 25.0
+  MaxHealth     = 1000.0
+  CommandSet        = Ukr_PatriotBatteryCommandSet
+  VisionRange    = 360.0
+  KindOf          = PRELOAD STRUCTURE SELECTABLE CAN_ATTACK ATTACK_NEEDS_LINE_OF_SIGHT IMMOBILE SCORE FS_TECHNOLOGY POWERED FS_BASE_DEFENSE IMMUNE_TO_CAPTURE
+  Armor           = BaseDefenseArmor
+  ShroudClearingRange = 360
+  RadarPriority   = STRUCTURE
+  DisplayName       = OBJECT:UkrPatriot
+  Side              = UkraineZelenskyy
+  EditorSorting     = STRUCTURE
+
+===== Object Ukr_Airfield  (Ukr-038_Ukr_Airfield.ini)
+  BuildCost           = 1000
+  BuildTime           = 30.0
+  MaxHealth         = 1500.0
+  CommandSet          = Ukr_AirfieldCommandSet
+  CommandSet = Ukr_AirfieldCommandSetF16
+  VisionRange         = 200.0
+  KindOf              = PRELOAD STRUCTURE SELECTABLE IMMOBILE SCORE CAPTURABLE FS_FACTORY MP_COUNT_FOR_VICTORY AUTO_RALLYPOINT FS_AIRFIELD
+  Armor             = StructureArmor
+  ShroudClearingRange = 200
+  RadarPriority       = STRUCTURE
+  DisplayName      = OBJECT:UkrAirfield
+  Side             = Ukraine
+  EditorSorting    = STRUCTURE
+
+===== Object Ukr_GLAInfantryWorker  (Ukr-039_Ukr_GLAInfantryWorker.ini)
+  BuildCost = 200
+  BuildTime = 3.0
+  MaxHealth       = 100.0
+  CommandSet = Ukr_GLAWorkerCommandSet
+  CommandSet = Ukr_GLAWorkerCommandSet
+  VisionRange = 100
+  KindOf = PRELOAD SELECTABLE CAN_CAST_REFLECTIONS INFANTRY SALVAGER DOZER HARVESTER SCORE
+  TransportSlotCount = 1
+  Armor           = HumanArmor
+  ShroudClearingRange = 200
+  RadarPriority = UNIT
+  DisplayName = OBJECT:UkrSaper
+  Side = Ukraine
+  EditorSorting = INFANTRY
+
+===== Object Ukr_Zel_GLAInfantryWorker  (Ukr-040_Ukr_Zel_GLAInfantryWorker.ini)
+  BuildCost = 200
+  BuildTime = 3.0
+  MaxHealth       = 100.0
+  CommandSet = Ukr_Zel_GLAWorkerCommandSet
+  CommandSet = Ukr_Zel_GLAWorkerCommandSet
+  VisionRange = 100
+  KindOf = PRELOAD SELECTABLE CAN_CAST_REFLECTIONS INFANTRY SALVAGER DOZER HARVESTER SCORE
+  TransportSlotCount = 1
+  Armor           = HumanArmor
+  ShroudClearingRange = 200
+  RadarPriority = UNIT
+  DisplayName = OBJECT:UkrSaper
+  Side = UkraineZelenskyy
+  EditorSorting = INFANTRY
+
+===== Object Ukr_Hrom_GLAInfantryWorker  (Ukr-041_Ukr_Hrom_GLAInfantryWorker.ini)
+  BuildCost = 200
+  BuildTime = 3.0
+  MaxHealth       = 100.0
+  CommandSet = Ukr_Hrom_GLAWorkerCommandSet
+  CommandSet = Ukr_Hrom_GLAWorkerCommandSet
+  VisionRange = 100
+  KindOf = PRELOAD SELECTABLE CAN_CAST_REFLECTIONS INFANTRY SALVAGER DOZER HARVESTER SCORE
+  TransportSlotCount = 1
+  Armor           = HumanArmor
+  ShroudClearingRange = 200
+  RadarPriority = UNIT
+  DisplayName = OBJECT:UkrSaper
+  Side = UkraineHrom
+  EditorSorting = INFANTRY
+
+===== Object Ukr_Melnik_GLAInfantryWorker  (Ukr-042_Ukr_Melnik_GLAInfantryWorker.ini)
+  BuildCost = 200
+  BuildTime = 3.0
+  MaxHealth       = 100.0
+  CommandSet = Ukr_Melnik_GLAWorkerCommandSet
+  CommandSet = Ukr_Melnik_GLAWorkerCommandSet
+  VisionRange = 100
+  KindOf = PRELOAD SELECTABLE CAN_CAST_REFLECTIONS INFANTRY SALVAGER DOZER HARVESTER SCORE
+  TransportSlotCount = 1
+  Armor           = HumanArmor
+  ShroudClearingRange = 200
+  RadarPriority = UNIT
+  DisplayName = OBJECT:UkrSaper
+  Side = UkraineMelnyk
+  EditorSorting = INFANTRY
+
+===== Object Ukr_GLAInfantryRebel  (Ukr-043_Ukr_GLAInfantryRebel.ini)
+  BuildCost = 150
+  BuildTime = 5.0
+  MaxHealth       = 120.0
+  CommandSet          = GLAInfantryRebelCommandSet
+  VisionRange         = 150
+  KindOf = PRELOAD SELECTABLE CAN_ATTACK ATTACK_NEEDS_LINE_OF_SIGHT CAN_CAST_REFLECTIONS INFANTRY SALVAGER SCORE
+  TransportSlotCount  = 1
+  Armor           = HumanArmor
+  ShroudClearingRange = 300
+  RadarPriority = UNIT
+  DisplayName = OBJECT:UkrStrilets
+  Side                = Ukraine
+  EditorSorting       = INFANTRY
+
+===== Object Ukr_StormVolunteer  (Ukr-044_Ukr_StormVolunteer.ini)
+  BuildCost = 220
+  BuildTime = 4.0
+  MaxHealth       = 160.0
+  CommandSet          = GLAInfantryRebelCommandSet
+  VisionRange         = 200
+  KindOf = PRELOAD SELECTABLE CAN_ATTACK ATTACK_NEEDS_LINE_OF_SIGHT CAN_CAST_REFLECTIONS INFANTRY SALVAGER SCORE
+  TransportSlotCount  = 1
+  Armor           = HumanArmor
+  ShroudClearingRange = 300
+  RadarPriority = UNIT
+  DisplayName         = OBJECT:UkrVolunteer
+  Side                = UkraineMelnyk
+  EditorSorting       = INFANTRY
+
+===== Object Ukr_GLAInfantryRPGTrooper  (Ukr-045_Ukr_GLAInfantryRPGTrooper.ini)
+  BuildCost = 300
+  BuildTime = 5.0
+  MaxHealth       = 100.0
+  CommandSet      = GLAInfantryTunnelDefenderCommandSet
+  VisionRange = 150
+  KindOf = PRELOAD SELECTABLE CAN_ATTACK ATTACK_NEEDS_LINE_OF_SIGHT CAN_CAST_REFLECTIONS INFANTRY SALVAGER SCORE
+  TransportSlotCount = 1
+  Armor           = HumanArmor
+  ShroudClearingRange = 400
+  RadarPriority = UNIT
+  DisplayName = OBJECT:UkrHranatometnyk
+  Side = Ukraine
+  EditorSorting = INFANTRY
+
+===== Object Ukr_GLAInfantryTerrorist  (Ukr-046_Ukr_GLAInfantryTerrorist.ini)
+  BuildCost = 200
+  BuildTime = 5.0
+  MaxHealth       = 120.0
+  CommandSet    = GLAInfantryTerroristCommandSet
+  VisionRange = 150
+  KindOf = PRELOAD SELECTABLE CAN_ATTACK ATTACK_NEEDS_LINE_OF_SIGHT CAN_CAST_REFLECTIONS INFANTRY SALVAGER SCORE
+  TransportSlotCount = 1
+  Armor           = HumanArmor
+  ShroudClearingRange = 200
+  RadarPriority = UNIT
+  DisplayName = OBJECT:UkrPidryvnyk
+  Side = Ukraine
+  EditorSorting = INFANTRY
+
+===== Object Ukr_GLAInfantryAngryMob  (Ukr-047_Ukr_GLAInfantryAngryMob.ini)
+  BuildCost       = 800
+  BuildTime       = 15.0
+  MaxHealth       = 99999.0
+  CommandSet    = GLAInfantryAngryMobCommandSet
+  VisionRange     = 150
+  KindOf = PRELOAD CAN_ATTACK INFANTRY MOB_NEXUS ATTACK_NEEDS_LINE_OF_SIGHT NO_COLLIDE SELECTABLE SCORE
+  TransportSlotCount = 0
+  Armor           = InvulnerableAllArmor
+  ShroudClearingRange = 0
+  RadarPriority       = NOT_ON_RADAR
+  RadarPriority = UNIT
+  DisplayName = OBJECT:UkrMobilisationPoint
+  Side = Ukraine
+  EditorSorting   = INFANTRY
+
+===== Object Ukr_GLAInfantryHijacker  (Ukr-048_Ukr_GLAInfantryHijacker.ini)
+  BuildCost = 400
+  BuildTime = 10.0
+  MaxHealth       = 100.0
+  CommandSet    = GLAInfantryHijackerCommandSet
+  VisionRange = 100
+  Science = SCIENCE_UkrSalvage
+  KindOf = PRELOAD SELECTABLE CAN_CAST_REFLECTIONS INFANTRY SALVAGER SCORE STEALTH_GARRISON
+  TransportSlotCount = 1
+  Armor           = HumanArmor
+  ShroudClearingRange = 200
+  RadarPriority = UNIT
+  DisplayName = OBJECT:UkrTrophyTeam
+  Side = Ukraine
+  EditorSorting = INFANTRY
+
+===== Object Ukr_GLAInfantrySaboteur  (Ukr-049_Ukr_GLAInfantrySaboteur.ini)
+  BuildCost = 800
+  BuildTime = 15.0
+  MaxHealth       = 120.0
+  CommandSet          = GLAInfantrySaboteurCommandSet
+  VisionRange         = 150
+  KindOf = PRELOAD SELECTABLE CAN_ATTACK ATTACK_NEEDS_LINE_OF_SIGHT CAN_CAST_REFLECTIONS INFANTRY SALVAGER SCORE
+  TransportSlotCount  = 1
+  Armor           = HumanArmor
+  ShroudClearingRange = 300
+  RadarPriority = UNIT
+  DisplayName = OBJECT:UkrDiversant
+  Side                = Ukraine
+  EditorSorting       = INFANTRY
+
+===== Object Ukr_Sokol  (Ukr-050_Ukr_Sokol.ini)
+  BuildCost = 1500
+  BuildTime = 15.0
+  MaxHealth       = 350.0
+  CommandSet          = GLAInfantrySaboteurCommandSet
+  VisionRange         = 150
+  KindOf = PRELOAD SELECTABLE CAN_ATTACK ATTACK_NEEDS_LINE_OF_SIGHT CAN_CAST_REFLECTIONS INFANTRY SALVAGER SCORE
+  TransportSlotCount  = 1
+  Armor           = HumanArmor
+  ShroudClearingRange = 300
+  RadarPriority = UNIT
+  DisplayName         = OBJECT:UkrSokol
+  Side                = Ukraine
+  EditorSorting       = INFANTRY
+
+===== Object Ukr_Vesna  (Ukr-051_Ukr_Vesna.ini)
+  BuildCost             = 1500
+  BuildTime             = 20.0
+  MaxHealth       = 200.0
+  CommandSet            = ChinaInfantryBlackLotusCommandSet
+  CommandSet            = ChinaInfantryBlackLotusCommandSet
+  VisionRange         = 300
+  Science = SCIENCE_Rank3
+  KindOf = PRELOAD SELECTABLE CAN_ATTACK CAN_CAST_REFLECTIONS INFANTRY SCORE HERO CANNOT_RETALIATE
+  TransportSlotCount  = 1
+  Armor           = HumanArmor
+  ShroudClearingRange = 400
+  MaxSimultaneousOfType = 1
+  RadarPriority = UNIT
+  DisplayName         = OBJECT:UkrVesna
+  Side                = Ukraine
+  EditorSorting       = INFANTRY
+
+===== Object Ukr_GALightTank  (Ukr-052_Ukr_GALightTank.ini)
+  BuildCost       = 900
+  BuildTime       = 10.0
+  MaxHealth       = 450.0
+  CommandSet      = GLATankScorpionCommandSet
+  VisionRange     = 200
+  Science = SCIENCE_UkrMotorPool
+  KindOf            = PRELOAD SELECTABLE CAN_ATTACK ATTACK_NEEDS_LINE_OF_SIGHT CAN_CAST_REFLECTIONS VEHICLE SALVAGER SCORE
+  TransportSlotCount        = 3
+  ShroudClearingRange = 200
+  RadarPriority     = UNIT
+  DisplayName = OBJECT:UkrT64
+  Side                      = Ukraine
+  EditorSorting             = VEHICLE
+
+===== Object Ukr_GATankMarauder  (Ukr-053_Ukr_GATankMarauder.ini)
+  BuildCost       = 800
+  BuildTime       = 10.0
+  MaxHealth       = 500.0
+  CommandSet           = GLATankMarauderCommandSet
+  VisionRange     = 125
+  Science = SCIENCE_UkrMotorPool
+  KindOf = PRELOAD SELECTABLE CAN_ATTACK ATTACK_NEEDS_LINE_OF_SIGHT CAN_CAST_REFLECTIONS SALVAGER WEAPON_SALVAGER VEHICLE SCORE
+  TransportSlotCount    = 3
+  Armor           = TankArmor
+  ShroudClearingRange = 300
+  RadarPriority = UNIT
+  DisplayName = OBJECT:UkrTrophyTank
+  Side                  = Ukraine
+  EditorSorting         = VEHICLE
+
+===== Object Ukr_GATankScorpion  (Ukr-054_Ukr_GATankScorpion.ini)
+  BuildCost       = 600
+  BuildTime       = 7.0
+  MaxHealth       = 370.0
+  CommandSet      = GLATankScorpionCommandSet
+  VisionRange     = 125
+  KindOf = PRELOAD SELECTABLE CAN_ATTACK ATTACK_NEEDS_LINE_OF_SIGHT CAN_CAST_REFLECTIONS VEHICLE SALVAGER WEAPON_SALVAGER SCORE
+  TransportSlotCount    = 3
+  Armor           = TankArmor
+  Armor           = UkrCagedTankArmor
+  ShroudClearingRange = 300
+  RadarPriority = UNIT
+  DisplayName = OBJECT:UkrT72
+  Side                  = Ukraine
+  EditorSorting         = VEHICLE
+
+===== Object Ukr_GAVehicleQuadCannon  (Ukr-055_Ukr_GAVehicleQuadCannon.ini)
+  BuildCost       = 700
+  BuildTime       = 6.0
+  MaxHealth       = 300.0
+  CommandSet          = GLAVehicleQuadCannon
+  VisionRange     = 150
+  KindOf = PRELOAD SELECTABLE CAN_ATTACK ATTACK_NEEDS_LINE_OF_SIGHT CAN_CAST_REFLECTIONS SALVAGER WEAPON_SALVAGER VEHICLE SCORE
+  TransportSlotCount = 3
+  ShroudClearingRange = 300
+  RadarPriority = UNIT
+  DisplayName = OBJECT:UkrShilka
+  Side = Ukraine
+  EditorSorting   = VEHICLE
+
+===== Object Ukr_GAVehicleBombTruck  (Ukr-056_Ukr_GAVehicleBombTruck.ini)
+  BuildCost       = 1200
+  BuildTime       = 15.0
+  MaxHealth       = 220.0
+  CommandSet = GLAVehicleBombTruckCommandSet
+  VisionRange     = 150
+  KindOf = PRELOAD SELECTABLE CAN_ATTACK CAN_CAST_REFLECTIONS VEHICLE SALVAGER SCORE DISGUISER CANNOT_RETALIATE
+  TransportSlotCount = 3
+  Armor           = TruckArmor
+  Armor           = UkrCagedTruckArmor
+  Armor         = UkrCagedTruckArmor
+  ShroudClearingRange     = 200
+  RadarPriority = UNIT
+  DisplayName = OBJECT:UkrDemolitionTruck
+  Side = Ukraine
+  EditorSorting   = VEHICLE
+
+===== Object Ukr_GAVehicleTechnical  (Ukr-057_Ukr_GAVehicleTechnical.ini)
+  BuildCost           = 500
+  BuildTime           = 10.0
+  MaxHealth       = 180
+  CommandSet          = Ukr_TechnicalCommandSet
+  VisionRange         = 150
+  KindOf = PRELOAD SELECTABLE CAN_ATTACK ATTACK_NEEDS_LINE_OF_SIGHT CAN_CAST_REFLECTIONS SALVAGER WEAPON_SALVAGER VEHICLE SCORE TRANSPORT
+  TransportSlotCount  = 3
+  ShroudClearingRange = 300
+  RadarPriority = UNIT
+  DisplayName      = OBJECT:UkrPickup
+  Side                = Ukraine
+  EditorSorting       = VEHICLE
+
+===== Object Ukr_GAVehicleHimarsTruck  (Ukr-058_Ukr_GAVehicleHimarsTruck.ini)
+  BuildCost       = 1200
+  BuildTime       = 15.0
+  MaxHealth       = 180.0
+  CommandSet           = Ukr_HimarsTruckCommandSet
+  VisionRange     = 180
+  KindOf = PRELOAD SELECTABLE CAN_ATTACK DONT_AUTO_CRUSH_INFANTRY CAN_CAST_REFLECTIONS VEHICLE SALVAGER WEAPON_SALVAGER SCORE
+  TransportSlotCount = 3
+  ShroudClearingRange = 300
+  RadarPriority = UNIT
+  DisplayName      = OBJECT:UkrHimarsMobile
+  Side = Ukraine
+  EditorSorting   = VEHICLE
+
+===== Object Ukr_AmericaTankAbrams  (Ukr-059_Ukr_AmericaTankAbrams.ini)
+  BuildCost              = 900
+  BuildTime              = 10.0
+  MaxHealth       = 480
+  CommandSet             = AmericaTankCrusaderCommandSet
+  VisionRange            = 150
+  KindOf                 = PRELOAD SELECTABLE CAN_ATTACK ATTACK_NEEDS_LINE_OF_SIGHT CAN_CAST_REFLECTIONS VEHICLE SCORE
+  TransportSlotCount     = 3
+  Armor                = TankArmor
+  ShroudClearingRange = 300
+  RadarPriority          = UNIT
+  DisplayName      = OBJECT:UkrAbrams
+  Side                   = Ukraine
+  EditorSorting          = VEHICLE
+
+===== Object Ukr_Shtab  (Ukr-060_Ukr_Shtab.ini)
+  BuildCost       = 800
+  BuildTime       = 15.0
+  MaxHealth       = 240.0
+  CommandSet = ChinaTroopCrawlerCommandSet
+  VisionRange     = 175
+  KindOf = PRELOAD SELECTABLE CAN_ATTACK CAN_CAST_REFLECTIONS TRANSPORT VEHICLE SCORE
+  TransportSlotCount = 4
+  Armor           = TankArmor
+  ShroudClearingRange = 400
+  RadarPriority = UNIT
+  DisplayName      = OBJECT:UkrShtab
+  Side = UkraineZelenskyy
+  EditorSorting   = VEHICLE
+
+===== Object Ukr_ChinaJetMIG  (Ukr-061_Ukr_ChinaJetMIG.ini)
+  BuildCost               = 1200
+  BuildTime               = 10
+  MaxHealth            = 160.0
+  CommandSet             = ChinaJetMIGCommandSet
+  VisionRange             = 200.0
+  Science = SCIENCE_Rank3
+  KindOf                 = PRELOAD CAN_CAST_REFLECTIONS CAN_ATTACK SELECTABLE VEHICLE SCORE AIRCRAFT
+  TransportSlotCount      = 0
+  Armor                = AirplaneArmor
+  ShroudClearingRange     = 300.0
+  RadarPriority          = UNIT
+  DisplayName             = OBJECT:UkrMiG
+  Side                    = Ukraine
+  EditorSorting           = VEHICLE
+
+===== Object Ukr_FPVDrone  (Ukr-062_Ukr_FPVDrone.ini)
+  BuildCost       = 400
+  BuildTime       = 5.0
+  MaxHealth       = 100.0
+  VisionRange     = 150
+  Science = SCIENCE_UkrDrone1
+  KindOf = PRELOAD CAN_CAST_REFLECTIONS VEHICLE SELECTABLE CAN_ATTACK DRONE NO_SELECT
+  TransportSlotCount = 0
+  Armor           = TankArmor
+  ShroudClearingRange = 500
+  RadarPriority = UNIT
+  DisplayName      = OBJECT:UkrFPV
+  Side = Ukraine
+  EditorSorting   = VEHICLE
+
+===== Object Ukr_Bober  (Ukr-063_Ukr_Bober.ini)
+  BuildCost       = 600
+  BuildTime       = 5.0
+  MaxHealth       = 220.0
+  VisionRange     = 180
+  KindOf = PRELOAD CAN_CAST_REFLECTIONS VEHICLE SELECTABLE CAN_ATTACK DRONE NO_SELECT
+  TransportSlotCount = 0
+  Armor           = TankArmor
+  ShroudClearingRange = 500
+  RadarPriority = UNIT
+  DisplayName      = OBJECT:UkrBober
+  Side = UkraineHrom
+  EditorSorting   = VEHICLE
+
+===== Object Ukr_SpyDrone  (Ukr-064_Ukr_SpyDrone.ini)
+  BuildCost       = 450
+  BuildTime       = 8.0
+  MaxHealth       = 200.0
+  CommandSet      = Ukr_ReconDroneCommandSet
+  VisionRange     = 250
+  Science = SCIENCE_UkrRecon
+  KindOf = PRELOAD CAN_CAST_REFLECTIONS VEHICLE SCORE DRONE SELECTABLE
+  TransportSlotCount = 0
+  Armor           = AirplaneArmor
+  ShroudClearingRange = 0
+  RadarPriority = UNIT
+  DisplayName      = OBJECT:UkrReconDrone
+  Side = Ukraine
+  EditorSorting   = VEHICLE
+
+===== Object Ukr_Liutyi  (Ukr-065_Ukr_Liutyi.ini)
+  BuildCost           = 800
+  BuildTime           = 5.0
+  MaxHealth       = 600.0
+  VisionRange         = 150
+  Science = SCIENCE_UkrDeepStrike
+  KindOf = PRELOAD CAN_CAST_REFLECTIONS VEHICLE AIRCRAFT SELECTABLE CAN_ATTACK EMP_HARDENED
+  TransportSlotCount  = 0
+  Armor             = TankArmor
+  ShroudClearingRange = 150
+  RadarPriority       = UNIT
+  DisplayName         = OBJECT:UkrLiutyi
+  Side                = Ukraine
+  EditorSorting       = VEHICLE
+
+===== Object Ukr_GAVehicleInflatableT72  (Ukr-066_Ukr_GAVehicleInflatableT72.ini)
+  BuildCost       = 60
+  BuildTime       = 4.0
+  MaxHealth       = 55.0
+  CommandSet      = GLATankScorpionCommandSet
+  VisionRange     = 125
+  KindOf = PRELOAD SELECTABLE DONT_AUTO_CRUSH_INFANTRY CAN_CAST_REFLECTIONS VEHICLE SCORE
+  TransportSlotCount    = 3
+  Armor           = TankArmor
+  ShroudClearingRange = 150
+  RadarPriority = UNIT
+  DisplayName = OBJECT:UkrInflatableT72
+  Side                  = Ukraine
+  EditorSorting         = VEHICLE
+
+===== Object Ukr_GAVehicleInflatableHimars  (Ukr-067_Ukr_GAVehicleInflatableHimars.ini)
+  BuildCost       = 60
+  BuildTime       = 4.0
+  MaxHealth       = 55.0
+  CommandSet      = GLATankScorpionCommandSet
+  VisionRange     = 180
+  KindOf = PRELOAD SELECTABLE DONT_AUTO_CRUSH_INFANTRY CAN_CAST_REFLECTIONS VEHICLE SCORE
+  TransportSlotCount = 3
+  ShroudClearingRange = 150
+  RadarPriority = UNIT
+  DisplayName      = OBJECT:UkrInflatableHimars
+  Side = Ukraine
+  EditorSorting   = VEHICLE
+
+===== Object Ukr_AmericaJetF16  (Ukr-068_Ukr_AmericaJetF16.ini)
+  BuildCost               = 2400
+  BuildTime               = 120
+  MaxHealth            = 160.0
+  CommandSet              = AmericaJetRaptorCommandSet
+  VisionRange             = 200.0
+  KindOf                 = PRELOAD CAN_CAST_REFLECTIONS CAN_ATTACK SELECTABLE VEHICLE SCORE AIRCRAFT
+  TransportSlotCount      = 0
+  Armor                 = AirplaneArmor
+  ShroudClearingRange     = 400
+  RadarPriority          = UNIT
+  DisplayName             = OBJECT:UkrF16
+  Side                    = Ukraine
+  EditorSorting           = VEHICLE
+
+===== Object Ukr_DragonTeeth  (Ukr-069_Ukr_DragonTeeth.ini)
+  BuildCost        = 150
+  BuildTime        = 5.0
+  MaxHealth       = 300.0
+  VisionRange      = 150.0
+  KindOf          = PRELOAD STRUCTURE SELECTABLE STICK_TO_TERRAIN_SLOPE IMMOBILE DEFENSIVE_WALL
+  Armor           = WallArmor
+  ShroudClearingRange = 150.0
+  RadarPriority   = STRUCTURE
+  DisplayName = OBJECT:UkrDragonTeeth
+  Side             = Ukraine
+  EditorSorting    = STRUCTURE
+
+===== Object Ukr_Minefield  (Ukr-070_Ukr_Minefield.ini)
+  BuildCost         = 200
+  BuildTime         = 6.0
+  MaxHealth       = 100.0
+  KindOf          = PRELOAD STRUCTURE SELECTABLE STICK_TO_TERRAIN_SLOPE IMMOBILE MINE NO_HEAL_ICON
+  Armor           = MineArmor
+  RadarPriority   = STRUCTURE
+  DisplayName       = OBJECT:UkrMinefield
+  Side              = Ukraine
+  EditorSorting     = STRUCTURE
+

@@ -1,0 +1,41 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+
+  // --- Fleet capacity -------------------------------------------------------
+  // The default is 1, which means a subagent CANNOT start its own subagents.
+  // That made the fleet a hard 2-level tree (orchestrator + one ring) no matter
+  // how many agents were requested. 3 allows: orchestrator -> role lead ->
+  // specialist -> helper. See mod\work\DISPATCH-DOCTRINE.md.
+  "experimental": {
+    "subagent_depth": 3,
+    "todo": true,
+    "location_idle_timeout": "4 hours"
+  },
+
+  // Subagents must be launchable by default. Nothing here is "ask".
+  "permissions": [
+    { "action": "subagent", "resource": "*", "effect": "allow" },
+    { "action": "read", "resource": "*", "effect": "allow" },
+    { "action": "glob", "resource": "*", "effect": "allow" },
+    { "action": "grep", "resource": "*", "effect": "allow" }
+  ],
+
+  // Overwrite protection: instruct the model to batch tool calls.
+  "tool_output": {
+    "max_lines": 2000,
+    "max_bytes": 51200
+  },
+
+  // --- MCP servers ----------------------------------------------------------
+  // Official Suno MCP: no API key, OAuth sign-in with your Suno account, uses
+  // Suno credits, songs land in your library. After this loads, run /mcps,
+  // pick "suno" and approve access in the browser.
+  "mcp": {
+    "servers": {
+      "suno": {
+        "type": "remote",
+        "url": "https://api.suno.com/mcp"
+      }
+    }
+  }
+}

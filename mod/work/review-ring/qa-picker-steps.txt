@@ -1,0 +1,22 @@
+## Picker capture: open the Army dropdown in the skirmish lobby to reach the
+## faction/general selector. Measured lobby layout at 800x600 (rr-match-load.png):
+##   Players x 55..190, Color x 200..270, Army x 285..360, Team x 465..555
+##   row1 (Libbay) y=127, row2 (Easy Army / AI) y=143
+size:0
+wait:1200
+nav:664,134
+wait:4500
+click:673,294
+wait:2500
+click:673,294
+wait:5500
+click:672,251
+wait:2500
+click:672,251
+wait:6000
+cap:PK-players
+click:343,143
+wait:3500
+cap:PK-army-dd
+wait:1500
+shot:PK-army-dd2

@@ -1,0 +1,25 @@
+
+=== ukr_cb_logo.tga  256x128  desc=0x20
+  gold bbox     x 22..118   y 16..93
+  centre        (70.00, 54.50)
+  radii         rx 48.50  ry 39.00   rx/ry 1.2436
+  blue field    1276 px   x 29..110   y 22..53
+  blue top    at -0.8333 of roundel height (0=top,+1=bottom, relative to centre)
+  blue bottom at -0.0385 of roundel height
+  horiz scan    |GG..............GG.GGGGG.GGGGG.GG..............GG|
+  vert  scan    |GG........GG....G......G..............G.|
+
+=== ukr_ui_factionpage.tga  1024x1024  desc=0x20
+  gold bbox     x 121..799   y 3..596
+  centre        (460.00, 299.50)
+  radii         rx 339.50  ry 297.00   rx/ry 1.1431
+  blue field    40245 px   x 0..799   y 0..599
+  blue top    at -1.0084 of roundel height (0=top,+1=bottom, relative to centre)
+  blue bottom at 1.0084 of roundel height
+  horiz scan    |.G................GGGGGGG..GGGGGGG...............GG...........|
+  vert  scan    |........GG.BBBBBBBBBB...GG.GGGGG..G.GGGGGGG..G.........|
+
+=== relationship ===
+  rx ratio   7.0000
+  ry ratio   7.6154
+  centre ratio (6.5714, 5.4954)

@@ -1,0 +1,27 @@
+wall_128.png | 128x128 | 33.5 | 9.7 | concrete wall, blue lower 35% + yellow stripe, vertical seams at 32/64/96
+wall_e_128.png | 128x128 | 34.1 | 9.8 | concrete wall, same band scheme, seams offset +8
+wall_n_128.png | 128x128 | 33.5 | 9.7 | concrete wall, same band scheme, seams offset -16
+wallg_128.png | 128x128 | 31.3 | 9.7 | reinforced wall, band scheme + horizontal girders at rows 32 and 96
+wallg_d_128.png | 128x128 | 31.8 | 9.8 | reinforced wall, girders 32/96, seam offset -16
+wallg_e_128.png | 128x128 | 31.8 | 9.8 | reinforced wall, girders 32/96, seam offset +8
+wallg_n_128.png | 128x128 | 31.3 | 9.7 | reinforced wall, girders 32/96, seams at 16/48/80
+walleg_128.png | 128x128 | 33.5 | 9.6 | corner wall, band scheme, left edge shadow gradient 24px
+slab_128.png | 128x128 | 34.6 | 10.0 | concrete slab, band scheme, 64px panel grid
+slab_d_128.png | 128x128 | 34.6 | 10.0 | concrete slab, band scheme, 64px grid offset -16
+slab_e_128.png | 128x128 | 34.6 | 8.5 | concrete slab, band scheme, 64px grid offset +16
+slab03_256.png | 256x256 | 34.9 | 9.7 | concrete slab 256, band scheme, 128px panel grid
+door_128.png | 128x128 | 0.0 | 32.8 | metal roll door, 16px slats, yellow painted band across middle third
+roof_128.png | 128x128 | 27.1 | 9.1 | roof slab, 4px dark border, 32px expansion joints, band scheme
+roof_d_128.png | 128x128 | 29.0 | 7.8 | roof slab, 4px border, joint grid offset +16, band scheme
+roof_e_128.png | 128x128 | 28.5 | 7.7 | roof slab, 4px border, joint grid offset -16, band scheme
+dome_128.png | 128x128 | 100.0 | 0.0 | smooth painted blue dome, vertical highlight band at x=64, no seams
+dome_d_128.png | 128x128 | 100.0 | 0.0 | smooth painted blue dome, highlight band shifted to x=88
+column_128.png | 128x128 | 70.3 | 29.7 | blue column, yellow caps top and bottom 15%, subtle edge shading
+column_e_128.png | 128x128 | 70.3 | 29.7 | blue column, yellow caps 15%, wider edge shading
+woodstake_128.png | 128x128 | 31.3 | 68.7 | painted wood stake, yellow body, two horizontal blue bands, vertical grain
+lilwall_d_128x32.png | 128x32 | 59.4 | 18.8 | low wall segment, yellow top strip, blue base, top edge highlight
+lilwall_f_128x32.png | 128x32 | 58.5 | 18.5 | low wall segment, yellow top strip, blue base, center seam
+grill_128.png | 128x128 | 19.1 | 23.4 | metal grate, dark steel bars 8px / gaps 8px, 8px yellow frame, blue wall behind
+metalbits_128.png | 128x128 | 94.9 | 0.0 | blue-painted steel panel, 4px rivet dots on 16px grid
+metalbits02_128.png | 128x128 | 83.1 | 11.9 | blue-painted steel panel, rivet grid, yellow stripe across middle
+housecolor_128.png | 128x128 | 50.0 | 50.0 | accent strip, top half blue / bottom half yellow, flat, no noise

@@ -1,0 +1,46 @@
+﻿Buttons in the Ukraine overlay that carry a Science= line, grouped by command type.
+Engine truth: ControlBarCommand.cpp getCommandAvailability() checks the Science vector
+ONLY in the GUI_COMMAND_PLAYER_UPGRADE and GUI_COMMAND_OBJECT_UPGRADE branches.
+For SPECIAL_POWER the gate is SpecialPower.RequiredScience, NOT the button Science vector.
+For UNIT_BUILD / DOZER_CONSTRUCT there is NO science check at all - only ThingTemplate Prerequisites.
+
+button                                         command            science
+Ukr_Command_Ambush                             SPECIAL_POWER      SCIENCE_RebelAmbush1,SCIENCE_RebelAmbush2,SCIENCE_RebelAmbush3
+Ukr_Command_AmbushFromShortcut                 SPECIAL_POWER_FROM_SHORTCUT SCIENCE_RebelAmbush1,SCIENCE_RebelAmbush2,SCIENCE_RebelAmbush3
+Ukr_Command_EmergencyRepairFromShortcut        SPECIAL_POWER_FROM_SHORTCUT SCIENCE_EmergencyRepair1,SCIENCE_EmergencyRepair2,SCIENCE_EmergencyRepair3
+Ukr_Command_GPSScramblerFromShortcut           SPECIAL_POWER_FROM_SHORTCUT SCIENCE_GPSScrambler
+Ukr_Command_SpectreGunship                     SPECIAL_POWER      SCIENCE_SpectreGunshipSolo
+Ukr_Command_SpectreGunshipFromShortcut         SPECIAL_POWER_FROM_SHORTCUT SCIENCE_SpectreGunshipSolo
+Command_ConstructUkrVolunteer                  UNIT_BUILD         SCIENCE_UkrTerritorialDefence
+Command_UkrDroneSwarm                          SPECIAL_POWER      SCIENCE_RebelAmbush1,SCIENCE_RebelAmbush2,SCIENCE_RebelAmbush3
+Command_UkrDroneSwarmFromShortcut              SPECIAL_POWER_FROM_SHORTCUT SCIENCE_RebelAmbush1,SCIENCE_RebelAmbush2,SCIENCE_RebelAmbush3
+Command_PurchaseScienceUkrDeepStrike           PURCHASE_SCIENCE   SCIENCE_UkrDeepStrike
+Ukr_Command_PurchaseScienceTerritorialDefence  PURCHASE_SCIENCE   SCIENCE_UkrTerritorialDefence
+Ukr_Command_PurchaseScienceRecon               PURCHASE_SCIENCE   SCIENCE_UkrRecon
+Ukr_Command_PurchaseScienceSalvage             PURCHASE_SCIENCE   SCIENCE_UkrSalvage
+Ukr_Command_PurchaseScienceMotorPool           PURCHASE_SCIENCE   SCIENCE_UkrMotorPool
+Ukr_Command_PurchaseScienceDrone1              PURCHASE_SCIENCE   SCIENCE_UkrDrone1
+Ukr_Command_PurchaseScienceDrone3              PURCHASE_SCIENCE   SCIENCE_UkrDrone3
+Ukr_Command_PurchaseScienceAmmo                PURCHASE_SCIENCE   SCIENCE_UkrAmmo
+Ukr_Command_PurchaseScienceArmour              PURCHASE_SCIENCE   SCIENCE_UkrArmour
+Ukr_Command_PurchaseScienceEW                  PURCHASE_SCIENCE   SCIENCE_UkrEW
+Ukr_Command_PurchaseScienceCounterBattery      PURCHASE_SCIENCE   SCIENCE_UkrCounterBattery
+Ukr_Command_PurchaseScienceSustainment1        PURCHASE_SCIENCE   SCIENCE_UkrSustainment1
+Ukr_Command_PurchaseScienceSustainment2        PURCHASE_SCIENCE   SCIENCE_UkrSustainment2
+Ukr_Command_PurchaseScienceSustainment3        PURCHASE_SCIENCE   SCIENCE_UkrSustainment3
+Ukr_Command_PurchaseScienceHimars              PURCHASE_SCIENCE   SCIENCE_UkrHimars
+Ukr_Command_PurchaseScienceAir                 PURCHASE_SCIENCE   SCIENCE_UkrAir
+Ukr_Command_UpgradeSalvage                     PLAYER_UPGRADE     SCIENCE_UkrSalvage
+Ukr_Command_UpgradeAPShells                    PLAYER_UPGRADE     SCIENCE_UkrAmmo
+Ukr_Command_UpgradeReactiveArmour              PLAYER_UPGRADE     SCIENCE_UkrArmour
+Ukr_Command_UpgradeCounterBattery              PLAYER_UPGRADE     SCIENCE_UkrCounterBattery
+Ukr_Command_UpgradeFibreOptic                  PLAYER_UPGRADE     SCIENCE_UkrDrone3
+Ukr_Command_UpgradeMiGArmour                   PLAYER_UPGRADE     SCIENCE_UkrAir
+Ukr_Command_FieldRepair                        SPECIAL_POWER      SCIENCE_UkrSustainment1,SCIENCE_UkrSustainment2,SCIENCE_UkrSustainment3
+Ukr_Command_UpgradeCompositeArmour             PLAYER_UPGRADE     SCIENCE_UkrArmour
+
+total Science= lines: 33
+
+=== Which of those are UNIT_BUILD / DOZER_CONSTRUCT (i.e. Science= is decorative) ===
+  DECORATIVE  Command_ConstructUkrVolunteer                UNIT_BUILD       Science=SCIENCE_UkrTerritorialDefence  Object=Ukr_StormVolunteer
+  -> 1 decorative science gates

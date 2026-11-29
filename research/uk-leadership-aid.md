@@ -1,0 +1,9 @@
+# Ukraine stereotype set 3: leadership & Western-aid integration
+
+- Zelensky: wartime president directly commanding from the top; July 2026 shakeup — fired tech-savvy def. minister Fedorov (popular reformer; protests) and C-in-C Syrskyi (Soviet-style: centralization, micromanagement, favoritism toward Assault Troops, criticized over casualties) within 6 days; installed 43-y/o Drapaty (decentralized mission command, delegation, initiative, popular) + new GS chief Skybyuk. "Repairing an aircraft mid-flight."
+- Criticisms: top-down over-control, firing popular officers, inter-institutional distrust; praise: speed of reform, adapting to modern war, civilian control, generational change.
+- Equipment: mixed Soviet + Western; Soviet stock largely exhausted (esp. artillery); Western aid critical (US >$66B, EU >$70B, UK >$17B); PURL (NATO-funded US procurement; first batch = Patriot + HIMARS missiles), Danish model; ~76% of needs now produced domestically (drones, missiles, artillery, EW, radars, armored vehicles).
+- Patriot stocks ran out summer 2026 — air defense is the lifeline and the chokepoint.
+- Adaptation: artillery shortage forced drone adaptation; HIMARS/Javelin used for counterbatteries & first-day logistics kills; Stinger/Manpadts for air; "fortress belt" defense; attritional, casualty-imposing strategy; criticism for refusing withdrawals (encirclement risk) but US: no Russian breakthrough >60 mi in 2025.
+
+Game-relevant stereotypes: patchwork arsenal (mixed old + new tech, some units require foreign supply), air defense as strategic pillar (Patriot-style super-structure), logistics/economy targeting (HIMARS strikes on depots), reform/leadership power (reorganize your own units), mission command (delegated initiative = squad-level abilities), foreign-supply dependency (a weakness to exploit).

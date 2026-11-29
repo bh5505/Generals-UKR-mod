@@ -1,0 +1,2 @@
+mod\work\round6\out\ukr_port_abrams.tga|Abrams v2 broadside
+mod\work\round6\out\ukr_port_shtab.tga|Shtab v2 dug-in

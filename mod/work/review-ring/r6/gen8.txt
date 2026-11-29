@@ -1,0 +1,8 @@
+mod\work\round6\out\t64.png
+mod\work\round6\out\t72.png
+mod\work\round6\out\abrams.png
+mod\work\round6\out\trophy.png
+mod\work\round6\out\cmdcenter.png
+mod\work\round6\out\officershouse.png
+mod\work\round6\out\shtab.png
+mod\work\round6\out\cc-rear.png

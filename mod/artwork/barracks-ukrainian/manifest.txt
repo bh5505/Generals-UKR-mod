@@ -1,0 +1,30 @@
+# UKRBKX Ukrainian barracks textures - authored 2026-11-27, all procedural.
+# Values below are measured from the written TGA (read back and byte-compared by
+# tools\MakeBkxTextures.ps1). 384px PNG previews sit beside this file.
+# name	size	bytes	meanRGB	alpha[min,max]	depicts
+ukr_bkx_whitewash	256x256	262162	234,229,217	255,255	khata whitewashed lime-plaster wall: warm off-white, lime bloom, brush streaks, symmetric damp splash band
+ukr_bkx_whitewash_shade	128x128	65554	219,215,206	255,255	whitewash one shade darker, for recessed/reveal faces (gives the facade depth)
+ukr_bkx_bluetrim	128x128	65554	0,86,182	255,255	official #0057B7 painted khata blue trim, matte, horizontal brush drag
+ukr_bkx_shingle	256x256	262162	109,91,70	255,255	Carpathian tserkva timber shingle: staggered 16px courses, warm brown-grey, rain streak + lichen, matte, NO gold
+ukr_bkx_maststeel	64x64	16402	69,73,78	255,255	dark galvanised steel for the cupola apex mast/antenna (replaces the gold needle)
+ukr_bkx_vyshyvanka	256x256	262162	231,222,213	255,255	vyshyvanka cross-stitch frieze: 8-point ruzha stars + berehynia rhombus row + diamond ladder, red #C01B21 and blue #0057B7 on whitewash
+ukr_bkx_tryzub	128x128	65554	187,200,210	255,255	tryzub (Ukrainian trident) relief plaque, official blue on a whitewash field, symmetric
+ukr_bkx_canvas	128x128	65554	94,97,70	255,255	weathered olive canvas: woven twill, mud stains, sun-bleach, stitched seams + grommets
+ukr_bkx_canvas_d	128x128	65554	69,72,49	255,255	darker mud-dragged olive canvas for the low/ground tarps
+ukr_bkx_camonet	64x64	16402	40,41,29	0,255	weathered olive camo netting 43.8% coverage (matches WIREY donor density)
+ukr_bkx_camonet_1	64x64	16402	17,18,13	0,255	weathered olive camo netting 17.4% coverage (matches WIREY1 donor density)
+ukr_bkx_camonet_2	64x64	16402	27,27,20	0,255	weathered olive camo netting 28.4% coverage (matches WIREY2 donor density)
+ukr_bkx_maststeel	64x64	16402	69,73,78	255,255	dark galvanised steel for antenna/finial details (no gold anywhere)
+ukr_bkx_shutter	128x128	65554	4,77,167	255,255	louvred timber shutter painted khata blue with a dark timber frame
+ukr_bkx_door	128x128	65554	12,74,125	255,255	plank door painted khata blue, visible grain, iron strap hinges + rivets, ring handle
+ukr_bkx_timber	128x128	65554	97,74,49	255,255	weathered timber grain with knots (posts, well cribbing, pole work)
+ukr_bkx_eavetrim	256x32	32786	30,101,179	255,255	blue eave band with whitewash scalloped drip moulding (pidzachist)
+ukr_bkx_slab	128x128	65554	153,153,146	255,255	pale concrete plinth/apron with pores and a symmetric ground-splash up-stand
+ukr_bkx_roof	128x128	65554	74,77,82	255,255	dark grey standing-seam metal roof deck, sparse rust accent, rain streaks
+ukr_bkx_sandbag	128x128	65554	146,132,101	255,255	hessian sandbag weave, buff, staggered bag seams (sandbagged entrance)
+ukr_bkx_plankfence	128x128	65554	88,67,45	0,255	pointed timber palisade planks (Cossack-Sich revetment) for the ground berm
+ukr_bkx_wellwater	64x64	16402	68,66,56	255,255	krynytsia shaft seen from above: wet timber cribbing, moss, dark water. NOTE flat 4-tri mesh: ground decal only
+ukr_bkx_redmetal	128x128	65554	121,71,55	255,255	dry red-oxide metal for small brackets - weathering accent, deliberately not GLA rust-red
+ukr_bkx_plywood	128x128	65554	194,176,141	255,255	pale flat plywood decoy panel, visible sheet seams and screw heads, deliberately too clean
+ukr_bkx_domecap	256x256	262162	110,91,70	255,255	Carpathian cupola cap: timber shingle courses on the lower 48% of V, dark steel mast/finial above. NO gold.
+ukr_bkx_gable	256x256	262162	211,212,210	255,255	gable panel: whitewash + centred blue tryzub plaque (the gable is the one confirmed V-controlled facade surface)

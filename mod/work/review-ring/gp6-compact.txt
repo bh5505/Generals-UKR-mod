@@ -1,0 +1,734 @@
+===== Ukr_GLAHoleBase
+  DisplayName = OBJECT:UkrRebuildSite
+  Side = Ukraine
+  [Prerequisites]
+    Object = Ukr_GLACommandCenter
+  BuildCost = 100
+  BuildTime = 10.0
+  VisionRange = 50.0
+
+===== Ukr_Zel_GLAHoleBase
+  DisplayName = OBJECT:UkrRebuildSite
+  Side = UkraineZelenskyy
+  [Prerequisites]
+    Object = Ukr_Zel_UkraineCommandCenter
+  BuildCost = 100
+  BuildTime = 10.0
+  VisionRange = 50.0
+
+===== Ukr_Hrom_GLAHoleBase
+  DisplayName = OBJECT:UkrRebuildSite
+  Side = UkraineHrom
+  [Prerequisites]
+    Object = Ukr_Hrom_UkraineCommandCenter
+  BuildCost = 100
+  BuildTime = 10.0
+  VisionRange = 50.0
+
+===== Ukr_Melnik_GLAHoleBase
+  DisplayName = OBJECT:UkrRebuildSite
+  Side = UkraineMelnyk
+  [Prerequisites]
+    Object = Ukr_Melnik_UkraineCommandCenter
+  BuildCost = 100
+  BuildTime = 10.0
+  VisionRange = 50.0
+
+===== Ukr_GLACommandCenter
+  DisplayName = OBJECT:UkrCommandCenter
+  Side = Ukraine
+  BuildCost = 2000
+  BuildTime = 45.0
+  CommandSet = Ukr_GLACommandCenterCommandSet
+  VisionRange = 300.0
+
+===== Ukr_Zel_UkraineCommandCenter
+  DisplayName = OBJECT:UkrCommandCenter
+  Side = UkraineZelenskyy
+  BuildCost = 2000
+  BuildTime = 45.0
+  CommandSet = Ukr_Zel_GLACommandCenterCommandSet
+  VisionRange = 300.0
+
+===== Ukr_Hrom_UkraineCommandCenter
+  DisplayName = OBJECT:UkrCommandCenter
+  Side = UkraineHrom
+  BuildCost = 2000
+  BuildTime = 45.0
+  CommandSet = Ukr_Hrom_GLACommandCenterCommandSet
+  VisionRange = 300.0
+
+===== Ukr_Melnik_UkraineCommandCenter
+  DisplayName = OBJECT:UkrCommandCenter
+  Side = UkraineMelnyk
+  BuildCost = 2000
+  BuildTime = 45.0
+  CommandSet = Ukr_Melnik_GLACommandCenterCommandSet
+  VisionRange = 300.0
+
+===== Ukr_GLABarracks
+  DisplayName = OBJECT:UkrKazarma
+  Side = Ukraine
+  BuildCost = 500
+  BuildTime = 10.0
+  CommandSet = Ukr_GLABarracksCommandSet
+  VisionRange = 200.0
+  [Prerequisites]
+
+===== Ukr_Melnik_GLABarracks
+  DisplayName = OBJECT:UkrKazarma
+  Side = UkraineMelnyk
+  BuildCost = 500
+  BuildTime = 10.0
+  CommandSet = Ukr_Melnik_GLABarracksCommandSet
+  VisionRange = 200.0
+  [Prerequisites]
+
+===== Ukr_GLAPalace
+  DisplayName = OBJECT:UkrOfficersHouse
+  Side = Ukraine
+  [Prerequisites]
+    Object = Ukr_GLAArmsDealer Ukr_Zel_GLAArmsDealer Ukr_Hrom_GLAArmsDealer
+  BuildCost = 2500
+  BuildTime = 45.0
+  VisionRange = 300.0
+  CommandSet = Ukr_GLAPalaceCommandSet
+
+===== Ukr_GLAArmsDealer
+  DisplayName = OBJECT:UkrArmourPlant
+  Side = Ukraine
+  [Prerequisites]
+    Object = Ukr_GLASupplyStash
+  BuildCost = 2500
+  BuildTime = 15.0
+  CommandSet = Ukr_GLAArmsDealerCommandSet
+  VisionRange = 200.0
+
+===== Ukr_Zel_GLAArmsDealer
+  DisplayName = OBJECT:UkrArmourPlant
+  Side = UkraineZelenskyy
+  [Prerequisites]
+    Object = Ukr_GLASupplyStash
+  BuildCost = 2500
+  BuildTime = 15.0
+  CommandSet = Ukr_Zel_GLAArmsDealerCommandSet
+  VisionRange = 200.0
+
+===== Ukr_Hrom_GLAArmsDealer
+  DisplayName = OBJECT:UkrArmourPlant
+  Side = UkraineHrom
+  [Prerequisites]
+    Object = Ukr_GLASupplyStash
+  BuildCost = 2500
+  BuildTime = 15.0
+  CommandSet = Ukr_Hrom_GLAArmsDealerCommandSet
+  VisionRange = 200.0
+
+===== Ukr_GLASupplyStash
+  DisplayName = OBJECT:UkrAidDepot
+  Side = Ukraine
+  BuildCost = 1500
+  BuildTime = 10.0
+  CommandSet = Ukr_GLASupplyStashCommandSet
+  VisionRange = 200.0
+
+===== Ukr_GLABlackMarket
+  DisplayName = OBJECT:UkrVolunteerCentre
+  Side = Ukraine
+  [Prerequisites]
+    Object = Ukr_GLAPalace
+  BuildCost = 2500
+  BuildTime = 30.0
+  CommandSet = Ukr_GLABlackMarketCommandSet
+  VisionRange = 200.0
+
+===== Ukr_GLATunnelNetwork
+  DisplayName = OBJECT:UkrPidpillia
+  Side = Ukraine
+  [Prerequisites]
+    Object = Ukr_GLABarracks Ukr_Melnik_GLABarracks
+  BuildCost = 800
+  BuildTime = 15.0
+  VisionRange = 200.0
+  [WeaponSet]
+    Conditions = None
+    Weapon = PRIMARY TunnelNetworkGun
+  CommandSet = GLATunnelNetworkCommandSet
+
+===== Ukr_GLAStingerSite
+  DisplayName = OBJECT:UkrIglaPost
+  Side = Ukraine
+  [Prerequisites]
+    Object            = Ukr_GLABarracks Ukr_Melnik_GLABarracks
+  BuildCost = 900
+  BuildTime = 15.0
+  VisionRange = 600.0
+  CommandSet = Ukr_GLAStingerSiteCommandSet
+
+===== Ukr_GLADemoTrap
+  DisplayName = OBJECT:UkrControlledMine
+  Side = Ukraine
+  [Prerequisites]
+    Object = Ukr_GLAArmsDealer Ukr_Zel_GLAArmsDealer Ukr_Hrom_GLAArmsDealer
+  BuildCost = 400
+  BuildTime = 5.0
+  VisionRange = 150.0
+  [WeaponSet]
+    Conditions = None
+    Weapon = PRIMARY    DummyWeapon ;Used for mode matching only (when to detonate)
+    Weapon = SECONDARY  DummyWeapon ;Used for mode matching only (when to detonate)
+    Weapon = TERTIARY   DummyWeapon ;Used for mode matching only (when to detonate)
+    AutoChooseSources = PRIMARY   NONE
+    AutoChooseSources = SECONDARY NONE
+    AutoChooseSources = TERTIARY  NONE
+  CommandSet = GLADemoTrapCommandSet
+
+===== Ukr_HimarsBattery
+  DisplayName = OBJECT:UkrHimars
+  Side = Ukraine
+  [Prerequisites]
+    Object = Ukr_GLAArmsDealer Ukr_Zel_GLAArmsDealer Ukr_Hrom_GLAArmsDealer
+    Science = SCIENCE_UkrHimars
+  BuildCost = 5000
+  BuildTime = 60.0
+  CommandSet = Ukr_HimarsBatteryCommandSet
+  VisionRange = 200.0
+  [WeaponSet]
+    Conditions = None
+    Weapon = PRIMARY ScudStormWeapon
+    AutoChooseSources = PRIMARY NONE
+  MaxSimultaneousOfType = DeterminedBySuperweaponRestriction
+
+===== Ukr_PatriotBattery
+  DisplayName = OBJECT:UkrPatriot
+  Side = UkraineZelenskyy
+  [Prerequisites]
+    Object = Ukr_GLACommandCenter Ukr_Zel_UkraineCommandCenter Ukr_Hrom_UkraineCommandCenter Ukr_Melnik_UkraineCommandCenter
+  BuildCost = 900
+  BuildTime = 25.0
+  [WeaponSet]
+    Conditions          = None
+    Weapon              = PRIMARY     PatriotMissileWeapon
+    Weapon              = SECONDARY   PatriotMissileAssistWeapon
+    Weapon              = TERTIARY    PatriotMissileWeaponAir
+    AutoChooseSources   = PRIMARY     FROM_PLAYER FROM_AI FROM_SCRIPT
+    AutoChooseSources   = SECONDARY   NONE
+    AutoChooseSources   = TERTIARY    FROM_PLAYER FROM_AI FROM_SCRIPT
+    PreferredAgainst    = PRIMARY     VEHICLE INFANTRY
+    PreferredAgainst    = SECONDARY   BALLISTIC_MISSILE AIRCRAFT
+    PreferredAgainst    = TERTIARY    BALLISTIC_MISSILE AIRCRAFT
+    ShareWeaponReloadTime = Yes
+  VisionRange = 360.0
+  CommandSet = Ukr_PatriotBatteryCommandSet
+
+===== Ukr_Airfield
+  DisplayName = OBJECT:UkrAirfield
+  Side = Ukraine
+  [Prerequisites]
+  BuildCost = 1000
+  BuildTime = 30.0
+  CommandSet = Ukr_AirfieldCommandSet
+  VisionRange = 200.0
+
+===== Ukr_GLAInfantryWorker
+  DisplayName = OBJECT:UkrSaper
+  Side = Ukraine
+  TransportSlotCount = 1
+  [WeaponSet]
+    Conditions = None
+    Weapon = PRIMARY None
+  [WeaponSet]
+    Conditions = MINE_CLEARING_DETAIL
+    Weapon = PRIMARY WorkerMineDisarmingWeapon
+  VisionRange = 100
+  BuildCost = 200
+  BuildTime = 3.0
+  CommandSet = Ukr_GLAWorkerCommandSet
+
+===== Ukr_Zel_GLAInfantryWorker
+  DisplayName = OBJECT:UkrSaper
+  Side = UkraineZelenskyy
+  TransportSlotCount = 1
+  [WeaponSet]
+    Conditions = None
+    Weapon = PRIMARY None
+  [WeaponSet]
+    Conditions = MINE_CLEARING_DETAIL
+    Weapon = PRIMARY WorkerMineDisarmingWeapon
+  VisionRange = 100
+  BuildCost = 200
+  BuildTime = 3.0
+  CommandSet = Ukr_Zel_GLAWorkerCommandSet
+
+===== Ukr_Hrom_GLAInfantryWorker
+  DisplayName = OBJECT:UkrSaper
+  Side = UkraineHrom
+  TransportSlotCount = 1
+  [WeaponSet]
+    Conditions = None
+    Weapon = PRIMARY None
+  [WeaponSet]
+    Conditions = MINE_CLEARING_DETAIL
+    Weapon = PRIMARY WorkerMineDisarmingWeapon
+  VisionRange = 100
+  BuildCost = 200
+  BuildTime = 3.0
+  CommandSet = Ukr_Hrom_GLAWorkerCommandSet
+
+===== Ukr_Melnik_GLAInfantryWorker
+  DisplayName = OBJECT:UkrSaper
+  Side = UkraineMelnyk
+  TransportSlotCount = 1
+  [WeaponSet]
+    Conditions = None
+    Weapon = PRIMARY None
+  [WeaponSet]
+    Conditions = MINE_CLEARING_DETAIL
+    Weapon = PRIMARY WorkerMineDisarmingWeapon
+  VisionRange = 100
+  BuildCost = 200
+  BuildTime = 3.0
+  CommandSet = Ukr_Melnik_GLAWorkerCommandSet
+
+===== Ukr_GLAInfantryRebel
+  DisplayName = OBJECT:UkrStrilets
+  Side = Ukraine
+  TransportSlotCount = 1
+  [WeaponSet]
+    Conditions = None
+    Weapon = PRIMARY GLARebelMachineGun
+  VisionRange = 150
+  [Prerequisites]
+    Object = Ukr_GLABarracks Ukr_Melnik_GLABarracks
+  BuildCost = 150
+  BuildTime = 5.0
+  CommandSet = GLAInfantryRebelCommandSet
+
+===== Ukr_StormVolunteer
+  DisplayName = OBJECT:UkrVolunteer
+  Side = UkraineMelnyk
+  TransportSlotCount = 1
+  [WeaponSet]
+    Conditions = None
+    Weapon = PRIMARY GLARebelMachineGun
+  VisionRange = 200
+  [Prerequisites]
+  BuildCost = 220
+  BuildTime = 4.0
+  CommandSet = GLAInfantryRebelCommandSet
+
+===== Ukr_GLAInfantryRPGTrooper
+  DisplayName = OBJECT:UkrHranatometnyk
+  Side = Ukraine
+  TransportSlotCount = 1
+  [WeaponSet]
+    Conditions = None
+    Weapon = PRIMARY TunnelDefenderRocketWeapon
+  VisionRange = 150
+  [Prerequisites]
+    Object = Ukr_GLATunnelNetwork
+  BuildCost = 300
+  BuildTime = 5.0
+  CommandSet = GLAInfantryTunnelDefenderCommandSet
+
+===== Ukr_GLAInfantryTerrorist
+  DisplayName = OBJECT:UkrPidryvnyk
+  Side = Ukraine
+  TransportSlotCount = 1
+  [WeaponSet]
+    Conditions = None
+    Weapon = PRIMARY TerroristSuicideWeapon
+  VisionRange = 150
+  [Prerequisites]
+    Object = Ukr_GLABarracks Ukr_Melnik_GLABarracks
+  BuildCost = 200
+  BuildTime = 5.0
+  CommandSet = GLAInfantryTerroristCommandSet
+
+===== Ukr_GLAInfantryAngryMob
+  DisplayName = OBJECT:UkrMobilisationPoint
+  Side = Ukraine
+  TransportSlotCount = 0
+  [WeaponSet]
+    Conditions = None
+    Weapon = PRIMARY GLAAngryMobNexusHarmlessWeapon
+    Weapon = SECONDARY GLAAngryMobNexusHarmlessWeapon
+    Weapon = TERTIARY GLAAngryMobNexusHarmlessWeapon
+  BuildCost = 800
+  BuildTime = 15.0
+  VisionRange = 150
+  [Prerequisites]
+    Object = Ukr_GLABarracks Ukr_Melnik_GLABarracks
+    Object = Ukr_GLAPalace
+  CommandSet = GLAInfantryAngryMobCommandSet
+
+===== Ukr_GLAInfantryHijacker
+  DisplayName = OBJECT:UkrTrophyTeam
+  Side = Ukraine
+  TransportSlotCount = 1
+  VisionRange = 100
+  [Prerequisites]
+    Object = Ukr_GLABarracks Ukr_Melnik_GLABarracks
+    Object = Ukr_GLAPalace
+    Science = SCIENCE_UkrSalvage
+  BuildCost = 400
+  BuildTime = 10.0
+  CommandSet = GLAInfantryHijackerCommandSet
+
+===== Ukr_GLAInfantrySaboteur
+  DisplayName = OBJECT:UkrDiversant
+  Side = Ukraine
+  TransportSlotCount = 1
+  VisionRange = 150
+  [Prerequisites]
+    Object = Ukr_GLAArmsDealer Ukr_Zel_GLAArmsDealer Ukr_Hrom_GLAArmsDealer
+  BuildCost = 800
+  BuildTime = 15.0
+  CommandSet = GLAInfantrySaboteurCommandSet
+
+===== Ukr_Sokol
+  DisplayName = OBJECT:UkrSokol
+  Side = Ukraine
+  TransportSlotCount = 1
+  VisionRange = 150
+  [Prerequisites]
+    Object = Ukr_GLABarracks Ukr_Melnik_GLABarracks
+  BuildCost = 1500
+  BuildTime = 15.0
+  CommandSet = GLAInfantrySaboteurCommandSet
+
+===== Ukr_Vesna
+  DisplayName = OBJECT:UkrVesna
+  Side = Ukraine
+  TransportSlotCount = 1
+  [WeaponSet]
+    Conditions        = None
+    Weapon            = PRIMARY None
+  VisionRange = 300
+  [Prerequisites]
+    Object = Ukr_GLABarracks Ukr_Melnik_GLABarracks
+    Science = SCIENCE_Rank3
+  BuildCost = 1500
+  BuildTime = 20.0
+  MaxSimultaneousOfType = 1
+  CommandSet = ChinaInfantryBlackLotusCommandSet
+  CommandSet = ChinaInfantryBlackLotusCommandSet
+
+===== Ukr_GALightTank
+  DisplayName = OBJECT:UkrT64
+  Side = Ukraine
+  TransportSlotCount = 3
+  [WeaponSet]
+    Conditions              = None
+    Weapon                  = PRIMARY CrusaderTankGun
+  [WeaponSet]
+    Conditions              = PLAYER_UPGRADE
+    Weapon                  = PRIMARY Ukr_T64APGun
+  BuildCost = 900
+  [Prerequisites]
+    Science = SCIENCE_UkrMotorPool
+  BuildTime = 10.0
+  VisionRange = 200
+  CommandSet = GLATankScorpionCommandSet
+  [Prerequisites]
+    Object        = Ukr_GLAArmsDealer Ukr_Zel_GLAArmsDealer Ukr_Hrom_GLAArmsDealer
+
+===== Ukr_GATankMarauder
+  DisplayName = OBJECT:UkrTrophyTank
+  Side = Ukraine
+  TransportSlotCount = 3
+  [WeaponSet]
+    Conditions = None
+    Weapon = PRIMARY MarauderTankGun
+  [WeaponSet]
+    Conditions = CRATEUPGRADE_ONE
+    Weapon = PRIMARY MarauderTankGunUpgradeOne
+  [WeaponSet]
+    Conditions = CRATEUPGRADE_TWO
+    Weapon = PRIMARY MarauderTankGunUpgradeTwo
+  BuildCost = 800
+  BuildTime = 10.0
+  VisionRange = 125
+  [Prerequisites]
+    Object = Ukr_GLAArmsDealer Ukr_Zel_GLAArmsDealer Ukr_Hrom_GLAArmsDealer
+    Science = SCIENCE_UkrMotorPool
+  CommandSet = GLATankMarauderCommandSet
+
+===== Ukr_GATankScorpion
+  DisplayName = OBJECT:UkrT72
+  Side = Ukraine
+  TransportSlotCount = 3
+  [WeaponSet]
+    Conditions = None
+    Weapon = PRIMARY ScorpionTankGun
+    Weapon = SECONDARY None
+  [WeaponSet]
+    Conditions = PLAYER_UPGRADE
+    Weapon = PRIMARY ScorpionTankGun
+    Weapon = SECONDARY ScorpionMissileWeapon
+  [WeaponSet]
+    Conditions = CRATEUPGRADE_ONE
+    Weapon = PRIMARY ScorpionTankGunPlusOne
+    Weapon = SECONDARY None
+  [WeaponSet]
+    Conditions = CRATEUPGRADE_ONE PLAYER_UPGRADE
+    Weapon = PRIMARY ScorpionTankGunPlusOne
+    Weapon = SECONDARY ScorpionMissileWeapon ; No bonus at Plus One
+  [WeaponSet]
+    Conditions = CRATEUPGRADE_TWO
+    Weapon = PRIMARY ScorpionTankGunPlusOne ; No further bonus at plus two
+    Weapon = SECONDARY None
+  [WeaponSet]
+    Conditions = CRATEUPGRADE_TWO PLAYER_UPGRADE
+    Weapon = PRIMARY ScorpionTankGunPlusOne ; No further bonus at plus two
+    Weapon = SECONDARY ScorpionMissileWeaponPlusTwo
+  BuildCost = 600
+  BuildTime = 7.0
+  VisionRange = 125
+  [Prerequisites]
+    Object = Ukr_GLAArmsDealer Ukr_Zel_GLAArmsDealer Ukr_Hrom_GLAArmsDealer
+  CommandSet = GLATankScorpionCommandSet
+
+===== Ukr_GAVehicleQuadCannon
+  DisplayName = OBJECT:UkrShilka
+  Side = Ukraine
+  TransportSlotCount = 3
+  [WeaponSet]
+    Conditions = None
+    Weapon = PRIMARY QuadCannonGun
+    Weapon = SECONDARY QuadCannonGunAir
+  [WeaponSet]
+    Conditions = CRATEUPGRADE_ONE
+    Weapon = PRIMARY QuadCannonGunUpgradeOne
+    Weapon = SECONDARY QuadCannonGunUpgradeOneAir
+  [WeaponSet]
+    Conditions = CRATEUPGRADE_TWO
+    Weapon = PRIMARY QuadCannonGunUpgradeTwo
+    Weapon = SECONDARY QuadCannonGunUpgradeTwoAir
+  [WeaponSet]
+    Conditions = PLAYER_UPGRADE
+    Weapon = PRIMARY Ukr_QuadCannonGunCB
+    Weapon = SECONDARY Ukr_QuadCannonGunCBAir
+  [WeaponSet]
+    Conditions = PLAYER_UPGRADE CRATEUPGRADE_ONE
+    Weapon = PRIMARY Ukr_QuadCannonGunCBOne
+    Weapon = SECONDARY Ukr_QuadCannonGunCBAirOne
+  [WeaponSet]
+    Conditions = PLAYER_UPGRADE CRATEUPGRADE_TWO
+    Weapon = PRIMARY Ukr_QuadCannonGunCBTwo
+    Weapon = SECONDARY Ukr_QuadCannonGunCBAirTwo
+  BuildCost = 700
+  BuildTime = 6.0
+  VisionRange = 150
+  [Prerequisites]
+    Object = Ukr_GLAArmsDealer Ukr_Zel_GLAArmsDealer Ukr_Hrom_GLAArmsDealer
+  CommandSet = GLAVehicleQuadCannon
+
+===== Ukr_GAVehicleBombTruck
+  DisplayName = OBJECT:UkrDemolitionTruck
+  Side = Ukraine
+  TransportSlotCount = 3
+  [WeaponSet]
+    Conditions = None
+    Weapon = PRIMARY SuicideWeapon
+  BuildCost = 1200
+  BuildTime = 15.0
+  VisionRange = 150
+  [Prerequisites]
+    Object = Ukr_GLAArmsDealer Ukr_Zel_GLAArmsDealer Ukr_Hrom_GLAArmsDealer
+    Object = Ukr_GLAPalace
+  CommandSet = GLAVehicleBombTruckCommandSet
+
+===== Ukr_GAVehicleTechnical
+  DisplayName = OBJECT:UkrPickup
+  Side = Ukraine
+  TransportSlotCount = 3
+  BuildCost = 500
+  BuildTime = 10.0
+  VisionRange = 150
+  [Prerequisites]
+    Object = Ukr_GLAArmsDealer Ukr_Zel_GLAArmsDealer Ukr_Hrom_GLAArmsDealer
+  CommandSet = Ukr_TechnicalCommandSet
+
+===== Ukr_GAVehicleHimarsTruck
+  DisplayName = OBJECT:UkrHimarsMobile
+  Side = Ukraine
+  TransportSlotCount = 3
+  [WeaponSet]
+    Conditions = None
+    Weapon = PRIMARY SCUDLauncherGunExplosive
+    AutoChooseSources = PRIMARY FROM_SCRIPT FROM_AI DEFAULT_SWITCH_WEAPON
+    ShareWeaponReloadTime = Yes
+  [WeaponSet]
+    Conditions = CRATEUPGRADE_ONE
+    Weapon = PRIMARY SCUDLauncherGunExplosivePlusOne
+    AutoChooseSources = PRIMARY FROM_SCRIPT FROM_AI DEFAULT_SWITCH_WEAPON
+    ShareWeaponReloadTime = Yes
+    WeaponLockSharedAcrossSets = Yes ; This set is so similar to the default set that it can hold the weapon lock
+  [WeaponSet]
+    Conditions = CRATEUPGRADE_TWO
+    Weapon = PRIMARY SCUDLauncherGunExplosivePlusTwo
+    AutoChooseSources = PRIMARY FROM_SCRIPT FROM_AI DEFAULT_SWITCH_WEAPON
+    ShareWeaponReloadTime = Yes
+    WeaponLockSharedAcrossSets = Yes ; This set is so similar to the default set that it can hold the weapon lock
+  BuildCost = 1200
+  BuildTime = 15.0
+  VisionRange = 180
+  [Prerequisites]
+    Object = Ukr_GLAArmsDealer Ukr_Zel_GLAArmsDealer Ukr_Hrom_GLAArmsDealer
+    Object = Ukr_GLAPalace
+  CommandSet = Ukr_HimarsTruckCommandSet
+
+===== Ukr_AmericaTankAbrams
+  DisplayName = OBJECT:UkrAbrams
+  Side = Ukraine
+  TransportSlotCount = 3
+  [WeaponSet]
+    Conditions           = None
+    Weapon               = PRIMARY CrusaderTankGun
+  BuildCost = 900
+  BuildTime = 10.0
+  VisionRange = 150
+  [Prerequisites]
+  CommandSet = AmericaTankCrusaderCommandSet
+
+===== Ukr_Shtab
+  DisplayName = OBJECT:UkrShtab
+  Side = UkraineZelenskyy
+  TransportSlotCount = 4
+  [WeaponSet]
+    Conditions = None
+    Weapon = PRIMARY TroopCrawlerAssault
+  BuildCost = 800
+  BuildTime = 15.0
+  VisionRange = 175
+  [Prerequisites]
+    Object = Ukr_Zel_GLAArmsDealer
+  CommandSet = ChinaTroopCrawlerCommandSet
+
+===== Ukr_ChinaJetMIG
+  DisplayName = OBJECT:UkrMiG
+  Side = Ukraine
+  TransportSlotCount = 0
+  VisionRange = 200.0
+  [Prerequisites]
+    Object = Ukr_Airfield
+    Science = SCIENCE_Rank3
+  [WeaponSet]
+    Conditions        = None
+    Weapon            = PRIMARY     NapalmMissileWeapon
+  [WeaponSet]
+    Conditions = PLAYER_UPGRADE
+    Weapon            = PRIMARY     BlackNapalmMissileWeapon
+  BuildCost = 1200
+  BuildTime = 10
+  CommandSet = ChinaJetMIGCommandSet
+
+===== Ukr_FPVDrone
+  DisplayName = OBJECT:UkrFPV
+  Side = Ukraine
+  TransportSlotCount = 0
+  [Prerequisites]
+    Object = Ukr_GLAArmsDealer Ukr_Zel_GLAArmsDealer Ukr_Hrom_GLAArmsDealer
+  BuildCost = 400
+  [Prerequisites]
+    Science = SCIENCE_UkrDrone1
+  BuildTime = 5.0
+  VisionRange = 150
+  [WeaponSet]
+    Conditions = None
+    Weapon = PRIMARY Ukr_FPVDroneAttackWeapon
+
+===== Ukr_Bober
+  DisplayName = OBJECT:UkrBober
+  Side = UkraineHrom
+  TransportSlotCount = 0
+  [Prerequisites]
+    Object = Ukr_Hrom_GLAArmsDealer
+  BuildCost = 600
+  BuildTime = 5.0
+  VisionRange = 180
+  [WeaponSet]
+    Conditions = None
+    Weapon = PRIMARY Ukr_BoberAttackWeapon
+
+===== Ukr_SpyDrone
+  DisplayName = OBJECT:UkrReconDrone
+  Side = Ukraine
+  TransportSlotCount = 0
+  [Prerequisites]
+    Object = Ukr_Airfield Ukr_GLAArmsDealer Ukr_Zel_GLAArmsDealer Ukr_Hrom_GLAArmsDealer
+  BuildCost = 450
+  [Prerequisites]
+    Science = SCIENCE_UkrRecon
+  BuildTime = 8.0
+  VisionRange = 250
+  CommandSet = Ukr_ReconDroneCommandSet
+
+===== Ukr_Liutyi
+  DisplayName = OBJECT:UkrLiutyi
+  Side = Ukraine
+  BuildCost = 800
+  BuildTime = 5.0
+  VisionRange = 150
+  [Prerequisites]
+    Object = Ukr_GLACommandCenter Ukr_Zel_UkraineCommandCenter Ukr_Hrom_UkraineCommandCenter Ukr_Melnik_UkraineCommandCenter
+    Science = SCIENCE_UkrDeepStrike
+  TransportSlotCount = 0
+  [WeaponSet]
+    Conditions        = None
+    Weapon            = PRIMARY Ukr_LiutyiStrikeWarhead
+
+===== Ukr_GAVehicleInflatableT72
+  DisplayName = OBJECT:UkrInflatableT72
+  Side = Ukraine
+  TransportSlotCount = 3
+  BuildCost = 60
+  BuildTime = 4.0
+  VisionRange = 125
+  [Prerequisites]
+    Object = Ukr_GLAArmsDealer Ukr_Zel_GLAArmsDealer Ukr_Hrom_GLAArmsDealer
+  CommandSet = GLATankScorpionCommandSet
+
+===== Ukr_GAVehicleInflatableHimars
+  DisplayName = OBJECT:UkrInflatableHimars
+  Side = Ukraine
+  TransportSlotCount = 3
+  BuildCost = 60
+  BuildTime = 4.0
+  VisionRange = 180
+  [Prerequisites]
+    Object = Ukr_GLAArmsDealer Ukr_Zel_GLAArmsDealer Ukr_Hrom_GLAArmsDealer
+  CommandSet = GLATankScorpionCommandSet
+
+===== Ukr_AmericaJetF16
+  DisplayName = OBJECT:UkrF16
+  Side = Ukraine
+  TransportSlotCount = 0
+  VisionRange = 200.0
+  [Prerequisites]
+    Object                = Ukr_Airfield
+  [WeaponSet]
+    Conditions            = None
+    Weapon                = PRIMARY RaptorJetMissileWeapon   ; retail-shared air-to-air
+  BuildCost = 2400
+  BuildTime = 120
+  CommandSet = AmericaJetRaptorCommandSet
+
+===== Ukr_DragonTeeth
+  DisplayName = OBJECT:UkrDragonTeeth
+  Side = Ukraine
+  [Prerequisites]
+    Object = Ukr_GLABarracks Ukr_Melnik_GLABarracks
+  BuildCost = 150
+  BuildTime = 5.0
+  VisionRange = 150.0
+
+===== Ukr_Minefield
+  DisplayName = OBJECT:UkrMinefield
+  Side = Ukraine
+  [Prerequisites]
+    Object = Ukr_GLABarracks Ukr_Melnik_GLABarracks
+  BuildCost = 200
+  BuildTime = 6.0
+

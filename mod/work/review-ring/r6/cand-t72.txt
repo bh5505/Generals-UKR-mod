@@ -1,0 +1,5 @@
+mod\work\round6\out\t72.png
+mod\work\round6\out\t64.png
+mod\work\round6\out\abrams.png
+mod\work\round6\out\trophy.png
+mod\work\review-ring\r6\render\T72mask_120.tga

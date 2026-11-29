@@ -1,0 +1,8 @@
+mod\uk\Art\Textures\ukr_port_t64.tga|T-64
+mod\uk\Art\Textures\ukr_port_t72.tga|T-72 cope cage
+mod\uk\Art\Textures\ukr_port_abrams.tga|M1 Abrams
+mod\uk\Art\Textures\ukr_port_trophy.tga|Trophy (captured)
+mod\uk\Art\Textures\ukr_port_cmdcenter.tga|CmdPost
+mod\uk\Art\Textures\ukr_port_officershouse.tga|Officers House
+mod\uk\Art\Textures\ukr_port_shtab.tga|Shtab (dug-in)
+mod\uk\Art\Textures\ukr_port_ccrear.tga|CmdPost rear (cc_P)

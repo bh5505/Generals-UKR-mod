@@ -1,0 +1,304 @@
+﻿FILE: mod\work\round6\ad9donor\Art\W3D\UVScorpion.W3D  (32998 bytes)
++ HIERARCHY  id=0x00000100 size=2544 SUB
+  + HIERARCHY_HEADER  id=0x00000101 size=36 data
+    HIER_HEADER  V=262145 X=1129535061 NAME='ORPION'
+  + PIVOTS  id=0x00000102 size=1380 data
+  PIVOTS n=23: ROOTTRANSFORM, CHASSIS, HOUSECOLOR01, TREADSL01, TREADSR01, TREADFX02, TREADFX01, SMOKE05, WEAPONA01, SMOKE04, SMOKE01, SMOKE03, SMOKE02, MISSILERACK, MISSILE, HOUSECOLOR02, TURRET01, BARREL01, MUZZLE01, MUZZLEFX01, BARREL02, MUZZLE02, MUZZLEFX02
+  + PIVOT_FIXUPS  id=0x00000103 size=1104 data
++ MESH  id=0x00000000 size=785 SUB
+  + MESH_HEADER3  id=0x0000001F size=116 data
+    MESH NAME='MUZZLEFX02' CONTAINER='UVSCORPION' V=262146 Attr=0x0 Tris=4 Verts=8 VCh=0x1 FCh=0xBBE6B248
+  + 0x00000002  id=0x00000002 size=96 data
+  + 0x00000003  id=0x00000003 size=96 data
+  + 0x00000020  id=0x00000020 size=128 data
+  + 0x00000022  id=0x00000022 size=32 data
+  + 0x00000028  id=0x00000028 size=16 data
+  + 0x0000002A  id=0x0000002A size=58 SUB
+  + 0x0000002B  id=0x0000002B size=50 SUB
+    + 0x0000002C  id=0x0000002C size=2 data
+    + 0x0000002D  id=0x0000002D size=32 data
+  + 0x00000029  id=0x00000029 size=16 data
+  + TEXTURES  id=0x00000030 size=31 SUB
+  + TEXTURE  id=0x00000031 size=23 SUB
+    + TEXTURE_NAME  id=0x00000032 size=15 data
+    TEXTURE NAME='EXTnkMzl01.tga'
+  + 0x00000038  id=0x00000038 size=116 SUB
+  + 0x00000039  id=0x00000039 size=4 data
+  + 0x0000003A  id=0x0000003A size=4 data
+  + 0x00000048  id=0x00000048 size=84 SUB
+    + 0x00000049  id=0x00000049 size=4 data
+    + 0x0000004A  id=0x0000004A size=64 data
++ MESH  id=0x00000000 size=1128 SUB
+  + MESH_HEADER3  id=0x0000001F size=116 data
+    MESH NAME='BARREL02' CONTAINER='UVSCORPION' V=262146 Attr=0x0 Tris=10 Verts=12 VCh=0x1 FCh=0xBDDBD4D6
+  + 0x00000002  id=0x00000002 size=144 data
+  + 0x00000003  id=0x00000003 size=144 data
+  + 0x00000020  id=0x00000020 size=320 data
+  + 0x00000022  id=0x00000022 size=48 data
+  + 0x00000028  id=0x00000028 size=16 data
+  + 0x0000002A  id=0x0000002A size=65 SUB
+  + 0x0000002B  id=0x0000002B size=57 SUB
+    + 0x0000002C  id=0x0000002C size=9 data
+    + 0x0000002D  id=0x0000002D size=32 data
+  + 0x00000029  id=0x00000029 size=16 data
+  + TEXTURES  id=0x00000030 size=31 SUB
+  + TEXTURE  id=0x00000031 size=23 SUB
+    + TEXTURE_NAME  id=0x00000032 size=15 data
+    TEXTURE NAME='UVScorpion.tga'
+  + 0x00000038  id=0x00000038 size=148 SUB
+  + 0x00000039  id=0x00000039 size=4 data
+  + 0x0000003A  id=0x0000003A size=4 data
+  + 0x00000048  id=0x00000048 size=116 SUB
+    + 0x00000049  id=0x00000049 size=4 data
+    + 0x0000004A  id=0x0000004A size=96 data
++ MESH  id=0x00000000 size=785 SUB
+  + MESH_HEADER3  id=0x0000001F size=116 data
+    MESH NAME='MUZZLEFX01' CONTAINER='UVSCORPION' V=262146 Attr=0x0 Tris=4 Verts=8 VCh=0x1 FCh=0xBBE6B248
+  + 0x00000002  id=0x00000002 size=96 data
+  + 0x00000003  id=0x00000003 size=96 data
+  + 0x00000020  id=0x00000020 size=128 data
+  + 0x00000022  id=0x00000022 size=32 data
+  + 0x00000028  id=0x00000028 size=16 data
+  + 0x0000002A  id=0x0000002A size=58 SUB
+  + 0x0000002B  id=0x0000002B size=50 SUB
+    + 0x0000002C  id=0x0000002C size=2 data
+    + 0x0000002D  id=0x0000002D size=32 data
+  + 0x00000029  id=0x00000029 size=16 data
+  + TEXTURES  id=0x00000030 size=31 SUB
+  + TEXTURE  id=0x00000031 size=23 SUB
+    + TEXTURE_NAME  id=0x00000032 size=15 data
+    TEXTURE NAME='EXTnkMzl01.tga'
+  + 0x00000038  id=0x00000038 size=116 SUB
+  + 0x00000039  id=0x00000039 size=4 data
+  + 0x0000003A  id=0x0000003A size=4 data
+  + 0x00000048  id=0x00000048 size=84 SUB
+    + 0x00000049  id=0x00000049 size=4 data
+    + 0x0000004A  id=0x0000004A size=64 data
++ MESH  id=0x00000000 size=1128 SUB
+  + MESH_HEADER3  id=0x0000001F size=116 data
+    MESH NAME='BARREL01' CONTAINER='UVSCORPION' V=262146 Attr=0x0 Tris=10 Verts=12 VCh=0x1 FCh=0xBDDBD4D6
+  + 0x00000002  id=0x00000002 size=144 data
+  + 0x00000003  id=0x00000003 size=144 data
+  + 0x00000020  id=0x00000020 size=320 data
+  + 0x00000022  id=0x00000022 size=48 data
+  + 0x00000028  id=0x00000028 size=16 data
+  + 0x0000002A  id=0x0000002A size=65 SUB
+  + 0x0000002B  id=0x0000002B size=57 SUB
+    + 0x0000002C  id=0x0000002C size=9 data
+    + 0x0000002D  id=0x0000002D size=32 data
+  + 0x00000029  id=0x00000029 size=16 data
+  + TEXTURES  id=0x00000030 size=31 SUB
+  + TEXTURE  id=0x00000031 size=23 SUB
+    + TEXTURE_NAME  id=0x00000032 size=15 data
+    TEXTURE NAME='UVScorpion.tga'
+  + 0x00000038  id=0x00000038 size=148 SUB
+  + 0x00000039  id=0x00000039 size=4 data
+  + 0x0000003A  id=0x0000003A size=4 data
+  + 0x00000048  id=0x00000048 size=116 SUB
+    + 0x00000049  id=0x00000049 size=4 data
+    + 0x0000004A  id=0x0000004A size=96 data
++ MESH  id=0x00000000 size=1620 SUB
+  + MESH_HEADER3  id=0x0000001F size=116 data
+    MESH NAME='TURRET01' CONTAINER='UVSCORPION' V=262146 Attr=0x0 Tris=13 Verts=23 VCh=0x1 FCh=0xC049CF07
+  + 0x00000002  id=0x00000002 size=276 data
+  + 0x00000003  id=0x00000003 size=276 data
+  + 0x00000020  id=0x00000020 size=416 data
+  + 0x00000022  id=0x00000022 size=92 data
+  + 0x00000028  id=0x00000028 size=16 data
+  + 0x0000002A  id=0x0000002A size=65 SUB
+  + 0x0000002B  id=0x0000002B size=57 SUB
+    + 0x0000002C  id=0x0000002C size=9 data
+    + 0x0000002D  id=0x0000002D size=32 data
+  + 0x00000029  id=0x00000029 size=16 data
+  + TEXTURES  id=0x00000030 size=31 SUB
+  + TEXTURE  id=0x00000031 size=23 SUB
+    + TEXTURE_NAME  id=0x00000032 size=15 data
+    TEXTURE NAME='UVScorpion.tga'
+  + 0x00000038  id=0x00000038 size=236 SUB
+  + 0x00000039  id=0x00000039 size=4 data
+  + 0x0000003A  id=0x0000003A size=4 data
+  + 0x00000048  id=0x00000048 size=204 SUB
+    + 0x00000049  id=0x00000049 size=4 data
+    + 0x0000004A  id=0x0000004A size=184 data
++ MESH  id=0x00000000 size=3164 SUB
+  + MESH_HEADER3  id=0x0000001F size=116 data
+    MESH NAME='HOUSECOLOR02' CONTAINER='UVSCORPION' V=262146 Attr=0x0 Tris=24 Verts=56 VCh=0x1 FCh=0xC0DA728E
+  + 0x00000002  id=0x00000002 size=672 data
+  + 0x00000003  id=0x00000003 size=672 data
+  + 0x00000020  id=0x00000020 size=768 data
+  + 0x00000022  id=0x00000022 size=224 data
+  + 0x00000028  id=0x00000028 size=16 data
+  + 0x0000002A  id=0x0000002A size=68 SUB
+  + 0x0000002B  id=0x0000002B size=60 SUB
+    + 0x0000002C  id=0x0000002C size=12 data
+    + 0x0000002D  id=0x0000002D size=32 data
+  + 0x00000029  id=0x00000029 size=16 data
+  + TEXTURES  id=0x00000030 size=32 SUB
+  + TEXTURE  id=0x00000031 size=24 SUB
+    + TEXTURE_NAME  id=0x00000032 size=16 data
+    TEXTURE NAME='Housecolor2.tga'
+  + 0x00000038  id=0x00000038 size=500 SUB
+  + 0x00000039  id=0x00000039 size=4 data
+  + 0x0000003A  id=0x0000003A size=4 data
+  + 0x00000048  id=0x00000048 size=468 SUB
+    + 0x00000049  id=0x00000049 size=4 data
+    + 0x0000004A  id=0x0000004A size=448 data
++ MESH  id=0x00000000 size=1294 SUB
+  + MESH_HEADER3  id=0x0000001F size=116 data
+    MESH NAME='MISSILE' CONTAINER='UVSCORPION' V=262146 Attr=0x0 Tris=14 Verts=13 VCh=0x1 FCh=0xC0CC739B
+  + 0x00000002  id=0x00000002 size=156 data
+  + 0x00000003  id=0x00000003 size=156 data
+  + 0x00000020  id=0x00000020 size=448 data
+  + 0x00000022  id=0x00000022 size=52 data
+  + 0x00000028  id=0x00000028 size=16 data
+  + 0x0000002A  id=0x0000002A size=65 SUB
+  + 0x0000002B  id=0x0000002B size=57 SUB
+    + 0x0000002C  id=0x0000002C size=9 data
+    + 0x0000002D  id=0x0000002D size=32 data
+  + 0x00000029  id=0x00000029 size=16 data
+  + TEXTURES  id=0x00000030 size=33 SUB
+  + TEXTURE  id=0x00000031 size=25 SUB
+    + TEXTURE_NAME  id=0x00000032 size=17 data
+    TEXTURE NAME='UVScorpion_m.tga'
+  + 0x00000038  id=0x00000038 size=156 SUB
+  + 0x00000039  id=0x00000039 size=4 data
+  + 0x0000003A  id=0x0000003A size=4 data
+  + 0x00000048  id=0x00000048 size=124 SUB
+    + 0x00000049  id=0x00000049 size=4 data
+    + 0x0000004A  id=0x0000004A size=104 data
++ MESH  id=0x00000000 size=1480 SUB
+  + MESH_HEADER3  id=0x0000001F size=116 data
+    MESH NAME='MISSILERACK' CONTAINER='UVSCORPION' V=262146 Attr=0x0 Tris=12 Verts=20 VCh=0x1 FCh=0xC184EA24
+  + 0x00000002  id=0x00000002 size=240 data
+  + 0x00000003  id=0x00000003 size=240 data
+  + 0x00000020  id=0x00000020 size=384 data
+  + 0x00000022  id=0x00000022 size=80 data
+  + 0x00000028  id=0x00000028 size=16 data
+  + 0x0000002A  id=0x0000002A size=65 SUB
+  + 0x0000002B  id=0x0000002B size=57 SUB
+    + 0x0000002C  id=0x0000002C size=9 data
+    + 0x0000002D  id=0x0000002D size=32 data
+  + 0x00000029  id=0x00000029 size=16 data
+  + TEXTURES  id=0x00000030 size=31 SUB
+  + TEXTURE  id=0x00000031 size=23 SUB
+    + TEXTURE_NAME  id=0x00000032 size=15 data
+    TEXTURE NAME='UVScorpion.tga'
+  + 0x00000038  id=0x00000038 size=212 SUB
+  + 0x00000039  id=0x00000039 size=4 data
+  + 0x0000003A  id=0x0000003A size=4 data
+  + 0x00000048  id=0x00000048 size=180 SUB
+    + 0x00000049  id=0x00000049 size=4 data
+    + 0x0000004A  id=0x0000004A size=160 data
++ MESH  id=0x00000000 size=2061 SUB
+  + MESH_HEADER3  id=0x0000001F size=116 data
+    MESH NAME='TREADSR01' CONTAINER='UVSCORPION' V=262146 Attr=0x0 Tris=16 Verts=32 VCh=0x1 FCh=0xC140BFEF
+  + 0x00000002  id=0x00000002 size=384 data
+  + 0x00000003  id=0x00000003 size=384 data
+  + 0x00000020  id=0x00000020 size=512 data
+  + 0x00000022  id=0x00000022 size=128 data
+  + 0x00000028  id=0x00000028 size=16 data
+  + 0x0000002A  id=0x0000002A size=88 SUB
+  + 0x0000002B  id=0x0000002B size=80 SUB
+    + 0x0000002C  id=0x0000002C size=12 data
+    + 0x0000002D  id=0x0000002D size=32 data
+    + 0x0000002E  id=0x0000002E size=12 data
+  + 0x00000029  id=0x00000029 size=16 data
+  + TEXTURES  id=0x00000030 size=29 SUB
+  + TEXTURE  id=0x00000031 size=21 SUB
+    + TEXTURE_NAME  id=0x00000032 size=13 data
+    TEXTURE NAME='UVTreads.tga'
+  + 0x00000038  id=0x00000038 size=308 SUB
+  + 0x00000039  id=0x00000039 size=4 data
+  + 0x0000003A  id=0x0000003A size=4 data
+  + 0x00000048  id=0x00000048 size=276 SUB
+    + 0x00000049  id=0x00000049 size=4 data
+    + 0x0000004A  id=0x0000004A size=256 data
++ MESH  id=0x00000000 size=2061 SUB
+  + MESH_HEADER3  id=0x0000001F size=116 data
+    MESH NAME='TREADSL01' CONTAINER='UVSCORPION' V=262146 Attr=0x0 Tris=16 Verts=32 VCh=0x1 FCh=0xC140BFEF
+  + 0x00000002  id=0x00000002 size=384 data
+  + 0x00000003  id=0x00000003 size=384 data
+  + 0x00000020  id=0x00000020 size=512 data
+  + 0x00000022  id=0x00000022 size=128 data
+  + 0x00000028  id=0x00000028 size=16 data
+  + 0x0000002A  id=0x0000002A size=88 SUB
+  + 0x0000002B  id=0x0000002B size=80 SUB
+    + 0x0000002C  id=0x0000002C size=12 data
+    + 0x0000002D  id=0x0000002D size=32 data
+    + 0x0000002E  id=0x0000002E size=12 data
+  + 0x00000029  id=0x00000029 size=16 data
+  + TEXTURES  id=0x00000030 size=29 SUB
+  + TEXTURE  id=0x00000031 size=21 SUB
+    + TEXTURE_NAME  id=0x00000032 size=13 data
+    TEXTURE NAME='UVTreads.tga'
+  + 0x00000038  id=0x00000038 size=308 SUB
+  + 0x00000039  id=0x00000039 size=4 data
+  + 0x0000003A  id=0x0000003A size=4 data
+  + 0x00000048  id=0x00000048 size=276 SUB
+    + 0x00000049  id=0x00000049 size=4 data
+    + 0x0000004A  id=0x0000004A size=256 data
++ MESH  id=0x00000000 size=5084 SUB
+  + MESH_HEADER3  id=0x0000001F size=116 data
+    MESH NAME='HOUSECOLOR01' CONTAINER='UVSCORPION' V=262146 Attr=0x0 Tris=48 Verts=88 VCh=0x1 FCh=0xC184CBE5
+  + 0x00000002  id=0x00000002 size=1056 data
+  + 0x00000003  id=0x00000003 size=1056 data
+  + 0x00000020  id=0x00000020 size=1536 data
+  + 0x00000022  id=0x00000022 size=352 data
+  + 0x00000028  id=0x00000028 size=16 data
+  + 0x0000002A  id=0x0000002A size=68 SUB
+  + 0x0000002B  id=0x0000002B size=60 SUB
+    + 0x0000002C  id=0x0000002C size=12 data
+    + 0x0000002D  id=0x0000002D size=32 data
+  + 0x00000029  id=0x00000029 size=16 data
+  + TEXTURES  id=0x00000030 size=32 SUB
+  + TEXTURE  id=0x00000031 size=24 SUB
+    + TEXTURE_NAME  id=0x00000032 size=16 data
+    TEXTURE NAME='Housecolor2.tga'
+  + 0x00000038  id=0x00000038 size=756 SUB
+  + 0x00000039  id=0x00000039 size=4 data
+  + 0x0000003A  id=0x0000003A size=4 data
+  + 0x00000048  id=0x00000048 size=724 SUB
+    + 0x00000049  id=0x00000049 size=4 data
+    + 0x0000004A  id=0x0000004A size=704 data
++ MESH  id=0x00000000 size=9152 SUB
+  + MESH_HEADER3  id=0x0000001F size=116 data
+    MESH NAME='CHASSIS' CONTAINER='UVSCORPION' V=262146 Attr=0x0 Tris=92 Verts=162 VCh=0x1 FCh=0xC160C377
+  + 0x00000002  id=0x00000002 size=1944 data
+  + 0x00000003  id=0x00000003 size=1944 data
+  + 0x00000020  id=0x00000020 size=2944 data
+  + 0x00000022  id=0x00000022 size=648 data
+  + 0x00000028  id=0x00000028 size=16 data
+  + 0x0000002A  id=0x0000002A size=65 SUB
+  + 0x0000002B  id=0x0000002B size=57 SUB
+    + 0x0000002C  id=0x0000002C size=9 data
+    + 0x0000002D  id=0x0000002D size=32 data
+  + 0x00000029  id=0x00000029 size=16 data
+  + TEXTURES  id=0x00000030 size=31 SUB
+  + TEXTURE  id=0x00000031 size=23 SUB
+    + TEXTURE_NAME  id=0x00000032 size=15 data
+    TEXTURE NAME='UVScorpion.tga'
+  + 0x00000038  id=0x00000038 size=1348 SUB
+  + 0x00000039  id=0x00000039 size=4 data
+  + 0x0000003A  id=0x0000003A size=4 data
+  + 0x00000048  id=0x00000048 size=1316 SUB
+    + 0x00000049  id=0x00000049 size=4 data
+    + 0x0000004A  id=0x0000004A size=1296 data
++ HLOD  id=0x00000700 size=600 SUB
+  + HLOD_HEADER  id=0x00000701 size=40 data
+    HLOD NAME='UVSCORPION'  HIERARCHY='UVSCORPION'  Version=65536  LODs=1
+  + HLOD_LOD_ARRAY  id=0x00000702 size=544 SUB
+  + HLOD_ARRAY_HEADER  id=0x00000703 size=8 data
+  + HLOD_SUB_OBJECT  id=0x00000704 size=36 data
+  + HLOD_SUB_OBJECT  id=0x00000704 size=36 data
+  + HLOD_SUB_OBJECT  id=0x00000704 size=36 data
+  + HLOD_SUB_OBJECT  id=0x00000704 size=36 data
+  + HLOD_SUB_OBJECT  id=0x00000704 size=36 data
+  + HLOD_SUB_OBJECT  id=0x00000704 size=36 data
+  + HLOD_SUB_OBJECT  id=0x00000704 size=36 data
+  + HLOD_SUB_OBJECT  id=0x00000704 size=36 data
+  + HLOD_SUB_OBJECT  id=0x00000704 size=36 data
+  + HLOD_SUB_OBJECT  id=0x00000704 size=36 data
+  + HLOD_SUB_OBJECT  id=0x00000704 size=36 data
+  + HLOD_SUB_OBJECT  id=0x00000704 size=36 data
+
+DCG total vertices with color: 0

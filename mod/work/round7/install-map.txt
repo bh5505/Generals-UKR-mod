@@ -1,0 +1,9 @@
+ukr_upg_mig|mod\work\round7\cropped\ukr_upg_mig.crop.png
+ukr_unit_recon|mod\work\round7\cropped\ukr_unit_recon.crop.png
+UkrSURebel|mod\work\round7\cropped\UkrSURebel.crop.png
+UkrSUSaboteur|mod\work\round7\cropped\UkrSUSaboteur.crop.png
+UkrSUWorker|mod\work\round7\cropped\UkrSUWorker.crop.png
+UkrSUHijacker|mod\work\round7\cropped\UkrSUHijacker.crop.png
+UkrSAScout|mod\work\round7\cropped\UkrSAScout.crop.png
+UkrSASpGunship|mod\work\round7\cropped\UkrSASpGunship.crop.png
+UkrSUGPS01|mod\work\round7\cropped\UkrSUGPS01.crop.png

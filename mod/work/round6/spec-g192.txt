@@ -1,0 +1,3 @@
+C:\Users\libby\Default Project\mod\uk\Art\Textures\ZelenskyPortrait_192.tga|Zelenskyy
+C:\Users\libby\Default Project\mod\uk\Art\Textures\HromPortrait_192.tga|Hrom
+C:\Users\libby\Default Project\mod\uk\Art\Textures\MelnykPortrait_192.tga|Melnyk

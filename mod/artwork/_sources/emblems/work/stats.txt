@@ -1,0 +1,10 @@
+srcW=1280
+srcH=1789
+bboxX0=174
+bboxY0=97
+bboxW=932
+bboxH=1551
+visiblePx=615566
+fillOfBbox=42.5840%
+aspectWdivH=0.6009
+source=lesser_coa_1280.png (official, yellow trident extracted from blue shield)

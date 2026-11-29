@@ -1,0 +1,21 @@
+﻿DEFINED: buttons=914 upgrades=97 sciences=118 powers=87 objects=55 factionFiles=71
+
+=== A. OVERLAY COMMAND SETS: undefined buttons / out-of-range slots / dup slots ===
+  DUPLICATE SLOT   Ukr_GLAArmsDealerCommandSet slot 3 : Ukr_Command_ConstructUkrSpyDrone then Ukr_Command_ConstructInflatableHimars
+  DUPLICATE SLOT   Ukr_GLAArmsDealerCommandSetDelivered slot 3 : Ukr_Command_ConstructUkrSpyDrone then Ukr_Command_ConstructInflatableHimars
+  DUPLICATE SLOT   Ukr_Zel_GLAArmsDealerCommandSet slot 3 : Ukr_Command_ConstructUkrSpyDrone then Ukr_Command_ConstructInflatableHimars
+  DUPLICATE SLOT   Ukr_Zel_GLAArmsDealerCommandSetDelivered slot 3 : Ukr_Command_ConstructUkrSpyDrone then Ukr_Command_ConstructInflatableHimars
+  DUPLICATE SLOT   Ukr_Hrom_GLAArmsDealerCommandSet slot 3 : Ukr_Command_ConstructUkrSpyDrone then Ukr_Command_ConstructInflatableHimars
+  DUPLICATE SLOT   Ukr_Hrom_GLAArmsDealerCommandSetDelivered slot 3 : Ukr_Command_ConstructUkrSpyDrone then Ukr_Command_ConstructInflatableHimars
+  -> 6
+
+=== B. OVERLAY BUTTONS: unresolved refs (comments stripped) ===
+  -> 0
+
+=== C. OVERLAY OBJECTS: unresolved module refs ===
+  -> 0
+
+=== D. UKRAINE OBJECT PREREQUISITES (block-scoped) ===
+  Ukr_GALightTank                  obj[] sci[SCIENCE_UkrMotorPool]
+  =                                obj[] sci[SCIENCE_UkrDrone1]
+  =                                obj[] sci[SCIENCE_UkrRecon]

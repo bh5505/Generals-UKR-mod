@@ -1,0 +1,9 @@
+T-64 GEN (shipped)|mod\work\review-ring\r6\shipped\shipped_t64.png
+T-64 RENDER|mod\work\ui\render\cells\T64_120.tga
+T-72 GEN (shipped)|mod\work\review-ring\r6\shipped\shipped_t72.png
+T-72 RENDER|mod\work\ui\render\cells\T72_120.tga
+
+ABRAMS GEN|mod\work\review-ring\r6\shipped\shipped_abrams.png
+ABRAMS RENDER|mod\work\ui\render\cells\Abrams_120.tga
+CMDCENTER GEN|mod\work\review-ring\r6\shipped\shipped_cmdcenter.png
+CMDCENTER RENDER|mod\work\ui\render\cells\CmdCenter_120.tga

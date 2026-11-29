@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>UKRAINE — A New Faction for Generals: Zero Hour</title>
+<style>
+  :root{
+    --bg:#14160f; --panel:#1c1f18; --panel2:#22261e; --line:#3a4034;
+    --gold:#c9a227; --txt:#d8d9cf; --dim:#8a917c; --blue:#0057B7; --yellow:#FFD500;
+    --good:#9fd88a; --bad:#e2887a;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--txt);font-family:"Trebuchet MS","Segoe UI",Arial,sans-serif;line-height:1.45}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px 60px}
+  .stencil{font-family:"Arial Narrow",Arial,sans-serif;font-weight:bold;letter-spacing:.14em;text-transform:uppercase}
+  header{background:linear-gradient(180deg,#1a1e15,#12140e);border-bottom:3px solid var(--gold);position:relative;overflow:hidden}
+  header .band{height:10px;background:linear-gradient(90deg,var(--blue) 50%,var(--yellow) 50%)}
+  .hero{display:flex;gap:28px;align-items:center;padding:34px 0 26px;flex-wrap:wrap}
+  .hero img.emblem{width:170px;height:170px;border-radius:50%}
+  .hero h1{margin:0;font-size:34px;color:var(--yellow)}
+  .hero h2{margin:6px 0 0;font-size:16px;color:var(--txt);letter-spacing:.1em;text-transform:uppercase}
+  .classif{display:inline-block;margin-top:12px;border:1px solid var(--gold);color:var(--gold);font-size:11px;letter-spacing:.2em;padding:4px 10px;text-transform:uppercase}
+  h3.sec{margin:38px 0 12px;font-size:20px;color:var(--yellow);letter-spacing:.12em;text-transform:uppercase;border-left:5px solid var(--gold);padding-left:12px}
+  .panel{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:16px 18px;margin:12px 0}
+  .panel h4{margin:0 0 8px;color:var(--gold);letter-spacing:.1em;text-transform:uppercase;font-size:13px}
+  ul.sell{list-style:none;margin:0;padding:0}
+  ul.sell li{padding:7px 0 7px 26px;position:relative;border-bottom:1px dashed #2c3325}
+  ul.sell li:last-child{border-bottom:none}
+  ul.sell li::before{content:"★";position:absolute;left:4px;color:var(--gold)}
+  table{width:100%;border-collapse:collapse;font-size:13px;margin:10px 0}
+  th{background:var(--panel2);color:var(--yellow);text-transform:uppercase;font-size:11px;letter-spacing:.08em;text-align:left;padding:8px 9px;border:1px solid var(--line)}
+  td{padding:7px 9px;border:1px solid #2c3325;vertical-align:top}
+  tr:nth-child(even) td{background:#191c15}
+  .cost{color:var(--yellow);white-space:nowrap}
+  .tag{display:inline-block;font-size:10px;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--line);border-radius:3px;padding:1px 6px;margin-right:6px;color:var(--dim)}
+  .tag.sig{border-color:var(--gold);color:var(--gold)}
+  .tag.new{border-color:var(--blue);color:#8fb7e8}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:800px){.grid{grid-template-columns:1fr}}
+  .good{color:var(--good)} .bad{color:var(--bad)}
+  .foot{margin-top:44px;border-top:1px solid var(--line);padding-top:14px;font-size:11px;color:var(--dim)}
+  .cmp td{font-size:12px}
+  .uk td{background:#232314 !important}
+  .uk td:first-child{color:var(--yellow);font-weight:bold}
+  .kw{font-weight:bold;color:var(--txt)}
+  .note{font-size:12px;color:var(--dim)}
+</style>
+</head>
+<body>
+<header>
+  <div class="band"></div>
+  <div class="wrap hero">
+    <img class="emblem" src="art/ukraine-emblem.svg" alt="UAF emblem">
+    <div>
+      <h1 class="stencil">Ukraine</h1>
+      <h2 class="stencil">A Fourth Faction for C&amp;C Generals: Zero Hour</h2>
+      <span class="classif">Design Proposal · Not For Release · Modding Concept</span>
+    </div>
+  </div>
+  <div class="band"></div>
+</header>
+
+<div class="wrap">
+
+<!-- ===================== SELL SHEET ===================== -->
+<h3 class="sec">Sell Sheet</h3>
+<div class="panel">
+  <ul class="sell">
+    <li><b>The defender who fights from the air, the ground, and beyond the front.</b> Ukraine is the asymmetric faction: cheap swarm drones, conscripted masses, borrowed Western steel, and the best air defense in the game — against the odds, by design.</li>
+    <li><b>A general built from the war itself.</b> <b>General "Volodymyr" Zelenskyy</b> — the civilian Commander: his troops dig in, his Patriots hold the sky, his decrees raise the economy, and one reform order can promote your whole field army.</li>
+    <li><b>No new superweapon class — a new superweapon profile.</b> The HIMARS Battery fires a 6-rocket precision salvo across the map: weaker than a nuke, sharper than a Scud Storm. It hits the enemy's <i>economy</i>, the way the real war hit refineries.</li>
+    <li><b>The only faction that strikes deep from its own base.</b> The Liutyi deep-strike drone is the first unit in the game that can hit the enemy Command Center from across the map — with a stockpile cap and a long flight to keep it honest.</li>
+    <li><b>Two infiltrators where other factions have one.</b> <b>Sokol</b> is the kinetic hero (Burton/Kell slot: C4, kill-drivers, cliffs) and <b>Vesna</b> is the Black Lotus-class special (hack, steal, disable — plus a <b>Drone Jammer</b> that eats incoming FPVs and deep-strike drones). The game's anti-drone counter, built from Ukraine's real EW doctrine.</li>
+    <li><b>Real weaknesses, not free wins.</b> Weakest air in the game, heavy armor behind a $2000 upgrade, militia that can literally desert, an income depot you must defend. Every surplus has a named counter.</li>
+    <li><b>Balanced to the existing 9.</b> Personal powers mirror pool powers (Frenzy → Address to the Nation, Rebel Ambush → Drone Swarm / Conscription Rally), no general out-generals his brothers, and no faction pillar is strictly stronger than the others' equivalent.</li>
+  </ul>
+</div>
+
+<!-- ===================== CONCEPT ===================== -->
+<h3 class="sec">Concept &amp; Identity</h3>
+<div class="panel">
+  <p><b>"They came for the country and found a war they couldn't outlast. Now the country fights back with everything it can build, borrow, or fly at you."</b></p>
+  <p>Ukraine's design DNA comes from the actual 2022–2026 war, translated into the ZH general template (verified against TheSuperHackers/GeneralsGameCode mechanics and the nine existing ZH generals):</p>
+  <table>
+    <tr><th>War-derived trait</th><th>Game expression</th></tr>
+    <tr><td>Deep-strike drone campaign (refineries, 3,200 km strikes, 800+ in 2026)</td><td>Drone Workshop, FPV swarms, Liutyi full-map 75 kg strike; HIMARS salvo on economy</td></tr>
+    <tr><td>Conscription &amp; the AWOL crisis (200k+ absent, amnesties)</td><td>Melnyk's cheap militia with a <b>desertion mechanic</b> + Amnesty Warrant upgrade</td></tr>
+    <tr><td>Mixed Soviet + Western arsenal, aid-dependent</td><td>T-72 default / M1 Abrams behind the <b>Western Aid</b> upgrade; Aid Depot income building (and target)</td></tr>
+    <tr><td>Patriot as the air-defense lifeline (stocks ran out, summer 2026)</td><td>Zelenskyy's <b>Patriot Battery</b> — the best AA in the game, his only unique structure</td></tr>
+    <tr><td>Leadership reforms (July 2026 shakeup, mission command)</td><td>Zelenskyy's <b>Command Reform</b> power: promote an area one experience tier</td></tr>
+    <tr><td>Smallest branch = air force; attritional "fortress belt" defense</td><td>Deliberately weak air (2–3 units); defensive general with no long-range ground artillery</td></tr>
+  </table>
+  <p class="note">Design stance: stereotypes are treated as <b>game mechanics</b>, as the existing generals do with their factions (toxin, stealth, nukes, mass infantry). Nothing here claims real-world political endorsement — it is a war-flavored RTS kit, same as "Dr. Thrax — Toxin General".</p>
+</div>
+
+<div class="panel">
+  <h4>Faction icons (stencil style, in the game's UI idiom)</h4>
+  <div style="display:flex;gap:14px;flex-wrap:wrap">
+    <img src="art/unit-fpv.svg" width="110" alt="FPV drone icon">
+    <img src="art/unit-patriot.svg" width="110" alt="Patriot Battery icon">
+    <img src="art/unit-liutyi.svg" width="110" alt="Liutyi deep-strike drone icon">
+    <img src="art/unit-militia.svg" width="110" alt="Territorial Militia icon">
+  </div>
+</div>
+
+<!-- ===================== BUILDINGS ===================== -->
+<h3 class="sec">Buildings</h3>
+<table>
+  <tr><th>Building</th><th>Cost</th><th>Power</th><th>Notes</th></tr>
+  <tr><td class="kw">Command Center</td><td class="cost">$5000</td><td>—</td><td>Unlocks General's Abilities (1★/3★/5★ pool).</td></tr>
+  <tr><td class="kw">Barracks</td><td class="cost">$800</td><td>—</td><td>All infantry. Melnyk: +10% production speed.</td></tr>
+  <tr><td class="kw">Armory</td><td class="cost">$1500</td><td>—</td><td>Vehicles, artillery; builds HIMARS Battery.</td></tr>
+  <tr><td class="kw">Airfield</td><td class="cost">$2000</td><td>—</td><td>Unavailable to Melnyk.</td></tr>
+  <tr><td class="kw">Drone Workshop <span class="tag sig">Signature</span></td><td class="cost">$1000</td><td>—</td><td>FPV / Recon / Bober / Liutyi. Hrom: available from start, swarm production.</td></tr>
+  <tr><td class="kw">Aid Depot <span class="tag sig">Signature</span></td><td class="cost">$600</td><td>—</td><td>+$150 every 45s; every 3rd delivery drops a supply crate ($500 or vehicle upgrade). Vulnerable — a kill target for the enemy.</td></tr>
+  <tr><td class="kw">Diesel Generator</td><td class="cost">$800</td><td>3</td><td>Standard power.</td></tr>
+  <tr><td class="kw">Field Radar</td><td class="cost">$500</td><td>—</td><td>Upgrade: Radar Scan.</td></tr>
+  <tr><td class="kw">BMD Emplacement</td><td class="cost">$600</td><td>—</td><td>Ground/air turret (Quad Cannon/Turret equiv.).</td></tr>
+  <tr><td class="kw">SAM Turret (Strela-10)</td><td class="cost">$800</td><td>—</td><td>AA turret; strong vs aircraft &amp; FPVs.</td></tr>
+  <tr><td class="kw">Bunker</td><td class="cost">$300</td><td>—</td><td>Garrisons 5; can be mined.</td></tr>
+  <tr><td class="kw">Minefield</td><td class="cost">$400</td><td>—</td><td>6 mines; kills infantry, damages light vehicles.</td></tr>
+  <tr><td class="kw">HIMARS Battery <span class="tag new">Superweapon</span></td><td class="cost">$5000</td><td>—</td><td>10:00 charge → 6-rocket salvo at any revealed map point. Upgrade: Precision Warheads $2500 (+40%).</td></tr>
+</table>
+<p class="note">Parity: exactly one superweapon building, matching the other three factions. Profile sits between GLA Scud Storm (9 weak bio scuds) and China Nuclear Missile (1 massive nuke): precision, long-range, economic.</p>
+
+<!-- ===================== UNITS ===================== -->
+<h3 class="sec">Infantry</h3>
+<table>
+  <tr><th>Unit</th><th>Cost</th><th>Role</th><th>Strengths</th><th>Weaknesses</th></tr>
+  <tr><td class="kw">Rifleman (Bohr)</td><td class="cost">$225</td><td>Basic infantry (Ranger equiv.)</td><td>Cheap, garrisons, captures</td><td>Weak vs vehicles</td></tr>
+  <tr><td class="kw">Sapper</td><td class="cost">$300</td><td>MD equiv.</td><td>Laser lock vs vehicles; repairs; clears mines/toxins</td><td>Weak in close combat</td></tr>
+  <tr><td class="kw">Kornet Team</td><td class="cost">$300</td><td>ATGM infantry (Tank Hunter equiv.)</td><td>One-shot vs light vehicles</td><td>Useless without targets</td></tr>
+  <tr><td class="kw">Drone Operator (FPV Pilot) <span class="tag sig">Signature</span></td><td class="cost">$400</td><td>One-shot anti-tank</td><td>Flies an FPV drone (~300 dmg); cheap per kill</td><td>Pilot dies with the drone</td></tr>
+  <tr><td class="kw">Territorial Militia (wave of 5)</td><td class="cost">$300</td><td>Red Guard equiv.</td><td>Wave grows +1/30s; garrison fodder; $225 for Melnyk</td><td>Individually weak; <span class="bad">can break &amp; desert (Melnyk)</span></td></tr>
+  <tr><td class="kw">Pathfinder (Sniper)</td><td class="cost">$600</td><td>Garrison sniper (3★ GP)</td><td>One-shot kills infantry</td><td>One role only</td></tr>
+  <tr><td class="kw">Sokol (Hero) <span class="tag sig">Hero</span></td><td class="cost">$1500</td><td>Burton/Kell equiv. (kinetic infiltrator)</td><td>Stealth while idle; snipes drivers (vehicles capturable); timed + remote C4; climbs cliffs</td><td>Single unit</td></tr>
+  <tr><td class="kw">Vesna (SBU Operative) <span class="tag sig">Special · 3★ GP</span></td><td class="cost">$1500</td><td><b>Black Lotus equiv.</b> (electronic infiltrator)</td><td>Stealth; disables buildings (power/radar/Internet); disables vehicles; steals $300 from supply structures; <b>Drone Jammer — destroys incoming FPVs &amp; Liutyi in range</b> (the anti-drone answer)</td><td>Fragile; useless in a brawl</td></tr>
+  <tr><td class="kw">Storm Volunteer <span class="tag">Melnyk-only</span></td><td class="cost">$450</td><td>Elite light infantry</td><td>Veteran from start; rifle + grenade; immune to desertion</td><td>No wave growth; pricier</td></tr>
+</table>
+<p class="note">Barracks upgrades: Advanced Training $1000 (+25% dmg/HP) · AK-47 Issue $800 (militia gain rifles) · Capture Training $1000 · <b>Amnesty Warrant $1500 (Melnyk-only)</b> — broken units auto-reform in 15s instead of deserting.</p>
+
+<h3 class="sec">Vehicles</h3>
+<table>
+  <tr><th>Unit</th><th>Cost</th><th>Role</th><th>Strengths</th><th>Weaknesses</th></tr>
+  <tr><td class="kw">UAZ Technical (DShK)</td><td class="cost">$500</td><td>Technical equiv.</td><td>Fast, cheap, garrisons 4</td><td>Paper armor</td></tr>
+  <tr><td class="kw">BMP</td><td class="cost">$700</td><td>Humvee equiv.</td><td>Garrisons 4 + cannon</td><td>Cannon weak vs armor</td></tr>
+  <tr><td class="kw">T-72BV Tank</td><td class="cost">$900</td><td>Crusader equiv.</td><td>Solid MBT</td><td>Below Abrams; Kornet bait</td></tr>
+  <tr><td class="kw">M1 Abrams <span class="tag sig">Western Aid</span></td><td class="cost">$1100</td><td>Paladin-class heavy</td><td>Composite armor, strong gun</td><td>Requires <b>Western Aid $2000</b> (Aid Depot); unavailable to Hrom</td></tr>
+  <tr><td class="kw">2S3 Akatsiya SPG</td><td class="cost">$1200</td><td>Tomahawk equiv.</td><td>Long-range shells vs buildings/infantry</td><td>Cann't fire while moving; slow. Unavailable to Zelenskyy</td></tr>
+  <tr><td class="kw">HIMARS (mobile)</td><td class="cost">$1200</td><td>Mobile MLRS</td><td>2 long-range rockets at depots/logistics</td><td>2 shots, long reload. Unavailable to Zelenskyy</td></tr>
+  <tr><td class="kw">ZU-23-2</td><td class="cost">$800</td><td>AA gun</td><td>Fast AA</td><td>Weak vs ground</td></tr>
+  <tr><td class="kw">MTU Recovery</td><td class="cost">$600</td><td>Ambulance equiv.</td><td>Repairs; carries 3; clears mines</td><td>Unarmed</td></tr>
+  <tr><td class="kw">Kazakh Scout (UAZ-469)</td><td class="cost">$400</td><td>Scout</td><td>Fast, reveals</td><td>No weapons</td></tr>
+</table>
+<p class="note">Armory upgrades: Composite Armor $1000 · ATGM Pods $1000 · <b>Western Aid $2000 (Aid Depot)</b> — unlocks Abrams (Zelenskyy &amp; Melnyk only).</p>
+
+<h3 class="sec">Air &amp; Drones <span class="note" style="font-size:12px">(air is deliberately the weakest pillar — the UAF air force is the smallest branch)</span></h3>
+<div class="grid">
+  <div class="panel">
+    <h4>Air (Airfield)</h4>
+    <table>
+      <tr><th>Unit</th><th>Cost</th><th>Notes</th></tr>
+      <tr><td class="kw">Mi-24 Hind</td><td class="cost">$1500</td><td>Heavy gunship (Comanche/Helix equiv.); Rocket Pods $1000.</td></tr>
+      <tr><td class="kw">MiG-29</td><td class="cost">$1600</td><td>Air superiority (Stealth Fighter equiv.); 3★ GP. Unavailable to Hrom.</td></tr>
+      <tr><td class="kw">An-26 Transport</td><td class="cost">$1200</td><td>Supply collector + combat drop (Chinook equiv.); can rush-drop a Technical.</td></tr>
+    </table>
+    <p class="note">Upgrades: Rocket Pods $1000 · Countermeasures $1000 (flares).</p>
+  </div>
+  <div class="panel">
+    <h4>Drones (Drone Workshop) <span class="tag sig">Signature</span></h4>
+    <table>
+      <tr><th>Unit</th><th>Cost</th><th>Notes</th></tr>
+      <tr><td class="kw">FPV Drone (Rizhovik)</td><td class="cost">$400</td><td>One-way suicide; ~300 dmg; swarmable. Hrom: $300, 2 per order.</td></tr>
+      <tr><td class="kw">Recon Drone</td><td class="cost">$500</td><td>Stealth scout; detects stealth; 90s scan.</td></tr>
+      <tr><td class="kw">Bober (Heavy FPV) <span class="tag">Hrom-only</span></td><td class="cost">$600</td><td>25 kg warhead; anti-structure.</td></tr>
+      <tr><td class="kw">Liutyi (Deep-Strike)</td><td class="cost">$800</td><td>Requires Deep-Strike Program $2500. Full-map range, 75 kg warhead, hits enemy economy. Max 3 in flight.</td></tr>
+    </table>
+    <p class="note">Workshop upgrades: FPV Warhead+ $1000 (50→75 kg) · Catapult Launchers $1500 (+25% range/speed) · Deep-Strike Program $2500.</p>
+  </div>
+</div>
+
+<h3 class="sec">Shared General's Ability Pool (1★ / 3★ / 5★)</h3>
+<table>
+  <tr><th>Tier</th><th>Abilities</th></tr>
+  <tr><td class="kw">1★</td><td><b>Reserve Call-up</b> (militia built veteran) · <b>FPV Drone</b> (unlocks at Workshop) · <b>Sapper Training</b> (Sappers built veteran)</td></tr>
+  <tr><td class="kw">3★</td><td><b>Aid Airdrop</b> L1/2/3 — $300/$500/$800 anywhere (4:00) · <b>Airborne Drop</b> L1/2/3 — 5/10/15 Riflemen (4:00) · <b>Recon Sweep</b> — large reveal 45s (2:30) · <b>Emergency Repair</b> L1/2/3 (4:00)</td></tr>
+  <tr><td class="kw">5★</td><td><b>Patriot Grid</b> L1/2/3 — deploy 1/2/3 temporary SAM emplacements, 60/90/120s (4:00) · <b>HIMARS Salvo</b> — 6 rockets anywhere, requires HIMARS Battery (10:00)</td></tr>
+</table>
+<p class="note">Pool mirrors the other factions' structure (unlock → mid-game → heavy) with no faction-unique pool power class. Personal powers (next section) are pool-power equivalents, exactly as in ZH (Frenzy, Rebel Ambush, Cash Bounty...).</p>
+
+<!-- ===================== GENERALS ===================== -->
+<h3 class="sec">The Three Generals</h3>
+
+<div class="panel" style="display:flex;gap:20px;flex-wrap:wrap;align-items:flex-start">
+  <img src="art/portrait-zelenskyy.svg" alt="General Zelenskyy" style="width:250px;flex:0 0 250px">
+  <div style="flex:1;min-width:280px">
+    <h4 style="font-size:16px">“Volodymyr” Zelenskyy — The Commander <span class="tag sig">Flagship</span></h4>
+    <p class="note" style="font-style:italic">"A comedian who became a wartime president, General Zelenskyy commands not with medals but with words, supply lines, and the patience of a country that refused to be erased. His forces dig in, defend the sky, and strike the enemy's economy from beyond the front."</p>
+    <p><b>Branch:</b> Armed Forces of Ukraine (Command) · <b>Rank:</b> General · <b>Tactics:</b> Air Defense &amp; War Economy</p>
+    <table>
+      <tr><th colspan="2">Kit</th></tr>
+      <tr><td class="kw">Bonuses</td><td>All Barracks infantry start veteran · Aid Depot income +25% · BMD/SAM turrets −$100</td></tr>
+      <tr><td class="kw">Unique unit</td><td><b>Shtab (Command Crawler) $800</b> — his command vehicle: carries 4 infantry (fire out); nearby allies +10% fire rate &amp; +5% speed (rally aura); <b>"Hold the Line" command</b>: stationary, +40% armor, aura radius +50% — the fortress-belt doctrine in a unit. When it dies, the rally dies with it.</td></tr>
+      <tr><td class="kw">Unique structure</td><td><b>Patriot Battery $900</b> — long-range AA; intercepts incoming rockets/drones over your base; best AA in the game. <span class="tag sig">Air Defense Grid $1500</span> (Command Center): Patriots +30% range, SAMs gain 2-shot missile layer.</td></tr>
+      <tr><td class="kw">Unavailable</td><td class="bad">HIMARS (mobile), 2S3 SPG — he fields no long-range ground artillery (his strike arm is drones + economy)</td></tr>
+      <tr><td class="kw">Powers</td><td><b>Address to the Nation</b> — +15/25/35% dmg &amp; fire rate, 20/30/40s, 4:00 (3★/3★/5★) · <b>War Economy Decree</b> — instant $500/750/1000 + 10% production speed 45s, 4:00 (3★/3★/5★) · <b>Command Reform</b> — promote all friendly units in an area one experience tier (veteran→elite), 5:00 (5★)</td></tr>
+      <tr><td class="kw">Why "the civilian general" works</td><td>In ZH canon the signature slot is what a general's <i>kit</i> is built around — <b>Kassad and Juhziz have no unique units at all</b> (systemic: camo netting, bomb economy), and Townes' "unit" is a kit (lasers on everything). A system-defined general is established precedent. Zelenskyy's system is the country's machinery — veteran barracks, Patriot, decrees, promotions; the civilian framing says his power is national, not a war hero's rifle. Shtab gives that system a physical face: the mobile HQ you park on the fortress belt. Shared hero remains <b>Sokol</b>; shared special remains <b>Vesna</b>.</td></tr>
+    </table>
+  </div>
+</div>
+
+<div class="grid">
+  <div class="panel">
+    <h4>“Hrom” (Thunder) — Drone General <span class="tag sig">Unmanned Warfare</span></h4>
+    <p class="note" style="font-style:italic">"Former drone test pilot turned field commander, Hrom built his branch in garages and night shifts. He doesn't count soldiers — he counts flights."</p>
+    <table>
+      <tr><td class="kw">Bonuses</td><td>FPV $400→$300, <b>2 per order</b> · Drone Workshop from start · all drones start veteran</td></tr>
+      <tr><td class="kw">Unique unit</td><td><b>Bober (Heavy FPV) $600</b> — 25 kg anti-structure warhead</td></tr>
+      <tr><td class="kw">Unique structure</td><td><b>Night Assembly Line $700</b> — bonus Workshop: drone production +30%, +2 FPV stockpile</td></tr>
+      <tr><td class="kw">Signature upgrade</td><td><b>Deep-Strike Program $2500</b> → <b>Liutyi $800</b> (75 kg, full-map, max 3 in flight)</td></tr>
+      <tr><td class="kw">Unavailable</td><td class="bad">M1 Abrams, MiG-29 — no heavy armor, no fighters</td></tr>
+      <tr><td class="kw">Power</td><td><b>Drone Swarm</b> — 4/6/8 FPVs fly to target and detonate, 4:00 (3★/3★/5★) · Recon Sweep duration 75s</td></tr>
+    </table>
+  </div>
+  <div class="panel">
+    <h4>Dmytro “Zaliznyi” (Iron) Melnyk — Mobilization General <span class="tag sig">Mass Infantry</span></h4>
+    <p class="note" style="font-style:italic">"A conscript's general. Where other commanders count veterans, Melnyk counts everyone — and he has learned, the hard way, that soldiers are a country's last reserve and its first casualty."</p>
+    <table>
+      <tr><td class="kw">Bonuses</td><td>Militia $300→$225, waves grow +1/20s · Nationalism from start · Barracks +10% speed</td></tr>
+      <tr><td class="kw">Unique unit</td><td><b>Storm Volunteer $450</b> — veteran from start, immune to desertion (the old volunteer corps)</td></tr>
+      <tr><td class="kw">Signature mechanic</td><td><b>DESERTION</b> — his militia below 30% HP that takes another hit may break and run to the nearest friendly structure (30s); no structure in reach = lost. <span class="tag sig">Amnesty Warrant $1500</span>: auto-reform in 15s instead</td></tr>
+      <tr><td class="kw">Unavailable</td><td class="bad">Airfield — no air units at all</td></tr>
+      <tr><td class="kw">Power</td><td><b>Conscription Rally</b> — 8/12/16 militia at a friendly structure, 4:00 (3★/3★/5★) · <b>ID Check</b> (5★) — patrol sweeps a line: enemy infantry disoriented 8s, enemy broken/hidden units revealed &amp; must reform</td></tr>
+    </table>
+  </div>
+</div>
+
+<div class="panel">
+  <h4>Cross-general exclusivity (no overlap between brothers, as in ZH)</h4>
+  <table class="cmp">
+    <tr><th></th><th>Zelenskyy</th><th>Hrom</th><th>Melnyk</th></tr>
+    <tr><td class="kw">Mobile HIMARS / 2S3</td><td class="bad">✗</td><td class="good">✓</td><td class="good">✓ (−$200)</td></tr>
+    <tr><td class="kw">M1 Abrams (w/ Western Aid)</td><td class="good">✓</td><td class="bad">✗</td><td class="good">✓</td></tr>
+    <tr><td class="kw">Airfield</td><td class="good">✓</td><td class="good">✓ (no MiG-29)</td><td class="bad">✗</td></tr>
+    <tr><td class="kw">FPV swarm economy</td><td>1/order</td><td class="good">2/order</td><td>1/order</td></tr>
+    <tr><td class="kw">Liutyi (Deep-Strike Program)</td><td class="good">✓</td><td class="good">✓</td><td class="good">✓</td></tr>
+    <tr><td class="kw">Patriot Battery</td><td class="good">✓ (his)</td><td class="bad">✗</td><td class="bad">✗</td></tr>
+    <tr><td class="kw">Shtab Command Crawler</td><td class="good">✓ (his)</td><td class="bad">✗</td><td class="bad">✗</td></tr>
+    <tr><td class="kw">Vesna (SBU special, 3★)</td><td class="good">✓</td><td class="good">✓</td><td class="good">✓</td></tr>
+    <tr><td class="kw">Desertion mechanic</td><td class="bad">✗</td><td class="bad">✗</td><td class="good">✓ (his)</td></tr>
+  </table>
+</div>
+
+<!-- ===================== COMPARISON ===================== -->
+<h3 class="sec">Side-by-Side: The 12 Generals</h3>
+<div class="panel" style="overflow-x:auto">
+<table class="cmp">
+  <tr><th>General</th><th>Faction</th><th>Archetype</th><th>Signature unit(s)</th><th>Signature structure</th><th>Personal power(s)</th><th>Superweapon</th><th>Key strengths</th><th>Key weaknesses</th></tr>
+  <tr><td class="kw">“Pinpoint” Townes</td><td>USA</td><td>Laser</td><td>Laser Crusader $900</td><td>Laser Turret $1000; Adv. Fusion $700</td><td>— (pool + laser kit)</td><td>Tactical Nuke</td><td>Avenger $1500 (cheap AA), energy economy</td><td>Lasers die w/o power; no Tomahawk</td></tr>
+  <tr><td class="kw">Malcolm Granger</td><td>USA</td><td>Air Power</td><td>King Raptor $1100; Combat Chinook $1200</td><td>—</td><td>Carpet Bombing 2:30; Spectre Gunship 10/15/20s</td><td>Tactical Nuke</td><td>Full air dominance; Stealth Fighter from start</td><td>No Crusader/Paladin</td></tr>
+  <tr><td class="kw">Alexis Alexander</td><td>USA</td><td>Super Weapons</td><td>Aurora Alpha $2000 (FAB)</td><td>EMP Patriot $900</td><td>Spectre Gunship 10/15/20s</td><td>Tactical Nuke</td><td>Particle Cannon $2500 (half price); EMP AA</td><td>All vehicles cost more</td></tr>
+  <tr><td class="kw">Ta Hun Kwai</td><td>China</td><td>Tank</td><td>Emperor Overlord $1900</td><td>—</td><td>BM Training 1★; Tank Drop 1/2/4, 4:00</td><td>Nuclear Missile</td><td>All tanks veteran &amp; cheap; autoloader</td><td>No artillery; air/infantry pricey</td></tr>
+  <tr><td class="kw">Tsing Shi Tao</td><td>China</td><td>Nuclear</td><td>Nuke-Bomb Helix; T-Nuke MiG $2000</td><td>Adv. Nuclear Reactor $1200 (18→27 pw)</td><td>Nuke Bomber 2:30</td><td>Nuclear Missile</td><td>Nuke everything; Silo $4500; big power</td><td>Self-radiation; infantry pricey</td></tr>
+  <tr><td class="kw">“Anvil” Shin Fai</td><td>China</td><td>Infantry</td><td>Mini-Gunner $350; Super Hacker $625; Super Lotus $1500; Troop Crawler $2400; Attack Outpost $1000</td><td>Fortified Bunker $700 (pre-mined)</td><td>MG Training 1★; MG Paradrop 5/10/15, 4:00</td><td>Nuclear Missile</td><td>All infantry veteran; Nationalism from start</td><td>No heavy armor</td></tr>
+  <tr><td class="kw">Prince Kassad</td><td>GLA</td><td>Stealth/Camo</td><td>Hijacker (from start, always camo)</td><td>—</td><td>GPS Scrambler at 3★, 2:00</td><td>Scud Storm</td><td>Camo everything; ambush</td><td>No tanks, no Scud Launchers</td></tr>
+  <tr><td class="kw">Dr. Thrax</td><td>GLA</td><td>Toxin</td><td>Toxin Rebel $200; Toxin Terrorist $200</td><td>Toxin Tunnel Network $800</td><td>Toxin Rebel Ambush 4/8/16, 4:00</td><td>Scud Storm (toxin)</td><td>Area-denial toxins; Anthrax Gamma +50%</td><td>No camo units; many cost hikes</td></tr>
+  <tr><td class="kw">“Demo” Juhziz</td><td>GLA</td><td>Demolitions</td><td>Terrorist Combat Cycles</td><td>Advanced Demo Trap $200</td><td>Self-detonate (Demolitions $2000)</td><td>Scud Storm (HE, bigger)</td><td>Bomb economics; Booby Trap from start</td><td>No toxins, no camo; weak AA</td></tr>
+  <tr class="uk"><td>“Volodymyr” Zelenskyy</td><td>Ukraine</td><td>Air Defense / War Economy</td><td>— (the civilian general)</td><td><b>Patriot Battery $900</b>; Air Defense Grid $1500</td><td><b>Address to the Nation</b> +15/25/35%; <b>War Economy Decree</b> $500/750/1000; <b>Command Reform</b> (promote area, 5★)</td><td>HIMARS Battery (6-rocket salvo, 10:00)</td><td>Best AA in game; faster aid income; infantry veteran from start; one-time Elite promo</td><td>No long-range ground artillery; no personal hero</td></tr>
+  <tr class="uk"><td>“Hrom” (Thunder)</td><td>Ukraine</td><td>Drone Warfare</td><td>FPV $300 (×2/order); Bober $600; Liutyi $800 (w/ upgrade)</td><td>Night Assembly Line $700</td><td><b>Drone Swarm</b> 4/6/8 FPVs, 4:00</td><td>HIMARS Battery</td><td>Cheapest swarm; only faction that hits enemy economy from its own base</td><td>No Abrams, no MiG-29; drones die to AA</td></tr>
+  <tr class="uk"><td>“Zaliznyi” Melnyk</td><td>Ukraine</td><td>Mobilization / Mass Infantry</td><td>Territorials $225 (faster waves); Storm Volunteer $450</td><td>—</td><td><b>Conscription Rally</b> 8/12/16, 4:00; <b>ID Check</b> (disrupt + reveal, 5★)</td><td>HIMARS Battery</td><td>Cheapest infantry in game; +10% barracks; SPG −$200</td><td>Militia can desert; no airfield at all</td></tr>
+</table>
+</div>
+
+<h3 class="sec">Full Kit Dissection (all 12)</h3>
+<div class="panel" style="overflow-x:auto">
+<table class="cmp">
+  <tr><th>General</th><th>Archetype</th><th>Passive / systemic</th><th>Unique unit(s)</th><th>Unique structure(s)</th><th>Unique upgrade(s)</th><th>Personal powers</th><th>GP unlock shifts</th><th>Removed / restricted</th><th>Starts as veteran</th><th>Economy profile</th><th>Hero / special</th></tr>
+  <tr><td class="kw">“Pinpoint” Townes</td><td>Laser</td><td>Avenger −$500; laser weaponry throughout</td><td>Laser Crusader $900 (power-dependent)</td><td>Laser Turret $1000 (G+A); Adv. Fusion $700 (8pw)</td><td>Control Rods (built-in)</td><td>— (pool only)</td><td>—</td><td>Tomahawk, Crusader, Paladin</td><td>—</td><td>Cheap high-power; AA discount</td><td>Col. Burton</td></tr>
+  <tr><td class="kw">Malcolm Granger</td><td>Air Power</td><td>All aircraft −$100–350; point-defense lasers; Stealth Fighter from start</td><td>King Raptor $1100; Combat Chinook $1200</td><td>—</td><td>Stealth Comanche $1500; Countermeasures $1000</td><td>Carpet Bombing 2:30; Spectre 10/15/20s</td><td>Emergency Repair 1★; Spectre L1–2 at 3★</td><td>Crusader, Paladin</td><td>—</td><td>Cheapest air in the game</td><td>Col. Burton</td></tr>
+  <tr><td class="kw">Alexis Alexander</td><td>Super Weapons</td><td>Particle Cannon $5000→$2500; all vehicles +$100–300</td><td>Aurora Alpha $2000 (FAB secondary)</td><td>EMP Patriot $900; Cold Fusion $900</td><td>Advanced Control Rods $500 (+300% power)</td><td>Spectre 10/15/20s</td><td>Leaflet Drop 3★; Spectre L1–2 at 3★</td><td>Crusader, Paladin</td><td>—</td><td>Massive power; Burton −$300</td><td>Col. Burton</td></tr>
+  <tr><td class="kw">Ta Hun Kwai</td><td>Tank</td><td>All tanks start veteran; tanks −$100; air +$400–500</td><td>Emperor Overlord $1900 (prop tower built-in; per-unit Gattling $1200)</td><td>—</td><td>Autoloader $2500 (BM 3-shot)</td><td>BM Training (1★ Elite); Tank Drop 1/2/4, 4:00</td><td>Emergency Repair 1★; Carpet Bombing 5★</td><td>Nuke/Inferno Cannon, Neutron Shells, Cash Hack</td><td>All tanks</td><td>Cheapest armor; infantry/air pricey</td><td>Black Lotus</td></tr>
+  <tr><td class="kw">Tsing Shi Tao</td><td>Nuclear</td><td>Tanks w/ uranium shells; plants more output; Nuke Cannon from start</td><td>Helix + Nuke Bomb $800; MiG + T-Nuke $2000</td><td>Adv. Nuclear Reactor $1200 (18→27pw)</td><td>Isotope Stability $2000</td><td>Nuke Bomber 2:30</td><td>Emergency Repair L1 1★; Nuclear Carpet 3★</td><td>—</td><td>— (tanks pre-upgraded)</td><td>Cheap reactor; Silo −$500</td><td>Black Lotus</td></tr>
+  <tr><td class="kw">“Anvil” Shin Fai</td><td>Infantry</td><td>All infantry veteran; Nationalism from start; horde bonus up</td><td>Mini-Gunner $350; Super Hacker $625; Super Lotus $1500; Troop Crawler $2400; Attack Outpost $1000</td><td>Fortified Bunker $700 (pre-mined)</td><td>Neutron Mines $500</td><td>MG Training (1★ Elite); MG Paradrop 5/10/15, 4:00</td><td>Frenzy L1 1★; Cash Hack removed</td><td>Battle Master, Overlord</td><td>All infantry</td><td>Infantry +$50, mass-produced</td><td>Black Lotus + Super Lotus</td></tr>
+  <tr><td class="kw">Prince Kassad</td><td>Stealth/Camo</td><td>All structures &amp; defenses camo; Rebels camo; Hijacker from start, always camo</td><td>— (the kit <i>is</i> the unit)</td><td>—</td><td>Camo Netting $500 (all structures)</td><td>GPS Scrambler at 3★, 2:00</td><td>—</td><td>Tanks, Scud Launchers</td><td>— (Rebels camo)</td><td>No tank line = saved income</td><td>Jarmen Kell</td></tr>
+  <tr><td class="kw">Dr. Thrax</td><td>Toxin</td><td>Tanks w/ Toxin Shells; Anthrax Beta from start; Toxin Rebels</td><td>Toxin Rebel $200; Toxin Terrorist $200</td><td>Toxin Tunnel Network $800</td><td>Anthrax Gamma $1500 (+50% toxin dmg)</td><td>Toxin Rebel Ambush 4/8/16, 4:00</td><td>—</td><td>Saboteur, Hijacker, all camo</td><td>—</td><td>9 units +$50–300</td><td>Jarmen Kell</td></tr>
+  <tr><td class="kw">“Demo” Juhziz</td><td>Demolitions</td><td>Bomb Truck −$200; Terrorists buffed; Booby Trap from start; Terrorist Cycles</td><td>— (Terrorist-riding Cycles)</td><td>Advanced Demo Trap $200</td><td>Demolitions $2000 (self-detonate all)</td><td>— (pool only)</td><td>—</td><td>Toxins, camo units</td><td>—</td><td>Cheap bomb economy</td><td>Jarmen Kell</td></tr>
+  <tr class="uk"><td>“Volodymyr” Zelenskyy</td><td>Air Defense / War Economy</td><td>All Barracks infantry veteran; Aid Depot income +25%; BMD/SAM −$100</td><td><b>Shtab (Command Crawler) $800</b> (rally aura; Hold-the-Line +40% armor)</td><td><b>Patriot Battery $900</b> (intercepts rockets/drones)</td><td>Air Defense Grid $1500</td><td>Address to the Nation +15/25/35%; War Economy Decree $500/750/1000; <b>Command Reform</b> (promote area, 5★)</td><td>—</td><td>Mobile HIMARS, 2S3 SPG</td><td>All Barracks infantry</td><td>+$150/45s aid income (vulnerable building)</td><td>Sokol + Vesna</td></tr>
+  <tr class="uk"><td>“Hrom” (Thunder)</td><td>Drone Warfare</td><td>FPV $400→$300 &amp; ×2 per order; Workshop from start; all drones veteran</td><td><b>Bober (Heavy FPV) $600</b>; FPV/Recon/Liutyi</td><td><b>Night Assembly Line $700</b> (drone prod +30%, +2 stockpile)</td><td>Deep-Strike Program $2500 → <b>Liutyi $800</b> (75 kg, full-map, max 3)</td><td>Drone Swarm 4/6/8 FPVs, 4:00; Recon Sweep 75s</td><td>Drone Workshop at start (not 1★)</td><td>M1 Abrams, MiG-29</td><td>All drones</td><td>Cheapest swarm in the game; T-72 +$100</td><td>Sokol + Vesna</td></tr>
+  <tr class="uk"><td>“Zaliznyi” Melnyk</td><td>Mobilization / Mass Infantry</td><td>Militia $300→$225, waves +1/20s; Nationalism from start; Barracks +10% speed</td><td><b>Storm Volunteer $450</b> (vet, desertion-immune)</td><td>—</td><td>Amnesty Warrant $1500 (auto-reform)</td><td>Conscription Rally 8/12/16, 4:00; <b>ID Check</b> (disrupt + reveal, 5★)</td><td>—</td><td>Airfield (no air at all)</td><td>Militia (only; <b>breaks &amp; deserts below 30% HP</b>)</td><td>Cheapest infantry in the game; SPG −$200</td><td>Sokol + Vesna</td></tr>
+</table>
+<p class="note">Reading guide: “GP unlock shifts” = tier changes to the faction's shared 1★/3★/5★ pool; “Removed / restricted” = the anti-overlap cuts ZH applies so brothers don't duplicate each other. Ukraine's row is highlighted.</p>
+</div>
+
+<h3 class="sec">Capability Matrix (1–5 ratings, all 12)</h3>
+<div class="panel" style="overflow-x:auto">
+<table class="cmp" style="text-align:center">
+  <tr><th style="text-align:left">General</th><th>Anti-infantry</th><th>Anti-armor</th><th>Anti-air</th><th>Air</th><th>Economy</th><th>Early game</th><th>Mid game</th><th>Late game</th><th>Stealth</th><th>Area denial</th><th>Strike depth</th><th>Hero reliance</th></tr>
+  <tr><td class="kw" style="text-align:left">“Pinpoint” Townes</td><td>■■□□□</td><td>■■■□□</td><td>■■■■□</td><td>■■□□□</td><td>■■■■□</td><td>■■■□□</td><td>■■■■□</td><td>■■■■□</td><td>■■□□□</td><td>■■□□□</td><td>■■■□□</td><td>■■□□□</td></tr>
+  <tr><td class="kw" style="text-align:left">Malcolm Granger</td><td>■■■□□</td><td>■■□□□</td><td>■■■■□</td><td>■■■■■</td><td>■■■□□</td><td>■■■□□</td><td>■■■■□</td><td>■■■■■</td><td>■■■□□</td><td>■■■□□</td><td>■■■■□</td><td>■■□□□</td></tr>
+  <tr><td class="kw" style="text-align:left">Alexis Alexander</td><td>■■□□□</td><td>■■□□□</td><td>■■■■□</td><td>■■■□□</td><td>■■■■□</td><td>■■□□□</td><td>■■■□□</td><td>■■■■■</td><td>■■□□□</td><td>■■■□□</td><td>■■■■□</td><td>■■■□□</td></tr>
+  <tr><td class="kw" style="text-align:left">Ta Hun Kwai</td><td>■■■□□</td><td>■■■■■</td><td>■■□□□</td><td>■■□□□</td><td>■■■□□</td><td>■■■■□</td><td>■■■■■</td><td>■■■■□</td><td>■■□□□</td><td>■■□□□</td><td>■■■□□</td><td>■■■□□</td></tr>
+  <tr><td class="kw" style="text-align:left">Tsing Shi Tao</td><td>■■■□□</td><td>■■■■□</td><td>■■■□□</td><td>■■■■□</td><td>■■■■□</td><td>■■■□□</td><td>■■■■□</td><td>■■■■■</td><td>■■□□□</td><td>■■■■□</td><td>■■■■■</td><td>■■■□□</td></tr>
+  <tr><td class="kw" style="text-align:left">“Anvil” Shin Fai</td><td>■■■■■</td><td>■■□□□</td><td>■■■□□</td><td>■■■□□</td><td>■■■□□</td><td>■■■■■</td><td>■■■■□</td><td>■■■■□</td><td>■■■□□</td><td>■■■■□</td><td>■■□□□</td><td>■■■■□</td></tr>
+  <tr><td class="kw" style="text-align:left">Prince Kassad</td><td>■■■□□</td><td>■□□□□</td><td>■■□□□</td><td>■□□□□</td><td>■■■□□</td><td>■■□□□</td><td>■■■□□</td><td>■■■■□</td><td>■■■■■</td><td>■■■□□</td><td>■■■□□</td><td>■■■□□</td></tr>
+  <tr><td class="kw" style="text-align:left">Dr. Thrax</td><td>■■■■□</td><td>■■■□□</td><td>■■□□□</td><td>■□□□□</td><td>■■□□□</td><td>■■■□□</td><td>■■■■□</td><td>■■■■□</td><td>■■□□□</td><td>■■■■■</td><td>■■■□□</td><td>■■■□□</td></tr>
+  <tr><td class="kw" style="text-align:left">“Demo” Juhziz</td><td>■■■□□</td><td>■■■□□</td><td>■■□□□</td><td>■□□□□</td><td>■■■□□</td><td>■■■■□</td><td>■■■□□</td><td>■■■■□</td><td>■■□□□</td><td>■■■□□</td><td>■■■□□</td><td>■■■□□</td></tr>
+  <tr class="uk"><td class="kw" style="text-align:left">“Volodymyr” Zelenskyy</td><td>■■■□□</td><td>■■■□□</td><td>■■■■■</td><td>■■■□□</td><td>■■■■□</td><td>■■■□□</td><td>■■■■□</td><td>■■■■□</td><td>■■□□□</td><td>■■■□□</td><td>■■■■□</td><td>■■■□□</td></tr>
+  <tr class="uk"><td class="kw" style="text-align:left">“Hrom” (Thunder)</td><td>■■□□□</td><td>■■■□□</td><td>■■□□□</td><td>■□□□□</td><td>■■■■□</td><td>■■■■□</td><td>■■■■□</td><td>■■■■□</td><td>■■□□□</td><td>■■□□□</td><td>■■■■■</td><td>■■■□□</td></tr>
+  <tr class="uk"><td class="kw" style="text-align:left">“Zaliznyi” Melnyk</td><td>■■■■■</td><td>■■□□□</td><td>■■□□□</td><td>■□□□□</td><td>■■■■□</td><td>■■■■■</td><td>■■■■□</td><td>■■■□□</td><td>■□□□□</td><td>■■■□□</td><td>■■■□□</td><td>■■■□□</td></tr>
+</table>
+<p class="note">Qualitative “worthiness” ratings in the community-guide idiom (cf. pi314159's 1–10 threat ratings in FAQ 26077). Ukraine rows highlighted.
+Column champions: <b>Anti-infantry</b> Shin Fai / Melnyk (mass infantry) · <b>Anti-armor</b> Kwai (veteran tank wall) · <b>Anti-air</b> <b>Zelenskyy</b> (Patriot grid — no existing general owns this column) · <b>Air</b> Granger · <b>Early</b> Shin Fai / Melnyk · <b>Mid</b> Kwai · <b>Late</b> Granger / Alexander / Tao · <b>Stealth</b> Kassad · <b>Denial</b> Thrax (toxins) · <b>Strike depth</b> Tao (nukes) / Hrom (Liutyi economy strikes) · <b>Hero reliance</b> Shin Fai.
+No existing column is left unchallenged, and Ukraine holds one solo crown (anti-air) plus a co-crown (depth) — same shape as how each original faction owns exactly one uncontested niche (stealth=GLA, air=USA, tanks=China, nukes=China/Tao).</p>
+</div>
+
+<!-- ===================== BALANCE ===================== -->
+<h3 class="sec">Balance &amp; Parity Notes</h3>
+<div class="panel">
+  <table>
+    <tr><th>Pillar</th><th>Ukraine vs the existing 9</th></tr>
+    <tr><td class="kw">Armor</td><td>Weakest early (T-72 = Crusader class only; Abrams behind $2000 Western Aid). Sits below USA/China mid-game armor — compensated by Sapper laser lock, Kornet teams, and cheap volume.</td></tr>
+    <tr><td class="kw">Air</td><td>Deliberately the weakest (Hind + An-26 always; MiG-29 at 3★; Hrom/Melnyk less) — below Granger/Alexander by design; the trade is that <b>Zelenskyy's Patriot Grid is the best AA in the game</b>.</td></tr>
+    <tr><td class="kw">Artillery / long-range</td><td>2S3 + mobile HIMARS + HIMARS Battery ≈ Tomahawk + Tactical Nuke tier. The Liutyi is a unique long-range <i>economy</i> strike with no equivalent among the 9 — and it has a max-3 stockpile + long flight time.</td></tr>
+    <tr><td class="kw">Infantry volume</td><td>Melnyk's $225 militia (with Nationalism) undercuts Red Guard $300 — paid for with the desertion mechanic and no individual units beyond the shared Sokil hero.</td></tr>
+    <tr><td class="kw">Economy</td><td>Aid Depot (+$150/45s ≈ +200/min) ≈ Cash Bounty/Black Market tier — but it's a building: predictable, garrisonable, and killable.</td></tr>
+    <tr><td class="kw">Superweapon</td><td>HIMARS salvo (6× medium) sits strictly between Scud Storm (9× weak) and Nuclear Missile (1× massive). No faction holds a strictly better superweapon.</td></tr>
+    <tr><td class="kw">Stealth / denial</td><td>GLA keeps its unique stealth/toxin niche (whole-faction camo). Ukraine's stealth is a single 3★ special (Vesna, stealth while idle — Black Lotus class) plus Sokol (idle-stealth, Burton class) — infiltrator tools, not a stealth army; factions stay distinct.</td></tr>
+  </table>
+  <p><b>Parity rules applied:</b> one superweapon building; personal powers are pool-power equivalents (Frenzy → Address to the Nation; Rebel Ambush → Drone Swarm / Conscription Rally; Cash Bounty → War Economy Decree / Aid Airdrop; Sentinel/Sentry → Patriot Grid; Elite-veterancy → Command Reform); no general out-generals his brothers; every surplus has a named counter (AA kills FPVs; Depots are targets; militia break; Liutyi capped at 3; Abrams costs upgrade + money; Patriots are expensive and slow).</p>
+  <p><b>Two-infiltrator cost:</b> Ukraine is the only faction with both a kinetic hero (Sokol) and an economic/electronic special (Vesna) — paid for with Vesna being fragile, GP-gated (3★), and with no third hero-class unit. <b>Shtab's cost:</b> its rally aura is strictly weaker than China's Attack Outpost (which also heals and detects stealth), so it can't double as a base defense.</p>
+  <p class="note">Engine fit (verified against TheSuperHackers/GeneralsGameCode): Address to the Nation = <code>DemoralizeSpecialPower</code>-style buff update (inverted); Drone Swarm / Conscription Rally / Tank-Drop-class deploys = <code>OCLSpecialPower</code> with CREATE_AT_LOCATION; Aid Airdrop = <code>CashBountyPower</code>/<code>CashHackSpecialPower</code> pattern; Patriot Grid = <code>OCLSpecialPower</code> + <code>StealthUpgrade</code>-free emplacement; Command Reform = <code>ExperienceScalarUpgrade</code> applied to a set; desertion = status-bit + locomotor change, reusing <code>StatusBitsUpgrade</code> plumbing.</p>
+</div>
+
+<!-- ===================== FOOTER ===================== -->
+<div class="foot">
+  <p><b>Sources &amp; research (saved in <code>research/</code> and <code>design/</code>):</b> TheSuperHackers/GeneralsGameCode (engine module types); cnclabs.com ZH faction pages (all 9 general kits); GameFAQs 26077 + Wayback 2019 (shared ability pools, unit costs); cncsaga.com ZH wiki (general roster verification); CRS IF12150 (Mar 2026) &amp; IN12721 (Jul 2026); Kyiv Independent (AWOL, Jan 2026); NV (311k cases, Nov 2025); Al Jazeera (Dec 2025); NYT (Nov 2025); Re:Russia (spring-2026 strike campaign); Guardian (Sep 2026 drone war); AP (Oct 2025, Jul 2026); droneanddefense.com (strike distances); KAS Air War Monitor XXII (Nov 2026); mod.gov.ua (Oct 2026 deep strikes).</p>
+  <p>Fictional design for a real-time strategy mod. Stereotypes are treated as game mechanics in the spirit of the existing generals. Not an endorsement of any real-world political figure; the in-game "General Zelenskyy" is a fictional commander drawn from the documented public leadership profile of the 2022–2026 war.</p>
+</div>
+
+</div>
+</body>
+</html>

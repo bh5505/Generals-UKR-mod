@@ -1,0 +1,4 @@
+C:\Users\libby\Default Project\mod\uk\Art\Textures\ukr_port_t64.tga|T-64
+C:\Users\libby\Default Project\mod\uk\Art\Textures\ukr_port_t72.tga|T-72 cage
+C:\Users\libby\Default Project\mod\uk\Art\Textures\ukr_port_abrams.tga|M1 Abrams
+C:\Users\libby\Default Project\mod\uk\Art\Textures\ukr_port_trophy.tga|Trophy

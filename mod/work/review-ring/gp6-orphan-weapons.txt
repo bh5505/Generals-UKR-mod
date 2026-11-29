@@ -1,0 +1,20 @@
+Weapons defined in the OVERLAY, and whether anything references them
+(refs scanned: overlay Weapon=/DeathWeapon/Howitzer + base Weapon.ini)
+
+Ukr_BoberAttackWeapon                    UkraineWeapon.ini      REFERENCED
+Ukr_BoberCrashBlast                      UkraineWeapon.ini      REFERENCED
+Ukr_BoberWarhead                         UkraineWeapon.ini      REFERENCED
+Ukr_FPVDroneAttackWeapon                 UkraineWeapon.ini      REFERENCED
+Ukr_FPVDroneCrashBlast                   UkraineWeapon.ini      REFERENCED
+Ukr_FPVDroneWarhead                      UkraineWeapon.ini      REFERENCED
+Ukr_LiutyiStrikeWarhead                  UkraineWeapon.ini      REFERENCED
+Ukr_QuadCannonGunCB                      UkraineWeapon.ini      REFERENCED
+Ukr_QuadCannonGunCBAir                   UkraineWeapon.ini      REFERENCED
+Ukr_QuadCannonGunCBAirOne                UkraineWeapon.ini      REFERENCED
+Ukr_QuadCannonGunCBAirTwo                UkraineWeapon.ini      REFERENCED
+Ukr_QuadCannonGunCBOne                   UkraineWeapon.ini      REFERENCED
+Ukr_QuadCannonGunCBTwo                   UkraineWeapon.ini      REFERENCED
+Ukr_T64APGun                             UkraineWeapon.ini      REFERENCED
+Ukr_TechnicalMachineGunWeapon            UkraineWeapon.ini      *** ORPHAN - no consumer ***
+
+orphan weapons: 1 of 15

@@ -1,0 +1,6 @@
+# batch 2 spec: 4 infantry portraits (120x96) in ukr_ui_portraits.tga
+# name	src	L	T	R	B	sheet
+UkrPortrait_Saper	mod\work\round6\batch\src\saper.jpg	125	1	245	97	ukr_ui_portraits.tga
+UkrPortrait_Strilets	mod\work\round6\batch\src\strilets.jpg	249	1	369	97	ukr_ui_portraits.tga
+UkrPortrait_Diversant	mod\work\round6\batch\src\diversant.jpg	621	1	741	97	ukr_ui_portraits.tga
+UkrPortrait_TrophyTeam	mod\work\round6\batch\src\trophyteam.jpg	745	1	865	97	ukr_ui_portraits.tga

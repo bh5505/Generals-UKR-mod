@@ -1,0 +1,46 @@
+## QA-MATCH: decisive Defect A / Defect B test.
+## Seeded BEFORE launch by tools\A12f-SeedSkirmish.ps1:
+##   human = template 15 (Ukraine), AI = template 17 (Ukraine Hrom), Twilight Flame, $50000.
+## Purpose: distinguish FRAME-1 DEFEAT (score screen within seconds, 1 unit / 1 building)
+##          from SURVIVED-THEN-IDLE (live match, AI base grows or not).
+## Dense 2-3 s sampling immediately after PLAY GAME, because a frame-1 defeat resolves fast.
+
+size:0
+wait:1200
+nav:664,134
+wait:4500
+click:673,294
+wait:2500
+click:673,294
+wait:5500
+cap:MQ-lobby
+click:672,251
+wait:2500
+click:672,251
+wait:6500
+cap:MQ-players
+click:183,531
+wait:2500
+click:183,531
+wait:6000
+shot:MQ-p06
+wait:3000
+shot:MQ-p09
+wait:3000
+shot:MQ-p12
+cap:MQ-t12
+wait:4000
+shot:MQ-p16
+wait:4000
+shot:MQ-p20
+cap:MQ-t20
+wait:5000
+shot:MQ-p25
+wait:5000
+shot:MQ-p30
+cap:MQ-t30
+wait:10000
+shot:MQ-p40
+cap:MQ-t40
+wait:15000
+cap:MQ-t55

@@ -1,0 +1,11 @@
+tryzub_yellow_64.png | 64x64 | 25.39% | Ukrainian tryzub (official coat-of-arms trident geometry), flat #FFD700, transparent background, centered, height ~81%
+tryzub_yellow_128.png | 128x128 | 21.74% | Ukrainian tryzub, flat #FFD700, transparent background, centered, height ~81%
+tryzub_yellow_256.png | 256x256 | 18.87% | Ukrainian tryzub, flat #FFD700, transparent background, centered, height ~80%, bbox offset 0.2%
+tryzub_blue_64.png | 64x64 | 25.39% | Ukrainian tryzub, identical geometry to yellow, flat #0057B7, transparent background, centered
+tryzub_blue_128.png | 128x128 | 21.74% | Ukrainian tryzub, identical geometry to yellow, flat #0057B7, transparent background, centered
+tryzub_blue_256.png | 256x256 | 18.87% | Ukrainian tryzub, identical geometry to yellow, flat #0057B7, transparent background, centered, bbox offset 0.2%
+roundel_64.png | 64x64 | 77.10% | Solid #0057B7 disc (diameter ~95% of canvas) with centered #FFD700 tryzub at 60% of disc
+roundel_128.png | 128x128 | 74.66% | Solid #0057B7 disc (diameter ~95% of canvas) with centered #FFD700 tryzub at 60% of disc
+roundel_256.png | 256x256 | 73.57% | Solid #0057B7 disc (diameter ~96% of canvas) with centered #FFD700 tryzub at 60% of disc, center pixel #FFD700
+stencil_64.png | 64x64 | 25.39% | Tryzub as flat mono #FFD700 stencil silhouette, opaque fill, transparent background
+stencil_128.png | 128x128 | 21.74% | Tryzub as flat mono #FFD700 stencil silhouette, opaque fill, transparent background

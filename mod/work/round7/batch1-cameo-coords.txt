@@ -1,0 +1,9 @@
+ukr_upg_mig|125,151,185,199
+ukr_unit_recon|249,151,309,199
+UkrSURebel|63,201,123,249
+UkrSUSaboteur|187,201,247,249
+UkrSUWorker|249,251,309,299
+UkrSUHijacker|249,151,309,199
+UkrSAScout|249,1,309,49
+UkrSASpGunship|311,1,371,49
+UkrSUGPS01|125,151,185,199

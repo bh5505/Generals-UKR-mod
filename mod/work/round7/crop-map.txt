@@ -1,0 +1,9 @@
+UkrSAScout|mod\work\round7\out\UkrSAScout.jpg
+UkrSASpGunship|mod\work\round7\out\UkrSASpGunship.jpg
+UkrSUGPS01|mod\work\round7\out\UkrSUGPS01.jpg
+UkrSUHijacker|mod\work\round7\out\UkrSUHijacker.jpg
+UkrSURebel|mod\work\round7\out\UkrSURebel.jpg
+UkrSUSaboteur|mod\work\round7\out\UkrSUSaboteur.jpg
+UkrSUWorker|mod\work\round7\out\UkrSUWorker.jpg
+ukr_unit_recon|mod\work\round7\out\ukr_unit_recon.jpg
+ukr_upg_mig|mod\work\round7\out\ukr_upg_mig.jpg

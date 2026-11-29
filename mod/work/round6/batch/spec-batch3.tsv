@@ -1,0 +1,12 @@
+# batch 3 spec: 3 artillery + 3 drone portraits + 4 aircraft/relay cameos
+# name	src	L	T	R	B	sheet
+UkrSAArtillery	mod\work\round6\batch\src\artillery.jpg	63	1	123	49	ukr_ui_cameos.tga
+UkrSUScudLauncher	mod\work\round6\batch\src\scudlauncher.jpg	311	201	371	249	ukr_ui_cameos.tga
+UkrSUScudStorm	mod\work\round6\batch\src\scudstorm.jpg	373	201	433	249	ukr_ui_cameos.tga
+UkrSABattleDrone	mod\work\round6\batch\src\battledrone.jpg	125	1	185	49	ukr_ui_cameos.tga
+UkrSAScout	mod\work\round6\batch\src\scout.jpg	249	1	309	49	ukr_ui_cameos.tga
+UkrSASpGunship	mod\work\round6\batch\src\spgunship.jpg	311	1	371	49	ukr_ui_cameos.tga
+UkrSUGPS01	mod\work\round6\batch\src\gpsrelay.jpg	125	151	185	199	ukr_ui_cameos.tga
+UkrPortrait_Bober	mod\work\round6\batch\src\bober.jpg	125	401	245	497	ukr_ui_portraits.tga
+UkrPortrait_ReconDrone	mod\work\round6\batch\src\recondrone.jpg	249	401	369	497	ukr_ui_portraits.tga
+UkrPortrait_Liutyi	mod\work\round6\batch\src\liutyi.jpg	373	401	493	497	ukr_ui_portraits.tga

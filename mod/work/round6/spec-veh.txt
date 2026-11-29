@@ -1,0 +1,8 @@
+mod\work\round6\out\t64.png|T-64 fwd-lt
+mod\work\round6\out\t72.png|T-72 cage fr-rt
+mod\work\round6\out\abrams.png|Abrams broadside
+mod\work\round6\out\trophy.png|Trophy rear-hi
+mod\work\round6\out\cmdcenter.png|CmdPost front
+mod\work\round6\out\officershouse.png|Officers House
+mod\work\round6\out\shtab.png|Shtab dug-in
+mod\work\round6\out\cc-rear.png|CmdPost rear

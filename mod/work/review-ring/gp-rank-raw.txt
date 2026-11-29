@@ -1,0 +1,30 @@
+﻿=== RANK LADDER (base tree) ===
+rank skill         grants   pts   cum   min
+   1     0  SCIENCE_Rank1     1     1     0
+   2   800  SCIENCE_Rank2     1     2  13.3
+   3  1500  SCIENCE_Rank3     1     3    25
+   4  2500  SCIENCE_Rank4     1     4  41.7
+   5  5000  SCIENCE_Rank5     3     7  83.3
+
+TOTAL purchasable science points in a whole match: 7
+
+=== UKRAINE SCIENCES BY REQUIRED RANK ===
+  Rank1: 4 purchasable, 4 pts total
+  Rank3: 13 purchasable, 13 pts total
+  Rank5: 4 purchasable, 4 pts total
+  cost-0 (NOT purchasable): SCIENCE_Ukr
+
+=== What a MINIMUM complete Ukraine build actually needs ===
+  SCIENCE_UkrMotorPool               1 pt
+  SCIENCE_UkrRecon                   1 pt
+  SCIENCE_UkrSalvage                 1 pt
+  SCIENCE_UkrTerritorialDefence      1 pt
+  SCIENCE_UkrDrone1                  1 pt
+  SCIENCE_UkrDrone3                  1 pt
+  SCIENCE_UkrAmmo                    1 pt
+  SCIENCE_UkrArmour                  1 pt
+  SCIENCE_UkrEW                      1 pt
+  SCIENCE_UkrCounterBattery          1 pt
+  SCIENCE_UkrHimars                  1 pt
+  SCIENCE_UkrAir                     1 pt
+  TOTAL                              12 pt  (of 7 available)

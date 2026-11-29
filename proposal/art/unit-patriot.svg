@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" font-family="Arial Narrow, Arial, sans-serif">
+  <rect width="96" height="96" fill="#14160f"/>
+  <rect x="1.5" y="1.5" width="93" height="93" fill="none" stroke="#4a5240" stroke-width="2"/>
+  <path d="M14 12 h8 M18 8 v8 M74 12 h8 M78 8 v8 M14 84 h8 M18 80 v8 M74 84 h8 M78 80 v8" stroke="#8fa476" stroke-width="2"/>
+  <!-- Patriot launcher: 4 tilted canisters on trailer -->
+  <g>
+    <g transform="rotate(-38 34 44)">
+      <rect x="22" y="18" width="24" height="11" rx="3" fill="#5d6b4e" stroke="#20241c" stroke-width="1.5"/>
+      <ellipse cx="46" cy="23.5" rx="3.4" ry="5.5" fill="#39422f" stroke="#20241c" stroke-width="1"/>
+    </g>
+    <g transform="rotate(-38 44 40)">
+      <rect x="32" y="14" width="24" height="11" rx="3" fill="#6b7a5a" stroke="#20241c" stroke-width="1.5"/>
+      <ellipse cx="56" cy="19.5" rx="3.4" ry="5.5" fill="#39422f" stroke="#20241c" stroke-width="1"/>
+    </g>
+    <g transform="rotate(-38 34 56)">
+      <rect x="22" y="52" width="24" height="11" rx="3" fill="#6b7a5a" stroke="#20241c" stroke-width="1.5"/>
+      <ellipse cx="46" cy="57.5" rx="3.4" ry="5.5" fill="#39422f" stroke="#20241c" stroke-width="1"/>
+    </g>
+    <g transform="rotate(-38 44 60)">
+      <rect x="32" y="56" width="24" height="11" rx="3" fill="#5d6b4e" stroke="#20241c" stroke-width="1.5"/>
+      <ellipse cx="56" cy="61.5" rx="3.4" ry="5.5" fill="#39422f" stroke="#20241c" stroke-width="1"/>
+    </g>
+    <!-- mount + trailer -->
+    <rect x="26" y="40" width="26" height="20" fill="#3d4338" stroke="#20241c" stroke-width="1.5"/>
+    <path d="M20 66 L64 66 L70 74 L16 74 Z" fill="#4a5240" stroke="#20241c" stroke-width="1.5"/>
+    <circle cx="28" cy="78" r="6" fill="#20241c" stroke="#8fa476" stroke-width="2"/>
+    <circle cx="58" cy="78" r="6" fill="#20241c" stroke="#8fa476" stroke-width="2"/>
+    <!-- radar dish -->
+    <path d="M74 30 a10 10 0 0 1 10 10" fill="none" stroke="#9fb4d8" stroke-width="2.5"/>
+    <circle cx="79" cy="31" r="2" fill="#9fb4d8"/>
+  </g>
+  <text x="48" y="89" text-anchor="middle" font-size="8" letter-spacing="1" fill="#cfd4c4">PATRIOT BATTERY</text>
+</svg>

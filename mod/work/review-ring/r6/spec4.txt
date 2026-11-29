@@ -1,0 +1,4 @@
+Shipped GEN cameo  T-64|mod\work\round6\out\t64.png
+Shipped GEN cameo  T-72|mod\work\round6\out\t72.png
+RENDER cell  T-64|mod\work\ui\render\cells\T64_120.tga
+RENDER cell  T-72|mod\work\ui\render\cells\T72_120.tga

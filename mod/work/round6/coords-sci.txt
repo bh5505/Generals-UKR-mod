@@ -1,0 +1,10 @@
+ukr_sci_fpv|311,151,371,199
+ukr_sci_salvage|311,101,371,149
+ukr_sci_fibre|63,151,123,199
+ukr_sci_ammo|373,101,433,149
+ukr_sci_armour|435,101,495,149
+ukr_sci_counterbattery|1,151,61,199
+ukr_sci_repair2|435,51,495,99
+ukr_upg_mig|125,151,185,199
+ukr_unit_recon|249,151,309,199
+ukr_good_sci_recon|1,1,61,49

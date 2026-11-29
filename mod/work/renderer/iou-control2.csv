@@ -1,0 +1,5 @@
+"control","iou","expected","pass"
+"self","1","1.000","True"
+"flipped","0.525","<0.90","True"
+"T64vT72","0.999",">0.95","True"
+"downscaled","0.946",">0.90","True"

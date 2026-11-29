@@ -1,0 +1,37 @@
+## Picker capture v3: walk the Army dropdown's own scroll arrow (measured at
+## client ~480,195 for "down" on the open dropdown at 800x600) to reach the
+## Ukraine general entries, then capture while the list is still open.
+size:0
+wait:1200
+nav:664,134
+wait:4500
+click:673,294
+wait:2500
+click:673,294
+wait:5500
+click:672,251
+wait:2500
+click:672,251
+wait:6000
+click:343,143
+wait:2500
+click:480,195
+wait:900
+click:480,195
+wait:900
+click:480,195
+wait:900
+click:480,195
+wait:900
+click:480,195
+wait:900
+click:480,195
+wait:1200
+shot:PK3-a
+click:480,195
+wait:900
+click:480,195
+wait:900
+click:480,195
+wait:1200
+shot:PK3-b

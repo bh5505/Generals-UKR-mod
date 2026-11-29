@@ -1,0 +1,23 @@
+{
+ "file": "EvaCAND_Ukr_Yes.wav",
+ "spoken": "Yes",
+ "speaker": "Volodymyr Zelenskyy",
+ "source": "Wikimedia Commons, \"Nancy Pelosi - His Excellency, President Volodymyr Zelenskyy Gives an Address to a Joint Meeting of Congress.webm\"",
+ "source_url": "https://commons.wikimedia.org/wiki/File:Nancy_Pelosi_-_His_Excellency,_President_Volodymyr_Zelenskyy_Gives_an_Address_to_a_Joint_Meeting_of_Congress.webm",
+ "source_event": "Address to a Joint Meeting of the US Congress, 2022-12-21",
+ "license": "Public domain (US Congress / CSPAN feed, via Wikimedia Commons)",
+ "source_span_s": [
+  2071.58,
+  2072.28
+ ],
+ "utterance_context": "standalone \"Yes.\" (a real answer, not a splice across words)",
+ "duration_s": 0.7,
+ "sample_rate_hz": 22050,
+ "channels": 1,
+ "bits_per_sample": 16,
+ "rms_dbfs": -21.35,
+ "peak_dbfs": -1.0,
+ "approx_snr_db": 27.0,
+ "asr_verification": "Yes.",
+ "processing": "ffmpeg decode -> mono 22.05 kHz -> 80 Hz highpass -> 6 ms fade -> peak-normalise to -1 dBFS"
+}

@@ -1,0 +1,5 @@
+C:\Users\libby\Default Project\mod\work\round6\before-t72.png|BEFORE T-72/T-64/Abrams/Trophy
+C:\Users\libby\Default Project\mod\uk\Art\Textures\ukr_port_t64.tga|AFTER T-64
+C:\Users\libby\Default Project\mod\uk\Art\Textures\ukr_port_t72.tga|AFTER T-72
+C:\Users\libby\Default Project\mod\uk\Art\Textures\ukr_port_abrams.tga|AFTER Abrams
+C:\Users\libby\Default Project\mod\uk\Art\Textures\ukr_port_trophy.tga|AFTER Trophy

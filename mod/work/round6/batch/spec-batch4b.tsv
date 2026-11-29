@@ -1,0 +1,5 @@
+# batch 4b: the last 3 cells (MigArmor, sci_repair, act_repair)
+# name	src	L	T	R	B	sheet
+UkrSSMigArmor	mod\work\round6\batch\src\migarmor.jpg	1	101	61	149	ukr_ui_cameos.tga
+ukr_sci_repair	mod\work\round6\batch\src\sci_repair.jpg	63	1	123	49	ukr_ui_sci60.tga
+ukr_act_repair	mod\work\round6\batch\src\act_repair.jpg	187	151	247	199	ukr_ui_sci60.tga

@@ -1,0 +1,123 @@
+﻿
+file             line name                           sounds                                                            
+----             ---- ----                           ------                                                            
+SoundEffects.ini  271 GUILogoSelect                  ulogosel                                                          
+SoundEffects.ini 1273 CommandCenterUSASelect         bcmasela                                                          
+SoundEffects.ini 1280 CommandCenterChinaSelect       bcmcsela                                                          
+SoundEffects.ini 1287 CommandCenterGLASelect         bcmgsela                                                          
+SoundEffects.ini 1294 WarFactoryUSASelect            bwaasela                                                          
+SoundEffects.ini 1301 WarFactoryChinaSelect          bwacsela                                                          
+SoundEffects.ini 1308 WarFactoryGLASelect            bwagsela                                                          
+SoundEffects.ini 1315 BarracksUSASelect              bbaasela                                                          
+SoundEffects.ini 1322 BarracksChinaSelect            bbacsela                                                          
+SoundEffects.ini 1329 BarracksGLASelect              bbagsela                                                          
+SoundEffects.ini 1336 SupplyCenterUSASelect          bsuasela                                                          
+SoundEffects.ini 1343 SupplyCenterChinaSelect        bsucsela                                                          
+SoundEffects.ini 1350 SupplyCenterGLASelect          bsugsela                                                          
+SoundEffects.ini 1357 ColdFusionReactorSelect        bcolsela                                                          
+SoundEffects.ini 1364 NuclearReactorSelect           bnursela                                                          
+SoundEffects.ini 1371 UndergroundGeneratorSelect     bundsela                                                          
+SoundEffects.ini 1378 AirfieldUSASelect              baiasela                                                          
+SoundEffects.ini 1385 AirfieldChinaSelect            baicsela                                                          
+SoundEffects.ini 1392 StrategyCenterSelect           bstrsela                                                          
+SoundEffects.ini 1496 PropagandaCenterSelect         bprosela                                                          
+SoundEffects.ini 1504 SupplyDropZoneSelect           bsupsela                                                          
+SoundEffects.ini 1512 PalaceSelect                   bpalsela                                                          
+SoundEffects.ini 1519 BunkerSelect                   bbunsela                                                          
+SoundEffects.ini 1526 DetentionCampSelect            bdetsela                                                          
+SoundEffects.ini 1533 ParticleCannonSelect           bparsela                                                          
+SoundEffects.ini 1540 PatriotBatterySelect           bpatsela                                                          
+SoundEffects.ini 1547 StingerSiteSelect              bstisela                                                          
+SoundEffects.ini 1554 ScudStormSelect                bscusela                                                          
+SoundEffects.ini 1561 PrisonSelect                   bprisela                                                          
+SoundEffects.ini 1568 NuclearMissileSelect           bnumsela                                                          
+SoundEffects.ini 1575 SpeakerTowerSelect             bspesela bspeselb bspeselc                                        
+SoundEffects.ini 1583 TunnelNetworkSelect            btunsela                                                          
+SoundEffects.ini 1591 GattlingCannonSelect           bgatsela                                                          
+SoundEffects.ini 1598 BlackMarketSelect              bblasela                                                          
+SoundEffects.ini 2969 ConvoyTruckSelect              vconsela vconselb                                                 
+SoundEffects.ini 6803 SentryDroneVoiceSelect         vsensela vsenselb vsenselc vsenseld                               
+SoundEffects.ini 7094 FakeBuildingSelect             bfaksela                                                          
+SoundEffects.ini 7101 FireBaseSelect                 bfirsela                                                          
+SoundEffects.ini 7108 InternetCenterSelect           bintsela                                                          
+Voice.ini          15 RangerVoiceSelect              iransea iranseb iransec iransee iransef                           
+Voice.ini         160 MissileDefenderVoiceSelect     imisseb imissec imissed imissee imissef                           
+Voice.ini         241 CrusaderTankVoiceSelect        vcrusea vcruseb vcrusec vcrused vcrusee                           
+Voice.ini         294 TomahawkVoiceSelect            vtomseb vtomsec vtomsed vtomsee vtomsef                           
+Voice.ini         356 RaptorVoiceSelect              vrapsea vrapseb vrapsec vrapsed vrapsee vrapsef                   
+Voice.ini         456 ComancheVoiceSelect            vcomsea vcomseb vcomsed vcomsee ;vcomsec                          
+Voice.ini         542 ChinookVoiceSelect             vchisea vchiseb vchisec vchised vchisee vchisef                   
+Voice.ini         628 AuroraBomberVoiceSelect        vaursea vaurseb vaursec vaursed vaursee vaursef                   
+Voice.ini         718 AmbulanceVoiceSelect           vambsea vambseb vambsec vambsed vambsee vambsef                   
+Voice.ini         781 HumveeVoiceSelect              vhumsea vhumseb vhumsef vhulsec;vhumsec vhumsed vhumsee           
+Voice.ini         849 ColonelBurtonVoiceSelect       icolsea icolseb icolsec icolsee icolsef icolseg icolseh           
+Voice.ini         971 DozerUSAVoiceSelect            vdousea vdouseb vdousec vdoused vdousee vdousef vdouseg vdouseh...
+Voice.ini        1042 PaladinTankVoiceSelect         vpalsea vpalseb vpalsec vpalsed vpalsee vpalsef                   
+Voice.ini        1090 PathfinderVoiceSelect          ipatsea ipatseb ipatsec ipatsed ipatsee                           
+Voice.ini        1157 StealthFighterVoiceSelect      vstesea vsteseb vstesec vstesed vstesee vstesef                   
+Voice.ini        1236 PilotVoiceSelect               ipilsea ipilseb ipilsec ipilsed ipilsee ipilsef                   
+Voice.ini        1293 POWTruckUSAVoiceSelect         vpousea vpouseb vpousec vpoused vpousee                           
+Voice.ini        1342 RedGuardVoiceSelect            iredsea iredseb iredsec iredsed iredsee iredsef                   
+Voice.ini        1499 TankHunterVoiceSelect          itansea itanseb itansec itansed itansee                           
+Voice.ini        1574 BattleMasterTankVoiceSelect    vbatsea vbatseb vbatsec vbatsed vbatsee                           
+Voice.ini        1628 InfernoCannonVoiceSelect       vinfsea vinfseb vinfsec vinfsed vinfsee                           
+Voice.ini        1668 MigVoiceSelect                 vmigsea vmigseb vmigsec vmigsed vmigsee                           
+Voice.ini        1755 DragonTankVoiceSelect          vdrasea vdraseb vdrasec vdrased vdrasee vdrasef                   
+Voice.ini        1819 HackerVoiceSelect              ihacsea ihacseb ihacsec ihacsed ihacsee                           
+Voice.ini        1913 TroopCrawlerVoiceSelect        vtrosea vtroseb vtrosec vtrosed vtrosee                           
+Voice.ini        1977 OverlordTankVoiceSelect        vovesea voveseb vovesec vovesee vovesef voveseg vovecra ;vovesed  
+Voice.ini        2071 GattlingTankVoiceSelect        vgatsea vgatseb vgatsed vgatsee                                   
+Voice.ini        2126 BlackLotusVoiceSelect          iblasea iblaseb iblasec  iblased iblasee                          
+Voice.ini        2258 SupplyTruckVoiceSelect         vsupsea vsupseb vsupsec vsupsed vsupsee                           
+Voice.ini        2308 DozerChinaVoiceSelect          vdocsea vdocseb vdocsec vdocsed vdocsee                           
+Voice.ini        2377 NukeCannonVoiceSelect          vnuksea vnukseb vnuksed vnuksee                                   
+Voice.ini        2431 POWTruckChinaVoiceSelect       vpocsed vpocsee vpocred ;vpocsea vpocseb                          
+Voice.ini        2485 RebelVoiceSelect               irebsea irebseb irebsec irebsed irebsee irebsef irebseg           
+Voice.ini        2653 TerroristVoiceSelect           itersea iterseb itersec itersee itersef                           
+Voice.ini        2718 CarBombVoiceSelect             vcarsea vcarseb vcarsec vcarsed vcarsee vcarsef                   
+Voice.ini        2742 ScorpionTankVoiceSelect        vscosea vscoseb vscosec vscosed vscosee                           
+Voice.ini        2819 RocketBuggyVoiceSelect         vrocsea vrocseb vrocsec vrocsed vrocsee vrocsef                   
+Voice.ini        2874 RadarVanVoiceSelect            vradsea vradseb vradsec vradsed vradsee                           
+Voice.ini        2915 ToxinTractorVoiceSelect        vtoxsea vtoxseb vtoxsec vtoxsed vtoxsee vtoxsef                   
+Voice.ini        2977 TechnicalVoiceSelect           vtecsea vtecseb vtecsec vtecsed vtecsee vtecsef                   
+Voice.ini        3044 BombTruckVoiceSelect           vbomsea vbomseb vbomsec vbomsed vbomsee vbomsef                   
+Voice.ini        3122 QuadCannonVoiceSelect          vquasea vquaseb vquasec vquased vquasef                           
+Voice.ini        3178 WorkerVoiceSelect              iworsea iworseb iworsec iworsed iworsee iworsef iworseg iworsei   
+Voice.ini        3319 HijackerVoiceSelect            ihijsea ihijseb ihijsec ihijsed ihijsee                           
+Voice.ini        3414 JarmenKellVoiceSelect          ijarsea ijarseb ijarsed ijarsee                                   
+Voice.ini        3489 ScudLauncherVoiceSelect        vscusea vscuseb vscusec vscused vscusee vscusef                   
+Voice.ini        3545 MarauderTankVoiceSelect        vmarsea vmarseb vmarsec vmarsed vmarsee                           
+Voice.ini        3594 POWTruckGLAVoiceSelect         vpogsea vpogseb vpogsec vpogsed vpogsee                           
+Voice.ini        3643 RPGTrooperVoiceSelect          irpgsea irpgseb irpgsec irpgsee irpgseg ;irpgsed irpgseh          
+Voice.ini        3724 AngryMobVoiceSelect            iangsela iangselb iangselc iangseld                               
+Voice.ini        3762 StingerSoldierVoiceSelect                                                                        
+Voice.ini        3797 ConvoyTruckVoiceSelect         vconsea vconseb vconsec vconsed vconsee vconsef vconseg           
+Voice.ini        4485 CIAAgentVoiceSelect            iciasea iciaseb iciasec iciased iciasee                           
+Voice.ini        4550 POWVoiceSelect                 ipowsea ipowseb ipowsec ipowsed ipowsee                           
+Voice.ini        4578 SaboteurVoiceSelect            isabseb isabsec isabsed isabsee                                   
+Voice.ini        4627 AvengerVoiceSelect             vavesea vaveseb vavesec vavesee                                   
+Voice.ini        4668 BattleBusVoiceSelect           vbussea vbusseb vbussec                                           
+Voice.ini        4716 CombatCycleVoiceSelect         vcycsea vcycseb vcycsec vcycsed vcycsee                           
+Voice.ini        4759 FrequencyJammerVoiceSelect     vfreseb vfresec vfresed vfresee                                   
+Voice.ini        4792 HelixVoiceSelect               vhelsea vhelseb vhelsec vhelsed vhelsee                           
+Voice.ini        4913 ListeningOutpostVoiceSelect    vlissea vlisseb vlissec vlissed                                   
+Voice.ini        4963 MicrowaveTankVoiceSelect       vmicseb vmicsec vmicsed vmicsee                                   
+Voice.ini        4996 BattleshipVoiceSelect          vshisea vshiseb vshisec                                           
+Voice.ini        5020 AircraftCarrierVoiceSelect     vairsea vairseb vairsec                                           
+Voice.ini        5044 SpectreGunshipVoiceSelect      vspesea vspeseb vspesec vspesed vspesee vspesef                   
+Voice.ini        5092 SUVVoiceSelect                 vconsec vconsef vconmob                                           
+Voice.ini        5256 KingRaptorVoiceSelect          vrapsea vrapseb vrapsec vrapsed vrapsee vrapsef vrakseb vraksec...
+Voice.ini        5276 FuelAirAuroraVoiceSelect       vaursea vaurseb vaursec vaursed vaursee vaursef vaufsea vaufseb   
+Voice.ini        5305 CombatChinookVoiceSelect       vchisea vchiseb vchisec vchised vchisee vchisef vchcseb vchcsec   
+Voice.ini        5334 LaserCrusaderVoiceSelect       vcrusea vcruseb vcrusec vcrused vcrusee vcrlseb vcrlsec           
+Voice.ini        5358 AssaultTroopCrawlerVoiceSelect vtrosea vtroseb vtrosec vtrosed vtrosee vtrasea vtrasec           
+Voice.ini        5385 SuperHackerVoiceSelect         ihacsea ihacseb ihacsec ihacsed ihacsee ihasseb ihassec ihassed   
+Voice.ini        5434 ToxinRebelVoiceSelect          irebsea irebseb irebsec irebsed irebsee irebsef irebseg irbtsea...
+Voice.ini        5459 RedMinigunnerVoiceSelect       iredsea iredseb iredsec iredsed iredsee iredsef iremsea iremsec   
+Voice.ini        5485 ToxinRPGTrooperVoiceSelect     irpgsea irpgseb irpgsec irpgsee irpgseg irptseb irptsec           
+Voice.ini        5508 DemoRebelVoiceSelect           irebsea irebseb irebsec irebsed irebsee irebsef irebseg  irbdseb  
+Voice.ini        5548 DemoKellVoiceSelect            ijarsea ijarseb ijarsed ijarsee ijadsea ijadsec                   
+Voice.ini        5579 BossGenTankHunterVoiceSelect   itansea itanseb itansec  itansee ;itansed                         
+Voice.ini        5589 EmperorTankVoiceSelect         voveseb vovesec vovesee voveseg vovecra ;vovesea vovesef          
+
+

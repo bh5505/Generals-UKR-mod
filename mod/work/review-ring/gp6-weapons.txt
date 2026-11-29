@@ -1,0 +1,416 @@
+===== Weapon MarauderTankGun
+  PrimaryDamage = 60.0
+  PrimaryDamageRadius = 5.0
+  AttackRange = 170.0
+  DamageType = ARMOR_PIERCING
+  DeathType = NORMAL
+  WeaponSpeed = 300
+  ProjectileObject = MarauderTankShell
+  FireFX = WeaponFX_GenericTankGunNoTracer
+  RadiusDamageAffects = ALLIES ENEMIES NEUTRALS
+  DelayBetweenShots = 2000
+  ClipSize = 0
+  ClipReloadTime = 0
+
+===== Weapon ScorpionTankGun
+  PrimaryDamage = 20.0
+  PrimaryDamageRadius = 5.0
+  AttackRange = 150.0
+  DamageType = ARMOR_PIERCING
+  DeathType = NORMAL
+  WeaponSpeed = 400
+  ProjectileObject = ScorpionTankShell
+  FireFX = WeaponFX_GenericTankGunNoTracerSmall
+  RadiusDamageAffects = ALLIES ENEMIES NEUTRALS
+  DelayBetweenShots = 1000
+  ClipSize = 0
+  ClipReloadTime = 0
+
+===== Weapon ScorpionMissileWeapon
+  PrimaryDamage = 100.0
+  PrimaryDamageRadius = 5.0
+  AttackRange = 150.0
+  MinimumAttackRange = 40.0
+  DamageType = EXPLOSION
+  DeathType = EXPLODED
+  WeaponSpeed = 600
+  ProjectileObject = ScorpionMissile
+  FireFX                      = FX_BuggyMissileIgnition
+  RadiusDamageAffects = ALLIES ENEMIES NEUTRALS
+  DelayBetweenShots = 200
+  ClipSize = 1
+  ClipReloadTime = 15000
+  WeaponBonus = PLAYER_UPGRADE DAMAGE 125%
+
+===== Weapon CrusaderTankGun
+  PrimaryDamage           = 60.0
+  PrimaryDamageRadius     = 5.0
+  AttackRange             = 150.0
+  DamageType              = ARMOR_PIERCING
+  DeathType               = NORMAL
+  WeaponSpeed             = 400
+  ProjectileObject        = GenericTankShell
+  FireFX                  = WeaponFX_GenericTankGunNoTracer
+  RadiusDamageAffects     = ALLIES ENEMIES NEUTRALS
+  DelayBetweenShots       = 2000
+  ClipSize                = 0
+  ClipReloadTime          = 0
+
+===== Weapon TunnelNetworkGun
+  PrimaryDamage = 15.0
+  PrimaryDamageRadius = 0.0
+  AttackRange = 175.0
+  DamageType = SMALL_ARMS
+  DeathType = NORMAL
+  WeaponSpeed = 600
+  ProjectileObject = NONE
+  FireFX = WeaponFX_TechnicalGunFire
+  RadiusDamageAffects = ALLIES ENEMIES NEUTRALS
+  DelayBetweenShots = 250
+  ClipSize = 0
+  ClipReloadTime = 0
+
+===== Weapon GLARebelMachineGun
+  PrimaryDamage         = 5.0
+  PrimaryDamageRadius   = 0.0
+  AttackRange           = 100.0
+  DamageType            = SMALL_ARMS
+  DeathType             = NORMAL
+  WeaponSpeed           = 999999.0
+  ProjectileObject      = NONE
+  FireFX                = WeaponFX_GenericMachineGunFire
+  RadiusDamageAffects   = ALLIES ENEMIES NEUTRALS
+  DelayBetweenShots     = 100
+  ClipSize              = 3
+  ClipReloadTime        = 700
+  WeaponBonus           = PLAYER_UPGRADE DAMAGE 125%
+
+===== Weapon ScudStormWeapon
+  PrimaryDamage = 0
+  PrimaryDamageRadius = 0
+  AttackRange = 999999
+  DamageType = EXPLOSION
+  DeathType = EXPLODED
+  WeaponSpeed = 99999
+  ProjectileObject = ScudStormMissile
+  FireFX = WeaponFX_ScudStormMissile
+  RadiusDamageAffects = ALLIES ENEMIES NEUTRALS
+  DelayBetweenShots = Min:100 Max:1000
+  ClipSize = 9
+  ClipReloadTime = 10000
+  ScatterRadius   = 0;changed to zero, unless you want to soften the results of the table below
+  PreAttackDelay = 3000
+  PreAttackType = PER_CLIP
+  AcceptableAimDelta = 180
+
+===== Weapon RaptorJetMissileWeapon
+  PrimaryDamage               = 100.0
+  PrimaryDamageRadius         = 5.0
+  AttackRange                 = 320
+  MinimumAttackRange          = 100.0
+  AcceptableAimDelta          = 30
+  DamageType                  = JET_MISSILES
+  DeathType                   = EXPLODED
+  WeaponSpeed                 = 1000
+  ProjectileObject            = RaptorJetMissile
+  FireFX                      = None
+  RadiusDamageAffects         = ALLIES ENEMIES NEUTRALS NOT_SIMILAR
+  DelayBetweenShots           = 150
+  ClipSize                    = 4
+  ClipReloadTime              = 8000
+  WeaponBonus                 = PLAYER_UPGRADE DAMAGE 125%
+
+===== Weapon PatriotMissileWeapon
+  PrimaryDamage               = 30.0
+  PrimaryDamageRadius         = 5.0
+  AttackRange                 = 225.0
+  DamageType                  = EXPLOSION
+  DeathType                   = EXPLODED
+  WeaponSpeed                 = 1
+  ProjectileObject            = PatriotMissile
+  FireFX                      = FX_BuggyMissileIgnition
+  RadiusDamageAffects         = ALLIES ENEMIES NEUTRALS
+  DelayBetweenShots           = 250
+  ClipSize                    = 4
+  ClipReloadTime              = 2000
+
+===== Weapon PatriotMissileWeaponAir
+  PrimaryDamage               = 25.0
+  PrimaryDamageRadius         = 5.0
+  AttackRange                 = 350.0
+  DamageType                  = EXPLOSION
+  DeathType                   = EXPLODED
+  WeaponSpeed                 = 600
+  ProjectileObject            = PatriotMissile
+  FireFX                      = FX_BuggyMissileIgnition
+  RadiusDamageAffects         = ALLIES ENEMIES NEUTRALS
+  DelayBetweenShots           = 250
+  ClipSize                    = 4
+  ClipReloadTime              = 2000
+
+===== Weapon PatriotMissileAssistWeapon
+  PrimaryDamage               = 25.0
+  PrimaryDamageRadius         = 5.0
+  AttackRange                 = 450.0
+  DamageType                  = EXPLOSION
+  DeathType                   = EXPLODED
+  WeaponSpeed                 = 600
+  ProjectileObject            = PatriotMissile
+  FireFX                      = FX_BuggyMissileIgnition
+  RadiusDamageAffects         = ALLIES ENEMIES NEUTRALS
+  DelayBetweenShots           = 250
+  ClipSize                    = 4
+  ClipReloadTime              = 1000
+
+===== Weapon TunnelDefenderRocketWeapon
+  PrimaryDamage               = 40.0
+  PrimaryDamageRadius         = 5.0
+  AttackRange                 = 175.0
+  MinimumAttackRange          = 5.0
+  DamageType                  = INFANTRY_MISSILE
+  DeathType                   = EXPLODED
+  WeaponSpeed                 = 600
+  ProjectileObject            = TunnelDefenderMissile
+  RadiusDamageAffects         = ALLIES ENEMIES NEUTRALS
+  ScatterRadius               = 0
+  DelayBetweenShots           = 1000
+  ClipSize                    = 0
+  ClipReloadTime              = 0
+  FireFX                      = None
+  WeaponBonus = PLAYER_UPGRADE DAMAGE 125%
+
+===== Weapon QuadCannonGun
+  PrimaryDamage         = 10.0
+  PrimaryDamageRadius   = 0.0
+  AttackRange           = 150.0
+  DamageType            = SMALL_ARMS
+  DeathType             = NORMAL
+  WeaponSpeed           = 999999.0
+  ProjectileObject      = NONE
+  FireFX                = WeaponFX_QuadCannonGunFire
+  RadiusDamageAffects   = ALLIES ENEMIES NEUTRALS
+  DelayBetweenShots     = 100
+  ClipSize              = 0
+  ClipReloadTime        = 0
+  WeaponBonus           = PLAYER_UPGRADE DAMAGE 125%
+
+===== Weapon QuadCannonGunAir
+  PrimaryDamage         = 5.0
+  PrimaryDamageRadius   = 0.0
+  AttackRange           = 350.0
+  DamageType            = SMALL_ARMS
+  DeathType             = NORMAL
+  WeaponSpeed           = 999999.0
+  ProjectileObject      = NONE
+  FireFX                = WeaponFX_QuadCannonGunFire
+  RadiusDamageAffects   = ALLIES ENEMIES NEUTRALS
+  DelayBetweenShots     = 100
+  ClipSize              = 0
+  ClipReloadTime        = 0
+  WeaponBonus           = PLAYER_UPGRADE DAMAGE 125%
+
+===== Weapon TroopCrawlerAssault
+  PrimaryDamage = 0.00001
+  PrimaryDamageRadius = 0.0
+  AttackRange = 175.0
+  DamageType = DEPLOY
+  DeathType = NORMAL
+  WeaponSpeed = 0
+  ProjectileObject = NONE
+  FireFX = None
+  RadiusDamageAffects = ALLIES ENEMIES NEUTRALS
+  DelayBetweenShots = 1000
+  ClipSize = 0
+  ClipReloadTime = 0
+  AcceptableAimDelta = 180
+
+===== Weapon SCUDLauncherGunExplosive
+  PrimaryDamage               = 300.0
+  PrimaryDamageRadius         = 50.0
+  AttackRange                 = 350.0
+  MinimumAttackRange          = 200.0
+  PreAttackDelay              = 500
+  PreAttackType               = PER_SHOT
+  DamageType                  = EXPLOSION
+  DeathType                   = EXPLODED
+  FireFX                      = FX_ScudLauncherIgnition
+  ProjectileObject            = SCUDMissile
+  RadiusDamageAffects         = ALLIES ENEMIES NEUTRALS NOT_SIMILAR
+  DelayBetweenShots           = 1
+  ClipSize                    = 1
+  ClipReloadTime              = 10000
+  WeaponBonus = PLAYER_UPGRADE DAMAGE 125%
+
+===== Weapon NapalmMissileWeapon
+  PrimaryDamage               = 75.0
+  PrimaryDamageRadius         = 5.0
+  DamageType                  = JET_MISSILES
+  DeathType                   = BURNED
+  AttackRange                 = 320.0
+  MinimumAttackRange          = 80.0
+  ProjectileObject            = NapalmMissile
+  FireFX                      = WeaponFX_NapalmMissile
+  RadiusDamageAffects         = ALLIES ENEMIES NEUTRALS NOT_SIMILAR
+  AcceptableAimDelta          = 30
+  DelayBetweenShots           = 300
+  ClipSize                    = 2
+  ClipReloadTime              = 8000
+  DamageDealtAtSelfPosition   = Yes
+
+===== Weapon BlackNapalmMissileWeapon
+  PrimaryDamage               = 75.0
+  PrimaryDamageRadius         = 5.0
+  DamageType                  = EXPLOSION
+  DeathType                   = EXPLODED
+  AttackRange                 = 320.0
+  MinimumAttackRange          = 80.0
+  ProjectileObject            = NapalmMissile
+  FireFX                      = WeaponFX_NapalmMissile
+  RadiusDamageAffects         = ALLIES ENEMIES NEUTRALS NOT_SIMILAR
+  AcceptableAimDelta          = 30
+  DelayBetweenShots           = 300
+  ClipSize                    = 2
+  ClipReloadTime              = 2000
+  DamageDealtAtSelfPosition   = Yes
+
+===== Weapon GLAAngryMobNexusHarmlessWeapon
+  PrimaryDamage = 0.001
+  PrimaryDamageRadius = 0.0
+  AttackRange = 90.0
+  DamageType = UNRESISTABLE
+  DeathType = NORMAL
+  WeaponSpeed = 999999.0
+  ProjectileObject = NONE
+  FireFX = NONE
+  RadiusDamageAffects = ALLIES ENEMIES NEUTRALS
+  DelayBetweenShots = 99999
+  ClipSize = 0
+  ClipReloadTime = 0
+  WeaponBonus = PLAYER_UPGRADE DAMAGE 125%
+
+===== Weapon WorkerMineDisarmingWeapon
+  PrimaryDamage = 1.0
+  AttackRange = 5.0
+  DamageType = DISARM
+  DeathType = NORMAL
+  ProjectileObject = NONE
+  FireFX = WeaponFX_WorkerMineDisarming
+  DelayBetweenShots = 1000
+  ClipSize = 0
+  ClipReloadTime = 0
+  PreAttackDelay = 1000
+  PreAttackType = PER_SHOT
+
+===== Weapon SuicideWeapon
+  LeechRangeWeapon = Yes
+  AttackRange = 1.0
+  PrimaryDamage = 999999.0
+  PrimaryDamageRadius = 1.0
+  DamageDealtAtSelfPosition = Yes
+  RadiusDamageAffects = SELF SUICIDE
+  DamageType = EXPLOSION
+  DeathType = SUICIDED
+  WeaponSpeed = 99999.0
+  DelayBetweenShots = 0
+  ClipSize = 1
+  ClipReloadTime = 0
+
+===== Weapon TerroristSuicideWeapon
+  LeechRangeWeapon = Yes
+  AttackRange = 1.0
+  PrimaryDamage = 999999.0
+  PrimaryDamageRadius = 1.0
+  DamageDealtAtSelfPosition = Yes
+  RadiusDamageAffects = SELF SUICIDE
+  DamageType = EXPLOSION
+  DeathType = SUICIDED
+  WeaponSpeed = 99999.0
+  DelayBetweenShots = 0
+  ClipSize = 1
+  ClipReloadTime = 0
+
+===== Weapon Ukr_FPVDroneAttackWeapon
+  LeechRangeWeapon          = Yes
+  AttackRange               = 8.0
+  PrimaryDamage             = 999999.0
+  PrimaryDamageRadius       = 1.0
+  DamageDealtAtSelfPosition = Yes
+  RadiusDamageAffects       = SELF SUICIDE
+  DamageType                = EXPLOSION
+  DeathType                 = SUICIDED
+  WeaponSpeed               = 99999.0
+  DelayBetweenShots          = 0
+  ClipSize                  = 1
+  ClipReloadTime            = 0
+
+===== Weapon Ukr_BoberAttackWeapon
+  LeechRangeWeapon          = Yes
+  AttackRange               = 30.0
+  PrimaryDamage             = 999999.0
+  PrimaryDamageRadius       = 1.0
+  DamageDealtAtSelfPosition = Yes
+  RadiusDamageAffects       = SELF SUICIDE
+  DamageType                = EXPLOSION
+  DeathType                 = SUICIDED
+  WeaponSpeed               = 99999.0
+  DelayBetweenShots          = 0
+  ClipSize                  = 1
+  ClipReloadTime            = 0
+
+===== Weapon Ukr_LiutyiStrikeWarhead
+  PrimaryDamage             = 260.0
+  PrimaryDamageRadius       = 40.0
+  AttackRange               = 2222.0
+  AcceptableAimDelta        = 180.0
+  DamageType                = EXPLOSION
+  DeathType                 = EXPLODED
+  WeaponSpeed               = 999.0
+  ProjectileObject          = SpectreHowitzerShell
+  FireFX                    = WeaponFX_GenericTankGunNoTracer
+  RadiusDamageAffects       = ALLIES ENEMIES NEUTRALS
+  DelayBetweenShots         = 1500
+  ClipSize                  = 0
+  ClipReloadTime            = 0
+
+===== Weapon Ukr_T64APGun
+  PrimaryDamage           = 75.0
+  PrimaryDamageRadius     = 5.0
+  AttackRange             = 150.0
+  DamageType              = ARMOR_PIERCING
+  DeathType               = NORMAL
+  WeaponSpeed             = 400
+  ProjectileObject        = GenericTankShell
+  FireFX                  = WeaponFX_GenericTankGunNoTracer
+  RadiusDamageAffects     = ALLIES ENEMIES NEUTRALS
+  DelayBetweenShots       = 2000
+  ClipSize                = 0
+  ClipReloadTime          = 0
+
+===== Weapon Ukr_QuadCannonGunCB
+  PrimaryDamage         = 10.0
+  PrimaryDamageRadius   = 0.0
+  AttackRange           = 188.0
+  DamageType            = SMALL_ARMS
+  DeathType             = NORMAL
+  WeaponSpeed           = 999999.0
+  ProjectileObject      = NONE
+  FireFX                = WeaponFX_QuadCannonGunFire
+  RadiusDamageAffects   = ALLIES ENEMIES NEUTRALS
+  DelayBetweenShots     = 100
+  ClipSize              = 0
+  ClipReloadTime        = 0
+
+===== Weapon Ukr_QuadCannonGunCBAir
+  PrimaryDamage         = 5.0
+  PrimaryDamageRadius   = 0.0
+  AttackRange           = 438.0
+  DamageType            = SMALL_ARMS
+  DeathType             = NORMAL
+  WeaponSpeed           = 999999.0
+  ProjectileObject      = NONE
+  FireFX                = WeaponFX_QuadCannonGunFire
+  RadiusDamageAffects   = ALLIES ENEMIES NEUTRALS
+  DelayBetweenShots     = 100
+  ClipSize              = 0
+  ClipReloadTime        = 0
+

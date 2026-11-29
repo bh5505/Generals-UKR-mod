@@ -1,0 +1,132 @@
+Ukraine faction mod - generation report (architect v2)
+Generated: 2026-11-26 09:33:45 by tools/ModGen.ps1
+
+=== output files (line count / block count) ===
+  UkraineSpecialPower.ini                            62 lines,   5 blocks
+  UkraineCommandSet.ini                             305 lines,  30 blocks
+  UkraineCommandButton.ini                          479 lines,  48 blocks
+  UkraineOCL.ini                                    116 lines,   8 blocks
+  UkraineControlBarScheme.ini                       357 lines,   4 blocks
+  UkraineFaction.ini                              21347 lines,  65 blocks
+  UkraineHandwrittenButtons.ini + Science\UkraineScience.ini (hand-written, not generated; 12 blocks counted in verification)
+
+=== HARD ERRORS: 0 ===
+
+=== substitutions / missing sources ===
+  [S] Indexed 135 base files -> 3988 blocks.
+  [S] Auto-clone button set: 48 buttons (scan of CS sources + force list - shared/SKIP).
+  [S] SUBSTITUTION: 'GLAInfantryRPGTrooper' has no base block; closest match 'GLAInfantryTunnelDefender' used (button 'GLAInfantryRPGTrooper' actually builds 'GLAInfantryTunnelDefender' in base).
+  [S] SUBSTITUTION: 'GLAInfantryAngryMob' has no base block; closest match 'GLAInfantryAngryMobNexus' used (button 'GLAInfantryAngryMob' actually builds 'GLAInfantryAngryMobNexus' in base).
+  [S] STUB: no base CommandSet named 'GLAHoleCommandCenterCommandSet' exists (base holes have NO CommandSet; rebuild comes from RebuildHoleBehavior + hole Prerequisites). Empty stub CS 'Ukr_GLAHoleCommandCenterCommandSet' generated so the mapping row resolves.
+  [S] STUB: no base CommandSet named 'GLAHoleCommandCenterCommandSet' exists (base holes have NO CommandSet; rebuild comes from RebuildHoleBehavior + hole Prerequisites). Empty stub CS 'Ukr_Zel_GLAHoleCommandCenterCommandSet' generated so the mapping row resolves.
+  [S] STUB: no base CommandSet named 'GLAHoleCommandCenterCommandSet' exists (base holes have NO CommandSet; rebuild comes from RebuildHoleBehavior + hole Prerequisites). Empty stub CS 'Ukr_Hrom_GLAHoleCommandCenterCommandSet' generated so the mapping row resolves.
+  [S] STUB: no base CommandSet named 'GLAHoleCommandCenterCommandSet' exists (base holes have NO CommandSet; rebuild comes from RebuildHoleBehavior + hole Prerequisites). Empty stub CS 'Ukr_Melnik_GLAHoleCommandCenterCommandSet' generated so the mapping row resolves.
+
+=== derived sources (row OLD = earlier row NEW) ===
+  [D] Ukr_Zel_GLAWorkerCommandSet  <=  derived from earlier target 'Ukr_GLAWorkerCommandSet' (its FINAL text, post-tweaks)
+  [D] Ukr_Hrom_GLAWorkerCommandSet  <=  derived from earlier target 'Ukr_GLAWorkerCommandSet' (its FINAL text, post-tweaks)
+  [D] Ukr_Melnik_GLAWorkerCommandSet  <=  derived from earlier target 'Ukr_GLAWorkerCommandSet' (its FINAL text, post-tweaks)
+  [D] Ukr_Melnik_GLABarracksCommandSet  <=  derived from earlier target 'Ukr_GLABarracksCommandSet' (its FINAL text, post-tweaks)
+  [D] Ukr_Zel_GLAArmsDealerCommandSet  <=  derived from earlier target 'Ukr_GLAArmsDealerCommandSet' (its FINAL text, post-tweaks)
+  [D] Ukr_Hrom_GLAArmsDealerCommandSet  <=  derived from earlier target 'Ukr_GLAArmsDealerCommandSet' (its FINAL text, post-tweaks)
+  [D] Ukr_Zel_GLACommandCenterCommandSet  <=  derived from earlier target 'Ukr_GLACommandCenterCommandSet' (its FINAL text, post-tweaks)
+  [D] Ukr_Hrom_GLACommandCenterCommandSet  <=  derived from earlier target 'Ukr_GLACommandCenterCommandSet' (its FINAL text, post-tweaks)
+  [D] Ukr_Melnik_GLACommandCenterCommandSet  <=  derived from earlier target 'Ukr_GLACommandCenterCommandSet' (its FINAL text, post-tweaks)
+  [D] Zel_SpecialPowerShortcutUkraine  <=  derived from earlier target 'SpecialPowerShortcutUkraine' (its FINAL text, post-tweaks)
+  [D] Hrom_SpecialPowerShortcutUkraine  <=  derived from earlier target 'SpecialPowerShortcutUkraine' (its FINAL text, post-tweaks)
+  [D] Melnik_SpecialPowerShortcutUkraine  <=  derived from earlier target 'SpecialPowerShortcutUkraine' (its FINAL text, post-tweaks)
+  [D] Hrom_SCIENCE_GLA_CommandSetRank3  <=  derived from earlier target 'Ukraine_SCIENCE_GLA_CommandSetRank3' (its FINAL text, post-tweaks)
+
+=== no-op / redundant tweaks (matched nothing) ===
+  [N] OVERRIDE Ukr_GLACommandCenter token='GLAHoleCommandCenter' (no post-engine occurrence)
+
+=== auto-cloned buttons (48) ===
+  Ukr_Command_ConstructGLASupplyStash Ukr_Command_ConstructGLADemoTrap Ukr_Command_ConstructGLABarracks Ukr_Command_ConstructGLAPalace Ukr_Command_ConstructGLAStingerSite Ukr_Command_ConstructGLABlackMarket Ukr_Command_ConstructGLATunnelNetwork Ukr_Command_ConstructGLAScudStorm Ukr_Command_ConstructGLAArmsDealer Ukr_Command_ConstructGLACommandCenter Ukr_Command_ConstructGLAInfantryRebel Ukr_Command_ConstructGLAInfantryRPGTrooper Ukr_Command_ConstructGLAInfantryTerrorist Ukr_Command_ConstructGLAInfantryAngryMob Ukr_Command_ConstructGLAInfantryHijacker Ukr_Command_ConstructGLAInfantrySaboteur Ukr_Command_ConstructGLATankScorpion Ukr_Command_ConstructGLAVehicleTechnical Ukr_Command_ConstructGLAVehicleRadarVan Ukr_Command_ConstructGLAVehicleQuadCannon Ukr_Command_ConstructGLAVehicleToxinTruck Ukr_Command_ConstructGLAVehicleRocketBuggy Ukr_Command_ConstructGLATankMarauder Ukr_Command_ConstructGLAVehicleBombTruck Ukr_Command_ConstructGLAVehicleScudLauncher Ukr_Command_ConstructGLAVehicleCombatBike Ukr_Command_ConstructGLAVehicleBattleBus Ukr_Command_ConstructGLAWorker Ukr_Command_Ambush Ukr_Command_ScudStorm Ukr_Command_ConstructAmericaJetRaptor Ukr_Command_ConstructAmericaVehicleComanche Ukr_Command_ConstructAmericaJetAurora Ukr_Command_ConstructAmericaJetStealthFighter Ukr_Command_AmbushFromShortcut Ukr_Command_EmergencyRepairFromShortcut Ukr_Command_AnthraxBombFromShortcut Ukr_Command_ScudStormFromShortcut Ukr_Command_RadarVanScanFromShortcut Ukr_Command_SneakAttackFromShortcut Ukr_Command_GPSScramblerFromShortcut Ukr_Command_SpySatelliteScan Ukr_Command_SpySatelliteScanFromShortcut Ukr_Command_SpectreGunship Ukr_Command_SpectreGunshipFromShortcut Ukr_Command_ConstructChinaInfantryBlackLotus Ukr_Command_ConstructAmericaAirfield Ukr_Command_ConstructAmericaPatriotBattery
+
+=== deviations from v2 spec (engine facts discovered in base INIs) ===
+  [1] Holes: GLAHole* are ObjectReskins of GLAHole with NO Side/Prerequisites/RebuildHoleBehavior lines of their own (inherited).
+      Spec "LINE Side -> X" on holes was a no-op on reskin text, so each of the 16 hole reskins gets an INSERTed override block
+      (Side + Prerequisites Object=<own CC> + RebuildHoleBehavior WorkerObjectName=<own worker>) - mirroring base general holes
+      (Demo_GLAHole pattern). Rebuild target association is therefore carried by the hole Prerequisites, not a rebuild button:
+      base holes have NO CommandSet at all (rebuild = RebuildHoleBehavior at runtime).
+  [2] GLAHoleCommandCenterCommandSet (and 3 general rows) have NO base source: no hole CommandSet exists in the base INIs.
+      4 empty stub CS blocks were generated so the mapping rows resolve; they contain no slots (none to reference).
+  [3] GLAInfantryRPGTrooper / GLAInfantryAngryMob: no base objects with those names. Closest match = the object the base
+      barracks button actually builds: GLAInfantryTunnelDefender / GLAInfantryAngryMobNexus. The two auto-cloned buttons
+      get OVERRIDE tweaks so their Object= points at the new clones.
+  [4] Per-general worker objects: spec omitted the CS reference. Engine default would keep the SHARED worker CS, so an
+      OVERRIDE Ukr_GLAWorkerCommandSet -> per-general worker CS was added (both CommandSet lines).
+  [5] Melnik barracks set: spec said INSERT slot 11, but slot 11 is occupied in that set (Command_UpgradeGLARebelCaptureBuilding);
+      used free slot 12 instead.
+  [6] Armory set: spec result order puts HIMARS Battery between slot 9 (ScudLauncher truck) and the slot-10 upgrade; no free
+      integer exists there. Battery placed in freed slot 11, its line inserted BEFORE the slot-10 upgrade line (line order
+      matches spec; slot-number-ordered UI would show it after the upgrade).
+  [7] Ukr_SpecialPowerLiutyi: base donor ALREADY had "RequiredScience = SCIENCE_SpectreGunshipSolo" (spec assumed none).
+      Replaced that line with SCIENCE_UkrDeepStrike instead of INSERTing a second RequiredScience.
+  [8] Base scout-drone build button is OBJECT_UPGRADE (Upgrade_AmericaScoutDrone) with NO Object= line; no button in the base
+      has Object=AmericaVehicleScoutDrone. Hand-written Command_ConstructUkrBober therefore uses a UNIT_BUILD shape with the
+      source icon SAScout.
+  [9] QuadCannon cross-type collision: GLAVehicleQuadCannon is both an Object and a base CommandSet (not a mapping CS row).
+      Name engine renamed the object CommandSet= reference to its own name; a LINE fix restores the base CS reference.
+  [10] FPV/Bober/SpyDrone: base AmericaVehicleScoutDrone / AmericaVehicleSpyDrone have NO Prerequisites block of their own,
+      so a Prerequisites block is INSERTed (before BuildCost for FPV/Bober; before VisionRange for SpyDrone, which has no
+      BuildCost line). Liutyi keeps its base prereq structure but the America object line is deleted and the Ukrainian
+      CC list + SCIENCE_UkrDeepStrike are inserted.
+  [11] Base-CC OVERRIDE GLAHoleCommandCenter -> Ukr_GLAHoleCommandCenter is a redundant safeguard: the name-engine identity
+      default (first mapping row per OLD token) already performs the same rename. Kept for explicitness; expected to show as no-op.
+  [12] Base rows whose NEW is reused as OLD by derived rows (worker/barracks/armory/CC/shortcut/rank-3 sets): the name engine
+      must not rename a block's own identity header - for target T, token T is only ever the block's own (just header-
+      rewritten) name, and the "first row per OLD" fallback would otherwise rename it to the FIRST derived clone
+      (e.g. base worker CS header -> Zel worker set name). The engine now skips tokens equal to the target. The verifier
+      parses the WRITTEN file headers (not in-memory keys) and flags unexpected/duplicate block names, so header drift is a hard error.
+  [13] Base quirk: CommandButton Command_PurchaseScienceRebelAmbush2 (and the 2 Chem variants) have a header indented one space
+      but a column-0 End. The indexer now accepts indented headers and terminates a block at End/END at any indent <= the
+      header indent (column-0 headers: column-0 End only, unchanged).
+  [14] Generator implementation note (host toolchain, not a spec deviation): this PowerShell 5.1.26100 build silently collapses
+      array literals with concatenated elements - @('literal' + $x, ...) - into ONE space-joined string. The generator avoids all
+      such literals (candidate keys and group lists are built via plain concatenation or variable-element arrays).
+
+=== observations (not errors) ===
+  (a) Ukr_Airfield trains BASE America jets (AmericaJetRaptor/Comanche/Aurora/StealthFighter): the auto-cloned airfield build
+      buttons keep their base Object= because the jets are not OBJ mapping rows. Token scan passes (names defined in base),
+      but the jets produced are base America objects, not Ukr clones.
+  (b) Cloned buttons Ukr_Command_AnthraxBombFromShortcut / Ukr_Command_SneakAttackFromShortcut are emitted in the button file
+      but are no longer referenced by any CS slot after the slot deletions (inert definitions).
+  (c) ObjectReskin field/Behavior overrides assumed supported (Side, Prerequisites, RebuildHoleBehavior with same ModuleTag_04);
+      base reskins only override Draw, but the SuperHackers port is permissive.
+  (d) Ukr_Shtab (base TroopCrawler clone) keeps InitialPayload = ChinaInfantryRedguard 8: it spawns BASE China Redguard
+      infantry (shared asset; ChinaInfantryRedguard is not an OBJ mapping row, so the name engine leaves it untouched).
+  (e) Command_ConstructUkrMelnikBarracks reuses the CONTROLBAR:ConstructUkrArmory / CONTROLBAR:ToolTipUkrArmory label keys:
+      the authoritative CSF key list contains no Ukraine Barracks label key. The button is distinguished by its SUBarracks icon.
+
+=== (e) auto-cloned buttons whose Object= is outside output+base ===
+  (none)
+
+=== final DisplayName keys used (all present in CSF key list) ===
+  OBJECT:UkrCommandCenter, OBJECT:UkrPatriot, OBJECT:UkrHimars, OBJECT:UkrHimarsMobile, OBJECT:UkrShtab, OBJECT:UkrSokol,
+  OBJECT:UkrVesna, OBJECT:UkrVolunteer, OBJECT:UkrFPV, OBJECT:UkrBober, OBJECT:UkrReconDrone, OBJECT:UkrLiutyi,
+  OBJECT:UkrMiG, OBJECT:UkrAbrams, OBJECT:UkrAirfield
+  CONTROLBAR:ConstructUkrShtab, CONTROLBAR:ToolTipUkrShtab, CONTROLBAR:ConstructUkrVolunteer, CONTROLBAR:ToolTipUkrVolunteer,
+  CONTROLBAR:ConstructUkrSokol, CONTROLBAR:ToolTipUkrSokol, CONTROLBAR:ConstructUkrVesna, CONTROLBAR:ToolTipUkrVesna,
+  CONTROLBAR:ConstructUkrBober, CONTROLBAR:ToolTipUkrBober, CONTROLBAR:ConstructUkrArmory, CONTROLBAR:ToolTipUkrArmory,
+  CONTROLBAR:UkrDroneSwarm, CONTROLBAR:ToolTipUkrDroneSwarm, CONTROLBAR:UkrLiutyiLaunch, CONTROLBAR:ToolTipUkrLiutyiLaunch,
+  CONTROLBAR:UkrIDCheck, CONTROLBAR:ToolTipUkrIDCheck, CONTROLBAR:ToolTipUkrDeepStrike
+  SCIENCE:UkrDeepStrike
+
+=== donor substitutions (hand-written buttons) ===
+  Command_ConstructUkrShtab                    <- Command_ConstructAmericaAirfield   (ButtonImage SAACommand)
+  Command_ConstructUkrVolunteer                <- Command_ConstructGLAInfantryRebel  (ButtonImage SURebel)
+  Command_ConstructUkrSokol                    <- Command_ConstructGLAInfantryJarmenKell (ButtonImage SUJermanKell1)
+  Command_UkrDroneSwarm + FromShortcut         <- Command_Ambush + FromShortcut      (SSGLAAmbush, SpecialPower=Ukr_SuperweaponDroneSwarm,
+                                                          Science SCIENCE_RebelAmbush1/2/3)
+  Command_PurchaseScienceUkrDeepStrike         <- Command_PurchaseScienceRebelAmbush1 (labels added, SSGLAAmbush)
+  Command_ConstructUkrZelArmory + UkrHromArmory <- Command_ConstructGLAArmsDealer     (SUArmsDealer)
+  Command_ConstructUkrMelnikBarracks           <- Command_ConstructGLABarracks         (SUBarracks)
+  Command_ConstructUkrBober                    <- UNIT_BUILD shape (no base button has Object=AmericaVehicleScoutDrone; icon SAScout)
+
+=== engine-collision / other notable LINE fixes ===
+  (d) Ukr_GAVehicleQuadCannon CommandSet= restored to base GLAVehicleQuadCannon (object/CS name collision; see deviation [9]).
+  (f) Worker set slot 8 (ScudStorm silo) deleted, slot 11 = airfield button (Melnyk: airfield line deleted, slot 12 = barracks).
+  (g) Hrom CC MT_11 OCLSpecialPower: Rally OCLs -> Drone OCLs (ObjectNames=Ukr_FPVDrone, Count 4/6/8 via OCL tweaks).
+  (h) Melnyk CC MT_41 OCLSpecialPower (ID check ping) inserted; Liutyi gunship deployment MT_40 inserted on all three general CCs.
+

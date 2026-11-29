@@ -1,0 +1,30 @@
+﻿PASS: file is pure ASCII (17864 bytes)
+
+=== each SkillSet: cost, order, buyability, names ===
+Ukraine/SkillSet1              n=5 cost=5pt  PASS
+      SCIENCE_UkrMotorPool, SCIENCE_UkrArmour, SCIENCE_UkrAmmo, SCIENCE_UkrEW, SCIENCE_UkrCounterBattery
+Ukraine/SkillSet2              n=5 cost=5pt  PASS
+      SCIENCE_UkrRecon, SCIENCE_UkrDrone1, SCIENCE_UkrDrone3, SCIENCE_EmergencyRepair1, SCIENCE_EmergencyRepair2
+UkraineHrom/SkillSet1          n=5 cost=5pt  PASS
+      SCIENCE_UkrMotorPool, SCIENCE_UkrArmour, SCIENCE_UkrAmmo, SCIENCE_UkrEW, SCIENCE_UkrCounterBattery
+UkraineHrom/SkillSet2          n=5 cost=5pt  PASS
+      SCIENCE_UkrRecon, SCIENCE_UkrDrone1, SCIENCE_UkrDrone3, SCIENCE_EmergencyRepair1, SCIENCE_EmergencyRepair2
+UkraineMelnyk/SkillSet1        n=5 cost=5pt  PASS
+      SCIENCE_UkrMotorPool, SCIENCE_UkrArmour, SCIENCE_UkrAmmo, SCIENCE_UkrEW, SCIENCE_UkrCounterBattery
+UkraineMelnyk/SkillSet2        n=5 cost=5pt  PASS
+      SCIENCE_UkrRecon, SCIENCE_UkrDrone1, SCIENCE_UkrDrone3, SCIENCE_EmergencyRepair1, SCIENCE_EmergencyRepair2
+UkraineZelenskyy/SkillSet1     n=5 cost=5pt  PASS
+      SCIENCE_UkrMotorPool, SCIENCE_UkrArmour, SCIENCE_UkrAmmo, SCIENCE_UkrEW, SCIENCE_UkrCounterBattery
+UkraineZelenskyy/SkillSet2     n=5 cost=5pt  PASS
+      SCIENCE_UkrRecon, SCIENCE_UkrDrone1, SCIENCE_UkrDrone3, SCIENCE_UkrSustainment1, SCIENCE_UkrSustainment2
+
+=== SELF-TEST (injected bad input) ===
+  selftest/cost0         -> caught: cost0
+  selftest/dup           -> caught: dup
+  selftest/order         -> caught: prereq-after
+  selftest/toomany       -> caught: dup,over-budget,over-max,prereq-missing
+  selftest/undefined     -> caught: undefined
+  SELF-TEST: 5 of 5 injected faults caught
+  SELF-TEST PASS
+
+RESULT: PASS

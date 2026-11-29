@@ -1,0 +1,3 @@
+mod\uk\Art\Textures\ZelenskyPortrait_192.tga|Zelenskyy  (UkrZelenskyPortrait192)
+mod\uk\Art\Textures\HromPortrait_192.tga|Hrom  (UkrHromPortrait192)
+mod\uk\Art\Textures\MelnykPortrait_192.tga|Melnyk  (UkrMelnykPortrait192)

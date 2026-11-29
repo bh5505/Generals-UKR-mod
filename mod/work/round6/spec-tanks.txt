@@ -1,0 +1,4 @@
+mod\work\round6\out\ukr_port_t64.tga
+mod\work\round6\out\ukr_port_t72.tga
+mod\work\round6\out\ukr_port_abrams.tga
+mod\work\round6\out\ukr_port_trophy.tga

@@ -1,0 +1,41 @@
+toc entries   : 148   tocEnd=3791   filesize=2013170
+chunk    1 PlayerScriptsList  ver 5 size   1426302 at 3791
+chunk   98 ScriptsPlayers     ver 2 size       364 at 1430103
+chunk   99 ObjectsList        ver 3 size         0 at 1430477
+chunk  100 PolygonTriggers    ver 3 size         4 at 1430487
+chunk  101 ScriptTeams        ver 1 size    582645 at 1430501
+chunk  148 WaypointsList      ver 1 size         4 at 2013156
+PlayerScriptsList: 16 ScriptList entries
+ScriptsPlayers: dictCount=0 nameCount=16 ver=2
+   players[0] = ''
+   players[1] = 'SkirmishAmerica'
+   players[2] = 'SkirmishChina'
+   players[3] = 'SkirmishGLA'
+   players[4] = 'SkirmishAmericaAirForceGeneral'
+   players[5] = 'SkirmishAmericaLaserGeneral'
+   players[6] = 'SkirmishAmericaSuperWeaponGeneral'
+   players[7] = 'SkirmishChinaTankGeneral'
+   players[8] = 'SkirmishChinaNukeGeneral'
+   players[9] = 'SkirmishChinaInfantryGeneral'
+   players[10] = 'SkirmishGLADemolitionGeneral'
+   players[11] = 'SkirmishUkraineZelenskyy'
+   players[12] = 'SkirmishUkraineHrom'
+   players[13] = 'PlyrCivilian'
+   players[14] = 'SkirmishUkraine'
+   players[15] = 'SkirmishUkraineMelnyk'
+  ScriptList[ 0] side='' groups=0 loose=0 scripts=0
+  ScriptList[ 1] side='SkirmishAmerica' groups=32 loose=0 scripts=323
+  ScriptList[ 2] side='SkirmishChina' groups=31 loose=0 scripts=316
+  ScriptList[ 3] side='SkirmishGLA' groups=30 loose=0 scripts=320
+  ScriptList[ 4] side='SkirmishAmericaAirForceGeneral' groups=32 loose=0 scripts=330
+  ScriptList[ 5] side='SkirmishAmericaLaserGeneral' groups=32 loose=0 scripts=328
+  ScriptList[ 6] side='SkirmishAmericaSuperWeaponGeneral' groups=31 loose=0 scripts=326
+  ScriptList[ 7] side='SkirmishChinaTankGeneral' groups=31 loose=0 scripts=321
+  ScriptList[ 8] side='SkirmishChinaNukeGeneral' groups=31 loose=0 scripts=323
+  ScriptList[ 9] side='SkirmishChinaInfantryGeneral' groups=31 loose=0 scripts=326
+  ScriptList[10] side='SkirmishGLADemolitionGeneral' groups=30 loose=0 scripts=317
+  ScriptList[11] side='SkirmishUkraineZelenskyy' groups=0 loose=1 scripts=1
+  ScriptList[12] side='SkirmishUkraineHrom' groups=0 loose=1 scripts=1
+  ScriptList[13] side='PlyrCivilian' groups=7 loose=4 scripts=84
+  ScriptList[14] side='SkirmishUkraine' groups=0 loose=1 scripts=1
+  ScriptList[15] side='SkirmishUkraineMelnyk' groups=0 loose=1 scripts=1

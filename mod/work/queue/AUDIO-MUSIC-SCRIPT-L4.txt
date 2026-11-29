@@ -1,0 +1,66 @@
+# AUDIO-MUSIC-SCRIPT-L4 — in-match Ukraine music (NOT tonight)
+
+**Lane:** `Data\Scripts\SkirmishScripts.scb` is **not an L9 file**. Audio-lead proposes;
+a script owner writes. **Nothing applied.**
+
+**Requested by:** audio-lead, 2026-11-29 (review round 6).
+**Status: blocked, and I am saying so instead of shipping a silent fix.**
+
+## What is actually missing
+
+The load screen is fixable in INI (see `AUDIO-MUSIC-L4.txt`). **In-match music is not.**
+Verified from engine source, not inferred:
+
+- `PlayerTemplate` exposes exactly two music fields, `LoadScreenMusic` and `ScoreScreenMusic`
+  (`GeneralsMD\...\PlayerTemplate.cpp:102-103`). There is **no** in-match music field on a
+  faction. So no `PlayerTemplate` edit can give Ukraine in-match music.
+- In-match music is therefore set by map/skirmish scripts via
+  `ScriptAction::MUSIC_SET_TRACK` — UI name `Multimedia_/Music/Play a music track.`
+  (`ScriptEngine.cpp:2511-2515`), 3 parameters, first is `Parameter::MUSIC`.
+- In the shipped `mod\uk\Data\Scripts\SkirmishScripts.scb`, the dispatcher `Music - Faction`
+  contains exactly three branches: `Set America Faction`, `Set China Faction`,
+  `Set GLA Faction`. There is **no** `Set Ukraine Faction` branch. Measured: 0 occurrences
+  of any `Set Ukraine Faction` string in the file; the only Ukraine strings are team names
+  (`SkirmishUkraine`, `teamSkirmishUkraine`, …) from the separate AI-army patch.
+- Each faction has an `X Music` group with a `X Set Default Music Track` action and 9-11
+  `X Play Music Track N` cycle actions. Those group names are plain script labels, so a
+  `Ukraine Music` group plus one `Ukraine Set Default Music Track` action naming `UkrTheme`
+  is the minimum viable change.
+
+## Why it is not happening tonight
+
+1. **No usable writer exists.** `tools\DumpScbScripts.ps1` throws
+   `unknown value type 48 at 3821` on the current shipped file, i.e. the reader that would
+   have to be extended to insert a script group cannot currently parse this file. Writing a
+   script group blind into a 2 013 170-byte binary that also carries the AI team data is how
+   you lose a night. The existing `tools\Patch-SkirmishScripts.ps1` only appends teams to the
+   `ScriptTeams` chunk; it does not touch `PlayerScriptsList`.
+2. **The risk is asymmetric.** A malformed script chunk does not necessarily fail loudly:
+   the skirmish loader reads teams and scripts from this one file. The project has already
+   paid for one silent-init failure (the `Eva.ini` unindented `End`). A wrong byte here puts
+   the *AI army* and *instant-win* fixes at risk, not just music.
+3. **The payoff is smaller than it looks.** A single 128-second theme looping in-match, with
+   no 9-11 track cycle, is one track on repeat for a 20-minute match. That is a *worse* music
+   experience than the 11-track retail cycles, and it is the one case where "some music" can
+   read as cheaper than the retail silence.
+
+## Recommended sequencing
+
+**Step 1 (tonight, after the INI fix):** ship `LoadScreenMusic = UkrTheme`. The friend hears
+the theme while the match loads — the first impression is the one that matters, and it is the
+one we can guarantee.
+
+**Step 2 (next session, with a script round trip proven first):** render 3-4 more themes
+(`UKR_Theme_B..E`) so a cycle exists, then add the `Set Ukraine Faction` branch and a
+`Ukraine Music` group copying the GLA structure but pointing at `UKR_Theme_*`.
+
+**Step 3:** wire the `Music Player Lost Building` / `Music Lost Important Silence` behaviour
+that retail factions already have, so a losing Ukraine player hears the tension cue.
+
+## Gate that must exist before any script write
+
+A round-trip check: read `SkirmishScripts.scb` → rewrite unchanged → byte-identical output.
+There is no such proof today for the `PlayerScriptsList` chunk (the existing
+`Patch-SkirmishScripts.ps1` round-trips only `ScriptTeams`). Until that gate is green, no
+script edit should ship. A one-time `Version.ps1 -Tag` snapshot before the attempt, and a
+`HeadlessCrashTest.ps1` boot immediately after, are both mandatory.

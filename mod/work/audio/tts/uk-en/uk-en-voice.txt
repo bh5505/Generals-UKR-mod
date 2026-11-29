@@ -1,0 +1,13 @@
+name ukrainian-accent-english
+language en
+
+tunes s1 c1 q1 e1
+
+speed 80
+
+replace 00 D d
+replace 00 T t
+replace 00 w v
+replace 00 V a
+replace 00 3: o
+replace 00 @2 a

@@ -1,0 +1,209 @@
+; tweaks.tsv - Ukraine faction (architect v2)
+; Directives (tab-separated), applied per target in file order:
+;   OVERRIDE <target> <token> <replacement>   whole-word, ALL occurrences, applied after name engine, before other tweaks
+;   LINE     <target> <regex> <replacement>   first matching line replaced (regex may use $1; replacement whole line)
+;   SCOPE    <target> <scope_start_regex> <line_regex> <replacement>  lines in region [scope_start .. next 2sp-End/2sp-Behavior)
+;   DELMOD   <target> <ModuleTag>             delete Behavior block from its Behavior line to next 2-space End (inclusive)
+;   DELETELINE <target> <regex>               delete ALL matching lines
+;   INSERT   <target> BEFORE|AFTER <anchor_regex> <content>   insert before/after first anchor match; \n = line breaks in content
+; NOTE: regexes are written against POST-ENGINE text (Ukr_ names), per v2 (OVERRIDE explicitly post-mapping).
+; ============ shared base CC ============
+DELMOD	Ukr_GLACommandCenter	ModuleTag_12
+DELMOD	Ukr_GLACommandCenter	ModuleTag_13
+DELMOD	Ukr_GLACommandCenter	ModuleTag_21
+OVERRIDE	Ukr_GLACommandCenter	GLAHoleCommandCenter	Ukr_GLAHoleCommandCenter
+LINE	Ukr_GLACommandCenter	^\s*DisplayName\s*=\s*OBJECT:CommandCenter\s*$	  DisplayName         = OBJECT:UkrCommandCenter
+; ============ general CCs (derive from shared) ============
+; drop the three vanilla GLA superpower behaviors (same as the shared base CC) -
+; Ukraine generals use their own powers, not BlackMarketNuke/AnthraxBomb/SneakAttack
+DELMOD	Ukr_Zel_UkraineCommandCenter	ModuleTag_12
+DELMOD	Ukr_Zel_UkraineCommandCenter	ModuleTag_13
+DELMOD	Ukr_Zel_UkraineCommandCenter	ModuleTag_21
+DELMOD	Ukr_Hrom_UkraineCommandCenter	ModuleTag_12
+DELMOD	Ukr_Hrom_UkraineCommandCenter	ModuleTag_13
+DELMOD	Ukr_Hrom_UkraineCommandCenter	ModuleTag_21
+DELMOD	Ukr_Melnik_UkraineCommandCenter	ModuleTag_12
+DELMOD	Ukr_Melnik_UkraineCommandCenter	ModuleTag_13
+DELMOD	Ukr_Melnik_UkraineCommandCenter	ModuleTag_21
+OVERRIDE	Ukr_Zel_UkraineCommandCenter	Ukr_GLAHoleCommandCenter	Ukr_Zel_GLAHoleCommandCenter
+OVERRIDE	Ukr_Zel_UkraineCommandCenter	Ukr_GLACommandCenterCommandSet	Ukr_Zel_GLACommandCenterCommandSet
+LINE	Ukr_Zel_UkraineCommandCenter	^\s*Side\s*=\s*Ukraine\s*$	  Side                = UkraineZelenskyy
+INSERT	Ukr_Zel_UkraineCommandCenter	BEFORE	^End$	  Behavior           = SpectreGunshipDeploymentUpdate ModuleTag_40\n    SpecialPowerTemplate = Ukr_SpecialPowerLiutyi\n    GunshipTemplateName  = Ukr_Liutyi\n    AttackAreaRadius     = 200\n    CreateLocation       = CREATE_AT_EDGE_FARTHEST_FROM_TARGET\n                           ;other choices are: *NEAR_SOURCE *FARTHEST_FROM_SOURCE *NEAR_TARGET\n  End
+OVERRIDE	Ukr_Hrom_UkraineCommandCenter	Ukr_GLAHoleCommandCenter	Ukr_Hrom_GLAHoleCommandCenter
+OVERRIDE	Ukr_Hrom_UkraineCommandCenter	Ukr_GLACommandCenterCommandSet	Ukr_Hrom_GLACommandCenterCommandSet
+LINE	Ukr_Hrom_UkraineCommandCenter	^\s*Side\s*=\s*Ukraine\s*$	  Side                = UkraineHrom
+SCOPE	Ukr_Hrom_UkraineCommandCenter	^\s*Behavior\s*=\s*OCLSpecialPower ModuleTag_11\s*$	^\s*SpecialPowerTemplate\s*=\s*Ukr_SuperweaponRally\s*$	    SpecialPowerTemplate = Ukr_SuperweaponDroneSwarm
+SCOPE	Ukr_Hrom_UkraineCommandCenter	^\s*Behavior\s*=\s*OCLSpecialPower ModuleTag_11\s*$	^\s*UpgradeOCL\s*=\s*SCIENCE_RebelAmbush3 OCL_UkrRally3\s*$	    UpgradeOCL           = SCIENCE_RebelAmbush3 OCL_UkrDrones3
+SCOPE	Ukr_Hrom_UkraineCommandCenter	^\s*Behavior\s*=\s*OCLSpecialPower ModuleTag_11\s*$	^\s*UpgradeOCL\s*=\s*SCIENCE_RebelAmbush2 OCL_UkrRally2\s*$	    UpgradeOCL           = SCIENCE_RebelAmbush2 OCL_UkrDrones2
+SCOPE	Ukr_Hrom_UkraineCommandCenter	^\s*Behavior\s*=\s*OCLSpecialPower ModuleTag_11\s*$	^\s*OCL\s*=\s*OCL_UkrRally1\s*$	    OCL                  = OCL_UkrDrones1
+INSERT	Ukr_Hrom_UkraineCommandCenter	BEFORE	^End$	  Behavior           = SpectreGunshipDeploymentUpdate ModuleTag_40\n    SpecialPowerTemplate = Ukr_SpecialPowerLiutyi\n    GunshipTemplateName  = Ukr_Liutyi\n    AttackAreaRadius     = 200\n    CreateLocation       = CREATE_AT_EDGE_FARTHEST_FROM_TARGET\n                           ;other choices are: *NEAR_SOURCE *FARTHEST_FROM_SOURCE *NEAR_TARGET\n  End
+OVERRIDE	Ukr_Melnik_UkraineCommandCenter	Ukr_GLAHoleCommandCenter	Ukr_Melnik_GLAHoleCommandCenter
+OVERRIDE	Ukr_Melnik_UkraineCommandCenter	Ukr_GLACommandCenterCommandSet	Ukr_Melnik_GLACommandCenterCommandSet
+LINE	Ukr_Melnik_UkraineCommandCenter	^\s*Side\s*=\s*Ukraine\s*$	  Side                = UkraineMelnyk
+INSERT	Ukr_Melnik_UkraineCommandCenter	BEFORE	^End$	  Behavior           = SpectreGunshipDeploymentUpdate ModuleTag_40\n    SpecialPowerTemplate = Ukr_SpecialPowerLiutyi\n    GunshipTemplateName  = Ukr_Liutyi\n    AttackAreaRadius     = 200\n    CreateLocation       = CREATE_AT_EDGE_FARTHEST_FROM_TARGET\n                           ;other choices are: *NEAR_SOURCE *FARTHEST_FROM_SOURCE *NEAR_TARGET\n  End
+INSERT	Ukr_Melnik_UkraineCommandCenter	BEFORE	^End$	  Behavior           = OCLSpecialPower ModuleTag_41\n    SpecialPowerTemplate = Ukr_SuperweaponIDCheck\n    OCL                  = OCL_UkrIDCheckPing\n  End
+; ============ hole bases (full Objects cloned from GLAHole, one per side) ============
+; WHY: ObjectReskin is parsed against s_objectReskinFieldParseTable (Draw, Geometry*,
+;      FenceWidth/XOffset, MaxSimultaneous*) ONLY. Side/Prerequisites/Behavior lines in a
+;      reskin are unknown fields: the first End after the Draw blocks terminates the
+;      reskin and the leftover sub-section lines become stray top-level tokens
+;      (INI::load throws INI_UNKNOWN_TOKEN -> crash during init). So the side-specific
+;      Side/Prerequisites/RebuildHoleBehavior live on these base Objects (vanilla pattern:
+;      Chem_GLAHole / Demo_GLAHole) and the per-building holes are appearance-only reskins.
+; Generic base: name engine already sets Prereq -> Ukr_GLACommandCenter and
+;      Worker -> Ukr_GLAInfantryWorker; the OBJ Side auto-rewrite sets Side = Ukraine.
+; General bases: LINE tweaks set their own side/prereq/worker.
+; DisplayName keeps the vanilla OBJECT:GLAHole string (the name engine would otherwise
+; rewrite the GLAHole token to a string that does not exist in the csf)
+LINE	Ukr_GLAHoleBase	^\s*DisplayName\s*=.*$	  DisplayName       = OBJECT:GLAHole
+LINE	Ukr_Zel_GLAHoleBase	^\s*DisplayName\s*=.*$	  DisplayName       = OBJECT:GLAHole
+LINE	Ukr_Hrom_GLAHoleBase	^\s*DisplayName\s*=.*$	  DisplayName       = OBJECT:GLAHole
+LINE	Ukr_Melnik_GLAHoleBase	^\s*DisplayName\s*=.*$	  DisplayName       = OBJECT:GLAHole
+LINE	Ukr_Zel_GLAHoleBase	^\s*Side\s*=.*$	  Side              = UkraineZelenskyy
+LINE	Ukr_Zel_GLAHoleBase	^\s*Object\s*=.*$	    Object = Ukr_Zel_UkraineCommandCenter
+LINE	Ukr_Zel_GLAHoleBase	^\s*WorkerObjectName\s*=.*$	    WorkerObjectName          = Ukr_Zel_GLAInfantryWorker
+LINE	Ukr_Hrom_GLAHoleBase	^\s*Side\s*=.*$	  Side              = UkraineHrom
+LINE	Ukr_Hrom_GLAHoleBase	^\s*Object\s*=.*$	    Object = Ukr_Hrom_UkraineCommandCenter
+LINE	Ukr_Hrom_GLAHoleBase	^\s*WorkerObjectName\s*=.*$	    WorkerObjectName          = Ukr_Hrom_GLAInfantryWorker
+LINE	Ukr_Melnik_GLAHoleBase	^\s*Side\s*=.*$	  Side              = UkraineMelnyk
+LINE	Ukr_Melnik_GLAHoleBase	^\s*Object\s*=.*$	    Object = Ukr_Melnik_UkraineCommandCenter
+LINE	Ukr_Melnik_GLAHoleBase	^\s*WorkerObjectName\s*=.*$	    WorkerObjectName          = Ukr_Melnik_GLAInfantryWorker
+; ============ holes (appearance-only ObjectReskins; base carries Side/Prereq/Worker) ============
+; The name engine points every reskin header at the shared default base (Ukr_GLAHoleBase,
+; first OBJ GLAHole mapping row); OVERRIDE re-points the general holes to their own base.
+OVERRIDE	Ukr_Zel_GLAHoleCommandCenter	Ukr_GLAHoleBase	Ukr_Zel_GLAHoleBase
+OVERRIDE	Ukr_Hrom_GLAHoleCommandCenter	Ukr_GLAHoleBase	Ukr_Hrom_GLAHoleBase
+OVERRIDE	Ukr_Melnik_GLAHoleCommandCenter	Ukr_GLAHoleBase	Ukr_Melnik_GLAHoleBase
+OVERRIDE	Ukr_Melnik_GLAHoleBarracks	Ukr_GLAHoleBase	Ukr_Melnik_GLAHoleBase
+OVERRIDE	Ukr_Zel_GLAHoleArmsDealer	Ukr_GLAHoleBase	Ukr_Zel_GLAHoleBase
+OVERRIDE	Ukr_Hrom_GLAHoleArmsDealer	Ukr_GLAHoleBase	Ukr_Hrom_GLAHoleBase
+; ============ workers ============
+DELETELINE	Ukr_GLAWorkerCommandSet	^\s*8\s*=\s*Ukr_Command_ConstructGLAScudStorm\s*$
+INSERT	Ukr_GLAWorkerCommandSet	BEFORE	^\s*13\s*=\s*Command_UpgradeGLAWorkerFakeCommandSet\s*$	  11  = Ukr_Command_ConstructAmericaAirfield
+LINE	Ukr_Zel_GLAInfantryWorker	^\s*Side\s*=\s*Ukraine\s*$	  Side = UkraineZelenskyy
+OVERRIDE	Ukr_Zel_GLAInfantryWorker	Ukr_GLAWorkerCommandSet	Ukr_Zel_GLAWorkerCommandSet
+INSERT	Ukr_Zel_GLAWorkerCommandSet	BEFORE	^\s*13\s*=\s*Command_UpgradeGLAWorkerFakeCommandSet\s*$	  12  = Command_ConstructUkrZelArmory
+LINE	Ukr_Hrom_GLAInfantryWorker	^\s*Side\s*=\s*Ukraine\s*$	  Side = UkraineHrom
+OVERRIDE	Ukr_Hrom_GLAInfantryWorker	Ukr_GLAWorkerCommandSet	Ukr_Hrom_GLAWorkerCommandSet
+INSERT	Ukr_Hrom_GLAWorkerCommandSet	BEFORE	^\s*13\s*=\s*Command_UpgradeGLAWorkerFakeCommandSet\s*$	  12  = Command_ConstructUkrHromArmory
+LINE	Ukr_Melnik_GLAInfantryWorker	^\s*Side\s*=\s*Ukraine\s*$	  Side = UkraineMelnyk
+OVERRIDE	Ukr_Melnik_GLAInfantryWorker	Ukr_GLAWorkerCommandSet	Ukr_Melnik_GLAWorkerCommandSet
+DELETELINE	Ukr_Melnik_GLAWorkerCommandSet	^\s*11\s*=\s*Ukr_Command_ConstructAmericaAirfield\s*$
+INSERT	Ukr_Melnik_GLAWorkerCommandSet	BEFORE	^\s*13\s*=\s*Command_UpgradeGLAWorkerFakeCommandSet\s*$	  12  = Command_ConstructUkrMelnikBarracks
+; ============ barracks set ============
+DELETELINE	Ukr_GLABarracksCommandSet	^\s*6\s*=\s*Command_ConstructGLAInfantryJarmenKell\s*$
+INSERT	Ukr_GLABarracksCommandSet	BEFORE	^\s*7\s*=\s*Ukr_Command_ConstructGLAInfantrySaboteur\s*$	  6  = Command_ConstructUkrSokol
+INSERT	Ukr_GLABarracksCommandSet	BEFORE	^\s*13\s*=\s*Command_SetRallyPoint\s*$	  12 = Ukr_Command_ConstructChinaInfantryBlackLotus
+INSERT	Ukr_Melnik_GLABarracksCommandSet	BEFORE	^\s*13\s*=\s*Command_SetRallyPoint\s*$	  12 = Command_ConstructUkrVolunteer
+; ============ armory set ============
+DELETELINE	Ukr_GLAArmsDealerCommandSet	^\s*5\s*=\s*Ukr_Command_ConstructGLAVehicleToxinTruck\s*$
+DELETELINE	Ukr_GLAArmsDealerCommandSet	^\s*6\s*=\s*Ukr_Command_ConstructGLAVehicleRocketBuggy\s*$
+DELETELINE	Ukr_GLAArmsDealerCommandSet	^\s*11\s*=\s*Ukr_Command_ConstructGLAVehicleCombatBike\s*$
+DELETELINE	Ukr_GLAArmsDealerCommandSet	^\s*12\s*=\s*Ukr_Command_ConstructGLAVehicleBattleBus\s*$
+INSERT	Ukr_GLAArmsDealerCommandSet	BEFORE	^\s*10\s*=\s*Command_UpgradeGLAScorpionRocket\s*$	  11 = Ukr_Command_ConstructGLAScudStorm
+INSERT	Ukr_Zel_GLAArmsDealerCommandSet	BEFORE	^\s*13\s*=\s*Command_SetRallyPoint\s*$	  12 = Command_ConstructUkrShtab
+INSERT	Ukr_Hrom_GLAArmsDealerCommandSet	BEFORE	^\s*7\s*=\s*Ukr_Command_ConstructGLATankMarauder\s*$	  5 = Command_ConstructUkrBober
+; ============ CC command set ============
+DELETELINE	Ukr_GLACommandCenterCommandSet	^\s*7\s*=\s*Command_AnthraxBomb\s*$
+DELETELINE	Ukr_GLACommandCenterCommandSet	^\s*8\s*=\s*Command_SneakAttack\s*$
+LINE	Ukr_Hrom_GLACommandCenterCommandSet	^\s*5\s*=\s*Ukr_Command_Ambush\s*$	  5  = Command_UkrDroneSwarm
+INSERT	Ukr_Hrom_GLACommandCenterCommandSet	BEFORE	^\s*13\s*=\s*Command_SetRallyPoint\s*$	  7  = Ukr_Command_SpectreGunship
+INSERT	Ukr_Melnik_GLACommandCenterCommandSet	BEFORE	^\s*13\s*=\s*Command_SetRallyPoint\s*$	  7  = Ukr_Command_SpySatelliteScan
+; ============ shortcut sets ============
+DELETELINE	SpecialPowerShortcutUkraine	^\s*3\s*=\s*Ukr_Command_AnthraxBombFromShortcut\s*$
+DELETELINE	SpecialPowerShortcutUkraine	^\s*6\s*=\s*Ukr_Command_SneakAttackFromShortcut\s*$
+INSERT	Hrom_SpecialPowerShortcutUkraine	BEFORE	^\s*4\s*=\s*Ukr_Command_ScudStormFromShortcut\s*$	  3 = Command_UkrDroneSwarmFromShortcut
+INSERT	Hrom_SpecialPowerShortcutUkraine	BEFORE	^\s*7\s*=\s*Ukr_Command_GPSScramblerFromShortcut\s*$	  6 = Ukr_Command_SpectreGunshipFromShortcut
+INSERT	Melnik_SpecialPowerShortcutUkraine	BEFORE	^\s*4\s*=\s*Ukr_Command_ScudStormFromShortcut\s*$	  3 = Ukr_Command_SpySatelliteScanFromShortcut
+; ============ rank sets ============
+DELETELINE	Ukraine_SCIENCE_GLA_CommandSetRank3	^\s*7\s*=\s*Command_PurchaseScienceCashBounty1\s*$
+DELETELINE	Ukraine_SCIENCE_GLA_CommandSetRank3	^\s*8\s*=\s*Command_PurchaseScienceCashBounty2\s*$
+DELETELINE	Ukraine_SCIENCE_GLA_CommandSetRank3	^\s*9\s*=\s*Command_PurchaseScienceCashBounty3\s*$
+INSERT	Hrom_SCIENCE_GLA_CommandSetRank3	BEFORE	^\s*4\s*=\s*Command_PurchaseScienceRebelAmbush1\s*$	  2 = Command_PurchaseScienceUkrDeepStrike
+DELETELINE	Ukraine_SCIENCE_GLA_CommandSetRank8	^\s*1\s*=\s*Command_PurchaseScienceAnthraxBomb\s*$
+DELETELINE	Ukraine_SCIENCE_GLA_CommandSetRank8	^\s*2\s*=\s*Command_PurchaseScienceSneakAttack\s*$
+; ============ special powers ============
+LINE	Ukr_SuperweaponHimars	^\s*ReloadTime\s*=.*$	  ReloadTime          = 600000   ; in milliseconds
+LINE	Ukr_SpecialPowerLiutyi	^\s*RequiredScience\s*=\s*SCIENCE_SpectreGunshipSolo\s*$	  RequiredScience     = SCIENCE_UkrDeepStrike
+INSERT	Ukr_SuperweaponIDCheck	AFTER	^\s*Enum\s*=.*$	  RequiredScience     = SCIENCE_Rank8
+; ============ OCLs ============
+LINE	OCL_UkrHimarsSalvo	^\s*NumberOfShots\s*=\s*9\s*$	    NumberOfShots = 6
+LINE	OCL_UkrRally1	^\s*Count\s*=\s*4\s*$	    Count = 8
+LINE	OCL_UkrRally2	^\s*Count\s*=\s*8\s*$	    Count = 12
+LINE	OCL_UkrRally3	^\s*Count\s*=\s*16\s*$	    Count = 16
+LINE	OCL_UkrDrones1	^\s*ObjectNames\s*=\s*Ukr_GLAInfantryRebel\s*$	    ObjectNames = Ukr_FPVDrone
+LINE	OCL_UkrDrones2	^\s*ObjectNames\s*=\s*Ukr_GLAInfantryRebel\s*$	    ObjectNames = Ukr_FPVDrone
+LINE	OCL_UkrDrones2	^\s*Count\s*=\s*8\s*$	    Count = 6
+LINE	OCL_UkrDrones3	^\s*ObjectNames\s*=\s*Ukr_GLAInfantryRebel\s*$	    ObjectNames = Ukr_FPVDrone
+LINE	OCL_UkrDrones3	^\s*Count\s*=\s*16\s*$	    Count = 8
+; ============ objects ============
+OVERRIDE	Ukr_PatriotBattery	AmericaPowerPlant	Ukr_GLACommandCenter
+LINE	Ukr_PatriotBattery	^\s*Side\s*=\s*Ukraine\s*$	  Side              = UkraineZelenskyy
+LINE	Ukr_PatriotBattery	^\s*EnergyProduction\s*=\s*-3\s*$	  EnergyProduction = 0
+LINE	Ukr_PatriotBattery	^\s*BuildCost\s*=\s*1000\s*$	  BuildCost        = 900
+LINE	Ukr_PatriotBattery	^\s*DisplayName\s*=\s*OBJECT:PatriotBattery\s*$	  DisplayName       = OBJECT:UkrPatriot
+DELETELINE	Ukr_Airfield	^\s*Object\s*=\s*America\w*\s*$
+LINE	Ukr_Airfield	^\s*DisplayName\s*=\s*OBJECT:Airfield\s*$	  DisplayName      = OBJECT:UkrAirfield
+LINE	Ukr_HimarsBattery	^\s*DisplayName\s*=\s*OBJECT:ScudStorm\s*$	  DisplayName      = OBJECT:UkrHimars
+INSERT	Ukr_HimarsBattery	AFTER	^\s*Prerequisites\s*$	    Object = Ukr_GLAArmsDealer Ukr_Zel_GLAArmsDealer Ukr_Hrom_GLAArmsDealer
+DELETELINE	Ukr_HimarsBattery	^\s*Object\s*=\s*Ukr_GLAPalace\s*$
+LINE	Ukr_GAVehicleHimarsTruck	^\s*DisplayName\s*=\s*OBJECT:ScudLauncher\s*$	  DisplayName      = OBJECT:UkrHimarsMobile
+INSERT	Ukr_FPVDrone	BEFORE	^\s*BuildCost\s*=	  Prerequisites\n    Object = Ukr_GLAArmsDealer Ukr_Zel_GLAArmsDealer Ukr_Hrom_GLAArmsDealer\n  End
+LINE	Ukr_FPVDrone	^\s*BuildCost\s*=\s*100\s*$	  BuildCost       = 400
+LINE	Ukr_FPVDrone	^\s*DisplayName\s*=\s*OBJECT:ScoutDrone\s*$	  DisplayName      = OBJECT:UkrFPV
+LINE	Ukr_Bober	^\s*Side\s*=\s*Ukraine\s*$	  Side = UkraineHrom
+INSERT	Ukr_Bober	BEFORE	^\s*BuildCost\s*=	  Prerequisites\n    Object = Ukr_Hrom_GLAArmsDealer\n  End
+LINE	Ukr_Bober	^\s*BuildCost\s*=\s*100\s*$	  BuildCost       = 600
+LINE	Ukr_Bober	^\s*DisplayName\s*=\s*OBJECT:ScoutDrone\s*$	  DisplayName      = OBJECT:UkrBober
+INSERT	Ukr_SpyDrone	BEFORE	^\s*VisionRange\s*=	  Prerequisites\n    Object = Ukr_GLAArmsDealer Ukr_Zel_GLAArmsDealer Ukr_Hrom_GLAArmsDealer\n  End
+LINE	Ukr_SpyDrone	^\s*DisplayName\s*=\s*OBJECT:SpyDrone\s*$	  DisplayName      = OBJECT:UkrReconDrone
+INSERT	Ukr_Liutyi	AFTER	^\s*Prerequisites\s*$	    Object = Ukr_GLACommandCenter Ukr_Zel_UkraineCommandCenter Ukr_Hrom_UkraineCommandCenter Ukr_Melnik_UkraineCommandCenter\n    Science = SCIENCE_UkrDeepStrike
+DELETELINE	Ukr_Liutyi	^\s*Object\s*=\s*America\w*\s*$
+LINE	Ukr_Liutyi	^\s*DisplayName\s*=\s*OBJECT:BattleDrone\s*$	  DisplayName         = OBJECT:UkrLiutyi
+LINE	Ukr_Liutyi	^\s*BuildCost\s*=.*$	  BuildCost           = 800
+LINE	Ukr_Shtab	^\s*Side\s*=\s*Ukraine\s*$	  Side = UkraineZelenskyy
+LINE	Ukr_Shtab	^\s*BuildCost\s*=\s*1400\s*$	  BuildCost       = 800
+LINE	Ukr_Shtab	^\s*TransportSlotCount\s*=.*$	  TransportSlotCount = 4
+LINE	Ukr_Shtab	^\s*InitialPayload\s*=.*$	    InitialPayload        = Ukr_GLAInfantryRebel 4
+LINE	Ukr_Shtab	^\s*DisplayName\s*=\s*OBJECT:TroopCrawler\s*$	  DisplayName      = OBJECT:UkrShtab
+INSERT	Ukr_Shtab	AFTER	^\s*Prerequisites\s*$	    Object = Ukr_Zel_GLAArmsDealer
+DELETELINE	Ukr_Shtab	^\s*Object\s*=\s*China\w*\s*$
+INSERT	Ukr_ChinaJetMIG	AFTER	^\s*Prerequisites\s*$	    Object = Ukr_Airfield\n    Science = SCIENCE_Rank3
+DELETELINE	Ukr_ChinaJetMIG	^\s*Object\s*=\s*China\w*\s*$
+LINE	Ukr_ChinaJetMIG	^\s*DisplayName\s*=\s*OBJECT:MIG\s*$	  DisplayName             = OBJECT:UkrMiG
+DELETELINE	Ukr_AmericaTankAbrams	^\s*Object\s*=\s*America\w*\s*$
+LINE	Ukr_AmericaTankAbrams	^\s*DisplayName\s*=\s*OBJECT:Crusader\s*$	  DisplayName      = OBJECT:UkrAbrams
+DELETELINE	Ukr_Sokol	^\s*Object\s*=\s*Ukr_GLAArmsDealer\s*$
+INSERT	Ukr_Sokol	AFTER	^\s*Prerequisites\s*$	    Object = Ukr_GLABarracks Ukr_Melnik_GLABarracks
+LINE	Ukr_Sokol	^\s*BuildCost\s*=\s*800\s*$	  BuildCost = 1500
+LINE	Ukr_Sokol	^\s*DisplayName\s*=\s*OBJECT:Saboteur\s*$	  DisplayName         = OBJECT:UkrSokol
+LINE	Ukr_Sokol	^\s*MaxHealth\s*=\s*120\.0\s*$	    MaxHealth       = 350.0
+LINE	Ukr_Sokol	^\s*InitialHealth\s*=\s*120\.0\s*$	    InitialHealth   = 350.0
+DELETELINE	Ukr_Vesna	^\s*Object\s*=\s*China\w*\s*$
+INSERT	Ukr_Vesna	AFTER	^\s*Prerequisites\s*$	    Object = Ukr_GLABarracks Ukr_Melnik_GLABarracks\n    Science = SCIENCE_Rank3
+LINE	Ukr_Vesna	^\s*DisplayName\s*=\s*OBJECT:BlackLotus\s*$	  DisplayName         = OBJECT:UkrVesna
+LINE	Ukr_StormVolunteer	^\s*Side\s*=\s*Ukraine\s*$	  Side                = UkraineMelnyk
+LINE	Ukr_StormVolunteer	^\s*BuildCost\s*=\s*150\s*$	  BuildCost = 450
+LINE	Ukr_StormVolunteer	^\s*DisplayName\s*=\s*OBJECT:Rebel\s*$	  DisplayName         = OBJECT:UkrVolunteer
+DELETELINE	Ukr_StormVolunteer	^\s*Object\s*=\s*Ukr_GLABarracks\s*$
+INSERT	Ukr_StormVolunteer	AFTER	^\s*Prerequisites\s*$	    Object = Ukr_Melnik_GLABarracks
+; ============ per-general producers (full objects have Side lines -> LINE; their holes are reskins -> INSERT) ============
+LINE	Ukr_Zel_GLAArmsDealer	^\s*Side\s*=\s*Ukraine\s*$	  Side             = UkraineZelenskyy
+LINE	Ukr_Hrom_GLAArmsDealer	^\s*Side\s*=\s*Ukraine\s*$	  Side             = UkraineHrom
+LINE	Ukr_Melnik_GLABarracks	^\s*Side\s*=\s*Ukraine\s*$	  Side             = UkraineMelnyk
+; ============ cross-type name collision fix: GLAVehicleQuadCannon is BOTH an Object and a base CommandSet (not in mapping CS rows) ============
+LINE	Ukr_GAVehicleQuadCannon	^\s*CommandSet\s*=\s*Ukr_GAVehicleQuadCannon\s*$	  CommandSet          = GLAVehicleQuadCannon
+; ============ substituted-source button fixes (see report: RPGTrooper->GLAInfantryTunnelDefender, AngryMob->GLAInfantryAngryMobNexus) ============
+OVERRIDE	Ukr_Command_ConstructGLAInfantryRPGTrooper	GLAInfantryTunnelDefender	Ukr_GLAInfantryRPGTrooper
+OVERRIDE	Ukr_Command_ConstructGLAInfantryAngryMob	GLAInfantryAngryMobNexus	Ukr_GLAInfantryAngryMob
+; ============ auto-cloned button label tweaks ============
+LINE	Ukr_Command_ConstructChinaInfantryBlackLotus	^\s*TextLabel\s*=.*$	  TextLabel     = CONTROLBAR:ConstructUkrVesna
+LINE	Ukr_Command_ConstructChinaInfantryBlackLotus	^\s*DescriptLabel\s*=.*$	  DescriptLabel           = CONTROLBAR:ToolTipUkrVesna
+LINE	Ukr_Command_SpectreGunship	^\s*TextLabel\s*=.*$	  TextLabel         = CONTROLBAR:UkrLiutyiLaunch
+LINE	Ukr_Command_SpectreGunship	^\s*DescriptLabel\s*=.*$	  DescriptLabel     = CONTROLBAR:ToolTipUkrLiutyiLaunch
+LINE	Ukr_Command_SpectreGunshipFromShortcut	^\s*TextLabel\s*=.*$	  TextLabel         = CONTROLBAR:UkrLiutyiLaunch
+LINE	Ukr_Command_SpectreGunshipFromShortcut	^\s*DescriptLabel\s*=.*$	  DescriptLabel     = CONTROLBAR:ToolTipUkrLiutyiLaunch
+LINE	Ukr_Command_SpySatelliteScan	^\s*TextLabel\s*=.*$	  TextLabel         = CONTROLBAR:UkrIDCheck
+LINE	Ukr_Command_SpySatelliteScan	^\s*DescriptLabel\s*=.*$	  DescriptLabel     = CONTROLBAR:ToolTipUkrIDCheck
+LINE	Ukr_Command_SpySatelliteScanFromShortcut	^\s*TextLabel\s*=.*$	  TextLabel         = CONTROLBAR:UkrIDCheck
+LINE	Ukr_Command_SpySatelliteScanFromShortcut	^\s*DescriptLabel\s*=.*$	  DescriptLabel     = CONTROLBAR:ToolTipUkrIDCheck

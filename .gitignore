@@ -1,0 +1,98 @@
+# --- WARNING -----------------------------------------------------------------
+# The project tree is ~35 GB, but only ~235 MB is source. Almost all of the bulk
+# is generated output: packed .big archives, per-version snapshots, bisect
+# scratch, extracted archives, and per-agent working copies.
+#
+# GitHub hard-rejects any single file over 100 MB, warns above 50 MB, and
+# recommends repos stay under 1 GB. This file is what makes the migration legal.
+#
+# VERIFIED before committing: 73 files exceed 100 MB (9.9 GB total); of the
+# source set, the largest single file is 4.0 MB and NONE exceed 100 MB.
+# -----------------------------------------------------------------------------
+
+# === PACKED ARTEFACTS =========================================================
+# The shipped .big is a build product (218 MB), reproducible from mod\uk via
+# tools\BigPack.ps1. Never commit it.
+*.big
+mod/dist/
+mod/dist-src/UkraineMod.big
+
+# === VERSION SNAPSHOTS ========================================================
+# 81,210 files / 10.4 GB of on-disk history. From now on git history IS the
+# release history; these are duplicates of it.
+mod/versions/
+
+# === THE WHOLE SCRATCH TREE ===================================================
+# 24.1 GB / 96,323 files of working data. mod/work/ccx alone is 50,683 files.
+#
+# The exception list further down pulls back the few things under mod/work that
+# are genuine source rather than scratch: the queue (merge packages), the
+# decision record, the review-ring reports, and the agent briefs.
+mod/work/*
+
+# === WHAT SURVIVES IN mod/work ================================================
+!mod/work/queue/
+!mod/work/queue/**
+!mod/work/DECISIONS.md
+!mod/work/CAMPAIGN-PLAN.md
+!mod/work/ISSUES-CATALOGUE.md
+!mod/work/ORG.md
+!mod/work/DISPATCH-DOCTRINE.md
+!mod/work/review-ring/
+!mod/work/review-ring/**
+!mod/work/audio/
+!mod/work/audio/**
+!mod/work/round6/
+!mod/work/round6/**
+!mod/work/round7/
+!mod/work/round7/**
+!mod/work/art-star/
+!mod/work/art-star/**
+!mod/work/artdir/
+!mod/work/artdir/**
+!mod/work/renderer/
+!mod/work/renderer/**
+!mod/work/starfix/
+!mod/work/starfix/**
+
+# But never the bulky artefacts inside those, even where the dir is kept
+mod/work/**/*.big
+mod/work/**/*.tga
+mod/work/**/*.png
+mod/work/**/*.w3d
+!mod/work/Art/**
+!mod/work/art-upgrades-v2/**
+
+# === EDITOR / TOOLING RESIDUE =================================================
+# CheckShipHygiene exists because .bak files once shipped inside the archive.
+# Keep them out of git for the same reason.
+*.bak
+*.bak-*
+*.orig
+*.rej
+*.tmp
+*.log
+*.dmp
+*.pre-round*
+ReleaseCrashInfo*.txt
+
+# === SYSTEM NOISE =============================================================
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+*.swp
+
+# === SECRETS — MUST NEVER BE COMMITTED ========================================
+# A GitHub PAT and an SSH deploy key were supplied for this migration. This
+# repository is PUBLIC. Neither belongs in it.
+.env
+*.pem
+*_rsa
+*_ed25519
+id_*
+deploy-key*
+temp.txt
+*.pat
+secrets/

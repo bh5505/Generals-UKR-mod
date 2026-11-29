@@ -1,0 +1,27 @@
+## Final evidence session: Ukraine (human) vs GLA Demolition (AI) on Twilight Flame, $50000.
+## Goal: one VALID live-match frame showing the Ukraine Command Center + control bar,
+## plus a second frame after camera movement so freshness is demonstrable.
+size:0
+wait:1200
+nav:664,134
+wait:4500
+click:673,294
+wait:2500
+click:673,294
+wait:5500
+click:672,251
+wait:2500
+click:672,251
+wait:6500
+click:183,531
+wait:2500
+click:183,531
+wait:20000
+keys:home
+wait:3000
+cap:EV-ukr-base
+wait:4000
+cap:EV-ukr-base2
+keys:right
+wait:1500
+cap:EV-ukr-pan

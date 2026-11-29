@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" font-family="Arial Narrow, Arial, sans-serif">
+  <defs>
+    <clipPath id="circ"><circle cx="120" cy="120" r="104"/></clipPath>
+    <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a4034"/><stop offset="1" stop-color="#22261e"/>
+    </linearGradient>
+  </defs>
+  <circle cx="120" cy="120" r="112" fill="#14160f"/>
+  <circle cx="120" cy="120" r="104" fill="url(#steel)"/>
+  <g clip-path="url(#circ)">
+    <rect x="16" y="16" width="208" height="104" fill="#0057B7"/>
+    <rect x="16" y="120" width="208" height="104" fill="#FFD500"/>
+  </g>
+  <circle cx="120" cy="120" r="97" fill="none" stroke="#0d0f0a" stroke-width="3"/>
+  <circle cx="120" cy="120" r="70" fill="#1c1f18" stroke="#c9a227" stroke-width="2.5"/>
+  <!-- five-pointed star -->
+  <path d="M120 62 L132.9 95.2 L167.6 95.9 L139.7 116.8 L149.9 149.9 L120 130 L90.1 149.9 L100.3 116.8 L72.4 95.9 L107.1 95.2 Z" fill="#FFD500" stroke="#0d0f0a" stroke-width="2"/>
+  <!-- crossed drone + rifle silhouette behind star -->
+  <g stroke="#9fb4d8" stroke-width="3" fill="none" opacity="0.9">
+    <path d="M78 160 L162 96 M78 96 L162 160"/>
+  </g>
+  <g fill="#9fb4d8" opacity="0.9">
+    <circle cx="78" cy="160" r="4"/><circle cx="162" cy="160" r="4"/>
+    <circle cx="78" cy="96" r="4"/><circle cx="162" cy="96" r="4"/>
+  </g>
+  <text x="120" y="200" text-anchor="middle" font-size="26" font-weight="bold" letter-spacing="6" fill="#FFD500">UAF</text>
+  <text x="120" y="221" text-anchor="middle" font-size="11" letter-spacing="3" fill="#cfd4c4">UKRAINE</text>
+  <!-- rank stars -->
+  <g fill="#c9a227">
+    <path d="M96 214 l3 6 6.5 1 -4.7 4.6 1.1 6.5 -5.9 -3.1 -5.9 3.1 1.1 -6.5 -4.7 -4.6 6.5 -1 Z"/>
+    <path d="M120 210 l3 6 6.5 1 -4.7 4.6 1.1 6.5 -5.9 -3.1 -5.9 3.1 1.1 -6.5 -4.7 -4.6 6.5 -1 Z"/>
+    <path d="M144 214 l3 6 6.5 1 -4.7 4.6 1.1 6.5 -5.9 -3.1 -5.9 3.1 1.1 -6.5 -4.7 -4.6 6.5 -1 Z"/>
+  </g>
+  <circle cx="120" cy="120" r="104" fill="none" stroke="#c9a227" stroke-width="4"/>
+  <circle cx="120" cy="120" r="112" fill="none" stroke="#0d0f0a" stroke-width="2"/>
+</svg>

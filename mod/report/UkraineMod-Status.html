@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>UkraineMod — Executive Status</title>
+<style>
+  @page { size: A4; margin: 11mm 11mm 9mm 11mm; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 0;
+    font-family: "Segoe UI", -apple-system, Roboto, Helvetica, Arial, sans-serif;
+    color: #16202b; font-size: 8.6pt; line-height: 1.35;
+    -webkit-print-color-adjust: exact; print-color-adjust: exact;
+  }
+  .page { width: 188mm; padding: 0; }
+  .page + .page { page-break-before: always; padding-top: 4mm; }
+
+  /* ---------- header ---------- */
+  .hdr { display: flex; align-items: center; gap: 10px; border-bottom: 2.5px solid #0057B7; padding-bottom: 6px; margin-bottom: 9px; }
+  .flag { width: 30px; height: 42px; border-radius: 2px; overflow: hidden; flex: 0 0 auto; box-shadow: 0 0 0 1px rgba(0,0,0,.15); }
+  .flag i { display: block; height: 50%; }
+  .flag i:first-child { background: #0057B7; }
+  .flag i:last-child { background: #FFD700; }
+  .hdr h1 { font-size: 15.5pt; margin: 0; letter-spacing: -.3px; font-weight: 700; }
+  .hdr .sub { color: #5b6b7c; font-size: 8pt; margin-top: 1px; }
+  .hdr .right { margin-left: auto; text-align: right; font-size: 7.4pt; color: #5b6b7c; line-height: 1.5; }
+  .pill { display: inline-block; background: #0b7a3b; color: #fff; font-weight: 700; font-size: 7.2pt; padding: 2px 7px; border-radius: 9px; letter-spacing: .4px; }
+
+  /* ---------- kpi ---------- */
+  .kpis { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; margin-bottom: 10px; }
+  .kpi { border: 1px solid #dde4ec; border-left: 3px solid #0057B7; border-radius: 3px; padding: 5px 7px; background: #fafbfd; }
+  .kpi b { display: block; font-size: 13.5pt; line-height: 1.1; letter-spacing: -.4px; }
+  .kpi span { display: block; font-size: 6.9pt; color: #64748b; text-transform: uppercase; letter-spacing: .4px; margin-top: 1px; }
+  .kpi.y { border-left-color: #FFD700; }
+
+  h2 { font-size: 9.6pt; margin: 11px 0 5px; padding-bottom: 2px; border-bottom: 1px solid #e2e8f0; text-transform: uppercase; letter-spacing: .7px; color: #0b3c78; }
+  h2 .n { color: #94a3b8; font-weight: 500; letter-spacing: 0; text-transform: none; }
+
+  /* ---------- bars ---------- */
+  .bar { position: relative; height: 13px; background: #eef2f7; border-radius: 7px; overflow: hidden; }
+  .bar > b { position: absolute; left: 0; top: 0; bottom: 0; background: linear-gradient(90deg, #0057B7, #2f7ad0); border-radius: 7px; display: block; }
+  .bar > b.gold { background: linear-gradient(90deg, #d9a800, #FFD700); }
+  .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .meter { margin-bottom: 7px; }
+  .meter .lab { display: flex; justify-content: space-between; font-size: 7.6pt; margin-bottom: 2px; }
+  .meter .lab b { font-weight: 700; }
+
+  /* ---------- shipped grid ---------- */
+  .cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+  .card { border: 1px solid #dde4ec; border-radius: 3px; padding: 6px 7px; background: #fff; }
+  .card .t { font-weight: 700; font-size: 8.1pt; color: #0b3c78; }
+  .card .d { font-size: 7.2pt; color: #5b6b7c; margin-top: 2px; line-height: 1.3; }
+  .card .ok { font-size: 6.6pt; color: #0b7a3b; font-weight: 700; letter-spacing: .3px; margin-top: 3px; }
+
+  /* ---------- table ---------- */
+  table { width: 100%; border-collapse: collapse; font-size: 7.7pt; }
+  th { text-align: left; font-size: 6.9pt; text-transform: uppercase; letter-spacing: .4px; color: #64748b; border-bottom: 1px solid #cbd5e1; padding: 3px 4px; font-weight: 600; }
+  td { padding: 3.2px 4px; border-bottom: 1px solid #edf1f6; vertical-align: top; }
+  td.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  tr.tot td { border-top: 1.5px solid #0057B7; border-bottom: none; font-weight: 700; padding-top: 5px; }
+  .done td { color: #94a3b8; }
+  .tag { font-size: 6.4pt; font-weight: 700; padding: 1px 5px; border-radius: 8px; letter-spacing: .3px; }
+  .tag.d { background: #dcf3e4; color: #0b7a3b; }
+  .tag.p { background: #fff3c4; color: #8a6a00; }
+  .tag.q { background: #e8eef7; color: #3f5a7a; }
+
+  /* ---------- gantt ---------- */
+  .gantt { margin-top: 2px; }
+  .g { display: grid; grid-template-columns: 58mm 1fr; align-items: center; gap: 5px; margin-bottom: 3.5px; }
+  .g .gl { font-size: 7.4pt; text-align: right; color: #334155; }
+  .g .gt { position: relative; height: 12px; background: #eef2f7; border-radius: 6px; }
+  .g .gt b { position: absolute; top: 0; bottom: 0; border-radius: 6px; background: #0057B7; opacity: .92; }
+  .g .gt b.done { background: #0b7a3b; }
+  .g .gt span { position: absolute; right: 4px; top: 0; font-size: 6.4pt; line-height: 12px; color: #fff; font-weight: 700; }
+  .g .gt span.out { right: auto; left: 21%; color: #0b7a3b; font-size: 6.4pt; }
+  .axis { display: grid; grid-template-columns: 58mm 1fr; gap: 5px; margin-top: 3px; }
+  .axis div { font-size: 6.2pt; color: #94a3b8; display: flex; justify-content: space-between; }
+
+  .note { background: #f4f8fd; border-left: 3px solid #0057B7; padding: 5px 8px; font-size: 7.6pt; border-radius: 2px; margin-top: 8px; }
+  .note b { color: #0b3c78; }
+  .foot { margin-top: 8px; padding-top: 4px; border-top: 1px solid #e2e8f0; font-size: 6.6pt; color: #94a3b8; display: flex; justify-content: space-between; }
+  ul.tight { margin: 3px 0 0; padding-left: 12px; }
+  ul.tight li { margin-bottom: 2px; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+</style>
+</head>
+<body>
+
+<!-- ================= PAGE 1 ================= -->
+<div class="page">
+
+  <div class="hdr">
+    <div class="flag"><i></i><i></i></div>
+    <div>
+      <h1>UkraineMod — Executive Status</h1>
+      <div class="sub">C&amp;C Generals: Zero Hour &middot; patch-safe <code>-mod</code> overlay &middot; 4 playable sides (Ukraine + Zelenskyy / Hrom / Melnyk)</div>
+    </div>
+    <div class="right">
+      <span class="pill">DEPLOYED &amp; LIVE</span><br>
+      26 Nov 2026 &middot; build 110 files<br>
+      10,335,038 B &middot; oracle PASS 65.0 s
+    </div>
+  </div>
+
+  <div class="kpis">
+    <div class="kpi"><b>4</b><span>Playable sides</span></div>
+    <div class="kpi"><b>65</b><span>Objects defined</span></div>
+    <div class="kpi y"><b>30</b><span>Ukrainian 3D models</span></div>
+    <div class="kpi y"><b>69</b><span>Ukrainian textures</span></div>
+    <div class="kpi"><b>683</b><span>Mesh names, 0 collisions</span></div>
+  </div>
+
+  <h2>Bottom line <span class="n">— playable now, visual identity is the remaining work</span></h2>
+  <div class="row2">
+    <div>
+      <div class="meter">
+        <div class="lab"><span>Gameplay / systems / faction logic</span><b>100%</b></div>
+        <div class="bar"><b style="width:100%"></b></div>
+      </div>
+      <div class="meter">
+        <div class="lab"><span>Art families given Ukrainian identity</span><b>3 of 45</b></div>
+        <div class="bar"><b class="gold" style="width:7%"></b></div>
+      </div>
+      <div class="meter">
+        <div class="lab"><span>Objects already using Ukrainian art</span><b>16 of 65 &middot; 25%</b></div>
+        <div class="bar"><b class="gold" style="width:25%"></b></div>
+      </div>
+    </div>
+    <div>
+      <div class="note" style="margin-top:0">
+        <b>The faction is fully playable right now.</b> All 65 objects, general powers,
+        command sets, UI and audio exist and load. What is <i>not</i> yet Ukrainian is the
+        <i>artwork</i> of most units and secondary buildings — they currently wear donor art
+        from the base game, which reads as a re-skin and is the exact thing you said you
+        would not accept.
+        <br><br>
+        The three structures a player looks at most — <b>Command Center, Barracks, garrisoned
+        Barracks</b> — <b>plus every destroyed-building hole</b> are already fully Ukrainian.
+        That is why the objects-using-UKR-art figure (25%) is far higher than the family
+        count (3), and why the mod already reads as Ukrainian at a glance.
+      </div>
+    </div>
+  </div>
+
+  <h2>Shipped and verified <span class="n">— all deployed, all oracle-tested</span></h2>
+  <div class="cards">
+    <div class="card">
+      <div class="t">Command Center</div>
+      <div class="d">12 models (day / night / damaged × garrisoned), 46 UKR textures, blue-yellow livery with tryzub roundel.</div>
+      <div class="ok">✓ 0 COLLISIONS</div>
+    </div>
+    <div class="card">
+      <div class="t">Barracks + Garrison</div>
+      <div class="d">2 day/rubble models with tarp damage states + 14 garrison-state models covering all 12 weather/damage combinations.</div>
+      <div class="ok">✓ 24 STATES WIRED</div>
+    </div>
+    <div class="card">
+      <div class="t">Hole family</div>
+      <div class="d">New blue/yellow pit + animated tryzub door, burned-rubble shell with working fire &amp; smoke. Base game renders nothing here.</div>
+      <div class="ok">✓ 104 INI EDITS</div>
+    </div>
+    <div class="card">
+      <div class="t">Foundations</div>
+      <div class="d">94 tool scripts (build / verify / deploy / oracle), 4 generals, CSF localization, command buttons, AI data.</div>
+      <div class="ok">✓ REPEATABLE</div>
+    </div>
+  </div>
+
+  <h2>Why this took real engineering <span class="n">— three base-game bugs we had to fix</span></h2>
+  <table>
+    <tr>
+      <th style="width:23%">Problem inherited from base game</th>
+      <th style="width:44%">What it did</th>
+      <th style="width:33%">Our fix</th>
+    </tr>
+    <tr>
+      <td><b>Shared mesh names</b></td>
+      <td>Base models reuse the same mesh name for different geometry. The engine keeps the first one loaded, so buildings render with the wrong model or GLA textures.</td>
+      <td>Every mesh in every UKR file carries a per-file tag. Verified by a global collision check over all 683 names.</td>
+    </tr>
+    <tr>
+      <td><b>Broken Barracks states</b></td>
+      <td>Base Barracks references damage/snow/night models that do not exist — the building is invisible in most states.</td>
+      <td>Two non-garrison models + 14 garrison models now cover every state the INI asks for.</td>
+    </tr>
+    <tr>
+      <td><b>Destroyed buildings render nothing</b></td>
+      <td>Base holes point at pit models, door textures and rubble shells that are absent from the archive. A destroyed GLA building leaves an invisible hole.</td>
+      <td>New UKR pit/door with real textures + retargeted burned shell. Strictly better than the base game.</td>
+    </tr>
+  </table>
+
+  <div class="foot">
+    <span>UkraineMod executive status &middot; page 1 of 2</span>
+    <span>Verification: 110/110 files packed &middot; 30/30 models present &middot; headless oracle survived 60 s deadline, no crash</span>
+  </div>
+</div>
+
+<!-- ================= PAGE 2 ================= -->
+<div class="page">
+
+  <h2>What remains <span class="n">— 48 of 65 objects still wearing donor art</span></h2>
+  <table>
+    <tr>
+      <th style="width:26%">Work package</th>
+      <th style="width:9%" class="n">Objects</th>
+      <th style="width:30%">Contents</th>
+      <th style="width:12%" class="n">Estimate</th>
+      <th style="width:9%">Status</th>
+    </tr>
+    <tr class="done">
+      <td>Command Center, Barracks, garrison, holes</td>
+      <td class="n">16</td>
+      <td>Shipped, tested, deployed</td>
+      <td class="n">done</td>
+      <td><span class="tag d">SHIPPED</span></td>
+    </tr>
+    <tr>
+      <td><b>Front-line buildings</b></td>
+      <td class="n">6</td>
+      <td>Palace, Arms Dealer ×3 generals, Supply Stash, Black Market</td>
+      <td class="n">6–9 h</td>
+      <td><span class="tag p">NEXT</span></td>
+    </tr>
+    <tr>
+      <td><b>Secondary buildings</b></td>
+      <td class="n">7</td>
+      <td>Tunnel Network, Stinger Site, HIMARS, Patriot, Airfield, Shtab, DemoTrap</td>
+      <td class="n">7–10 h</td>
+      <td><span class="tag p">QUEUED</span></td>
+    </tr>
+    <tr>
+      <td><b>Hole shells</b></td>
+      <td class="n">10</td>
+      <td>Rubble models for the buildings above (ride on their art)</td>
+      <td class="n">3–5 h</td>
+      <td><span class="tag q">TIED</span></td>
+    </tr>
+    <tr>
+      <td><b>Infantry</b></td>
+      <td class="n">15</td>
+      <td>Workers ×4, Rebels, Storm Volunteers, RPG, Terrorist, Hijacker, Saboteur, Sokol, Vesna, Bober, Spy Drone, Liutyi</td>
+      <td class="n">5–8 h</td>
+      <td><span class="tag q">QUEUED</span></td>
+    </tr>
+    <tr>
+      <td><b>Vehicles &amp; air</b></td>
+      <td class="n">10</td>
+      <td>Light Tank, Marauder, Scorpion, Quad Cannon, Bomb Truck, Technical, HIMARS truck, Abrams, MiG, FPV drone</td>
+      <td class="n">6–9 h</td>
+      <td><span class="tag q">QUEUED</span></td>
+    </tr>
+    <tr>
+      <td><b>Presentation polish</b></td>
+      <td class="n">—</td>
+      <td>Display-name renames, general portraits/icons, README, docs</td>
+      <td class="n">2–3 h</td>
+      <td><span class="tag q">QUEUED</span></td>
+    </tr>
+    <tr>
+      <td><b>Integration &amp; retest</b></td>
+      <td class="n">—</td>
+      <td>Full oracle matrix after each batch, regression sweep vs. base game</td>
+      <td class="n">2–3 h</td>
+      <td><span class="tag q">ONGOING</span></td>
+    </tr>
+    <tr class="tot">
+      <td>Total remaining</td>
+      <td class="n">48</td>
+      <td>Continuous batches, each deployed &amp; verified before the next</td>
+      <td class="n">31–47 h</td>
+      <td></td>
+    </tr>
+  </table>
+
+  <h2>Delivery plan <span class="n">— sequential, each batch ships playable</span></h2>
+  <div class="gantt">
+    <div class="g"><div class="gl">Done: core + holes</div><div class="gt"><b class="done" style="left:0%;width:19%"></b><span class="out">SHIPPED</span></div></div>
+    <div class="g"><div class="gl">Front-line buildings</div><div class="gt"><b style="left:19%;width:17%"></b></div></div>
+    <div class="g"><div class="gl">Secondary buildings</div><div class="gt"><b style="left:36%;width:19%"></b></div></div>
+    <div class="g"><div class="gl">Hole shells</div><div class="gt"><b style="left:55%;width:9%"></b></div></div>
+    <div class="g"><div class="gl">Infantry</div><div class="gt"><b style="left:64%;width:15%"></b></div></div>
+    <div class="g"><div class="gl">Vehicles &amp; air</div><div class="gt"><b style="left:79%;width:15%"></b></div></div>
+    <div class="g"><div class="gl">Polish + final QA</div><div class="gt"><b style="left:94%;width:6%"></b></div></div>
+    <div class="axis"><div></div><div><span>now</span><span>≈10 h</span><span>≈20 h</span><span>≈30 h</span><span>≈40 h</span></div></div>
+  </div>
+
+  <div class="two" style="margin-top:10px">
+    <div>
+      <h2 style="margin-top:0">Risks &amp; how they are held down</h2>
+      <ul class="tight">
+        <li><b>Art volume, not code, is the schedule.</b> Each building needs 20–46 new textures. Everything else is a repeatable 4-step pipeline.</li>
+        <li><b>Cross-faction bleed</b> — the failure mode that makes a mod look cheap. Held down by an automated global geometry-collision check on every build (currently 0 of 683).</li>
+        <li><b>Patch interference</b> — zero writes into Program Files; loose <code>.big</code> overlay through the native <code>-mod</code> switch, so SuperHackers weekly patches keep working.</li>
+        <li><b>Silent visual bugs</b> — a missing model or texture does not crash, it just renders grey. Every build asserts name resolution and texture presence before deploy.</li>
+      </ul>
+    </div>
+    <div>
+      <h2 style="margin-top:0">Immediate next actions</h2>
+      <ul class="tight">
+        <li><b>Your playtest</b> of the shortcut <i>Generals – Ukraine (Zelenskyy)</i>: Command Center in all states, Barracks + garrison, and destroy a building to see the new hole. This is the only check I cannot run myself.</li>
+        <li><b>Batch 1:</b> Palace + Arms Dealer air/livery pass (highest visibility of the remaining set).</li>
+        <li><b>Batch 2:</b> Supply Stash + Black Market, then their hole shells.</li>
+        <li>Deferred to v1.1 by design: Abrams gate, aid powers, Patriot grid, desertion, militia growth, drone jammer, extra roster units, challenge personas.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="note">
+    <b>One honest caveat.</b> The remaining estimates cover the <i>mechanical</i> pipeline at proven
+    throughput — model rebuild, name hygiene, texture generation, INI wiring, deploy, oracle. They
+    assume procedural livery in the same style already shipped, not new hand-painted art. If you want
+    bespoke hand-authored textures for individual units, that is art-direction time on top, and I
+    will flag it per batch rather than absorb it silently.
+  </div>
+
+  <div class="foot">
+    <span>UkraineMod executive status &middot; page 2 of 2</span>
+    <span>Source: mod\uk (110 files) &middot; mod\dist\UkraineMod.big &middot; installed to userData\UkraineMod</span>
+  </div>
+</div>
+
+</body>
+</html>

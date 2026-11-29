@@ -1,0 +1,4 @@
+Shipped GEN t72|mod\work\round6\out\t72.png
+RENDER mip1 (current)|mod\work\review-ring\r6\render\BEST_mip1.tga
+RENDER mip4|mod\work\review-ring\r6\render\BEST_mip4.tga
+RENDER mip8|mod\work\review-ring\r6\render\BEST_mip8.tga

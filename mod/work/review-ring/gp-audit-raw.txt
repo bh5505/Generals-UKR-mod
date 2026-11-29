@@ -1,0 +1,164 @@
+﻿=== 1. OBJECTS: buildable? (button -> set -> reachable) ===
+object                            cost   time     hp  commandsets                        reach
+Ukr_Airfield                      1000     30   1500  Ukr_GLAWorkerCommandSet,Ukr_Hrom_GLAWorkerCommandSet,Ukr_Melnik_GLAWorkerCommandSet,Ukr_Zel_GLAWorkerCommandSet REACHABLE
+Ukr_AmericaJetF16                 2400    120    160  Ukr_AirfieldCommandSetF16          REACHABLE
+Ukr_AmericaTankAbrams              900     10    480  Ukr_GLAArmsDealerCommandSet,Ukr_GLAArmsDealerCommandSetDelivered REACHABLE
+Ukr_Bober                          600      5    220  Ukr_Hrom_GLAArmsDealerCommandSet,Ukr_Hrom_GLAArmsDealerCommandSetDelivered REACHABLE
+Ukr_ChinaJetMIG                   1200     10    160  Ukr_AirfieldCommandSet,Ukr_AirfieldCommandSetF16 REACHABLE
+Ukr_DragonTeeth                    150      5    300  Ukr_GLAWorkerCommandSet            REACHABLE
+Ukr_FPVDrone                       400      5    100  Ukr_GLABarracksCommandSet,Ukr_Melnik_GLABarracksCommandSet REACHABLE
+Ukr_GALightTank                    900     10    450  Ukr_GLAArmsDealerCommandSet,Ukr_GLAArmsDealerCommandSetDelivered REACHABLE
+Ukr_GATankMarauder                 800     10    500  Ukr_GLAArmsDealerCommandSet,Ukr_GLAArmsDealerCommandSetDelivered,Ukr_Hrom_GLAArmsDealerCommandSet,Ukr_Hrom_GLAArmsDealerCommandSetDelivered,Ukr_Zel_GLAArmsDealerCommandSet,Ukr_Zel_GLAArmsDealerCommandSetDelivered REACHABLE
+Ukr_GATankScorpion                 600      7    370  Ukr_GLAArmsDealerCommandSet,Ukr_GLAArmsDealerCommandSetDelivered,Ukr_Hrom_GLAArmsDealerCommandSet,Ukr_Hrom_GLAArmsDealerCommandSetDelivered,Ukr_Zel_GLAArmsDealerCommandSet,Ukr_Zel_GLAArmsDealerCommandSetDelivered REACHABLE
+Ukr_GAVehicleBombTruck            1200     15    220  Ukr_GLAArmsDealerCommandSet,Ukr_GLAArmsDealerCommandSetDelivered,Ukr_Hrom_GLAArmsDealerCommandSet,Ukr_Hrom_GLAArmsDealerCommandSetDelivered,Ukr_Zel_GLAArmsDealerCommandSet,Ukr_Zel_GLAArmsDealerCommandSetDelivered REACHABLE
+Ukr_GAVehicleHimarsTruck          1200     15    180  Ukr_GLAArmsDealerCommandSetDelivered,Ukr_Hrom_GLAArmsDealerCommandSetDelivered,Ukr_Zel_GLAArmsDealerCommandSetDelivered REACHABLE
+Ukr_GAVehicleInflatableHimars       60      4     55  Ukr_GLAArmsDealerCommandSet,Ukr_GLAArmsDealerCommandSetDelivered,Ukr_Hrom_GLAArmsDealerCommandSet,Ukr_Hrom_GLAArmsDealerCommandSetDelivered,Ukr_Zel_GLAArmsDealerCommandSet,Ukr_Zel_GLAArmsDealerCommandSetDelivered REACHABLE
+Ukr_GAVehicleInflatableT72          60      4     55  Ukr_GLAArmsDealerCommandSet,Ukr_GLAArmsDealerCommandSetDelivered,Ukr_Hrom_GLAArmsDealerCommandSet,Ukr_Hrom_GLAArmsDealerCommandSetDelivered,Ukr_Zel_GLAArmsDealerCommandSet,Ukr_Zel_GLAArmsDealerCommandSetDelivered REACHABLE
+Ukr_GAVehicleQuadCannon            700      6    300  Ukr_GLAArmsDealerCommandSet,Ukr_GLAArmsDealerCommandSetDelivered,Ukr_Hrom_GLAArmsDealerCommandSet,Ukr_Hrom_GLAArmsDealerCommandSetDelivered,Ukr_Zel_GLAArmsDealerCommandSet,Ukr_Zel_GLAArmsDealerCommandSetDelivered REACHABLE
+Ukr_GAVehicleTechnical             500     10    180  Ukr_GLAArmsDealerCommandSet,Ukr_GLAArmsDealerCommandSetDelivered,Ukr_Hrom_GLAArmsDealerCommandSet,Ukr_Hrom_GLAArmsDealerCommandSetDelivered,Ukr_Zel_GLAArmsDealerCommandSet,Ukr_Zel_GLAArmsDealerCommandSetDelivered REACHABLE
+Ukr_GLAArmsDealer                 2500     15   2000  Ukr_GLAWorkerCommandSet,Ukr_Hrom_GLAWorkerCommandSet,Ukr_Melnik_GLAWorkerCommandSet,Ukr_Zel_GLAWorkerCommandSet REACHABLE
+Ukr_GLABarracks                    500     10   1000  Ukr_GLAWorkerCommandSet,Ukr_Hrom_GLAWorkerCommandSet,Ukr_Melnik_GLAWorkerCommandSet,Ukr_Zel_GLAWorkerCommandSet REACHABLE
+Ukr_GLABlackMarket                2500     30   1000  Ukr_GLAWorkerCommandSet,Ukr_Hrom_GLAWorkerCommandSet,Ukr_Melnik_GLAWorkerCommandSet,Ukr_Zel_GLAWorkerCommandSet REACHABLE
+Ukr_GLACommandCenter              2000     45   5000  Ukr_GLAWorkerCommandSet,Ukr_Hrom_GLAWorkerCommandSet,Ukr_Melnik_GLAWorkerCommandSet,Ukr_Zel_GLAWorkerCommandSet REACHABLE
+Ukr_GLADemoTrap                    400      5    100                                     NO-BUTTON
+Ukr_GLAHoleBase                    100     10 9999999.9                                     NO-BUTTON
+Ukr_GLAInfantryAngryMob            800     15  99999  Ukr_GLABarracksCommandSet,Ukr_Melnik_GLABarracksCommandSet REACHABLE
+Ukr_GLAInfantryHijacker            400     10    100  Ukr_GLABarracksCommandSet,Ukr_Melnik_GLABarracksCommandSet REACHABLE
+Ukr_GLAInfantryRebel               150      5    120  Ukr_GLABarracksCommandSet,Ukr_Melnik_GLABarracksCommandSet REACHABLE
+Ukr_GLAInfantryRPGTrooper          300      5    100  Ukr_GLABarracksCommandSet,Ukr_Melnik_GLABarracksCommandSet REACHABLE
+Ukr_GLAInfantrySaboteur            800     15    120  Ukr_GLABarracksCommandSet,Ukr_Melnik_GLABarracksCommandSet REACHABLE
+Ukr_GLAInfantryTerrorist           200      5    120  Ukr_GLABarracksCommandSet,Ukr_Melnik_GLABarracksCommandSet REACHABLE
+Ukr_GLAInfantryWorker              200      3    100  Ukr_GLACommandCenterCommandSet,Ukr_GLACommandCenterCommandSetStarlink,Ukr_Hrom_GLACommandCenterCommandSet,Ukr_Melnik_GLACommandCenterCommandSet,Ukr_Zel_GLACommandCenterCommandSet REACHABLE
+Ukr_GLAPalace                     2500     45   3000  Ukr_GLAWorkerCommandSet,Ukr_Hrom_GLAWorkerCommandSet,Ukr_Melnik_GLAWorkerCommandSet,Ukr_Zel_GLAWorkerCommandSet REACHABLE
+Ukr_GLAStingerSite                 900     15   1000  Ukr_GLAWorkerCommandSet,Ukr_Hrom_GLAWorkerCommandSet,Ukr_Melnik_GLAWorkerCommandSet,Ukr_Zel_GLAWorkerCommandSet REACHABLE
+Ukr_GLASupplyStash                1500     10   2000  Ukr_GLAWorkerCommandSet,Ukr_Hrom_GLAWorkerCommandSet,Ukr_Melnik_GLAWorkerCommandSet,Ukr_Zel_GLAWorkerCommandSet REACHABLE
+Ukr_GLATunnelNetwork               800     15   1000  Ukr_GLAWorkerCommandSet,Ukr_Hrom_GLAWorkerCommandSet,Ukr_Melnik_GLAWorkerCommandSet,Ukr_Zel_GLAWorkerCommandSet REACHABLE
+Ukr_HimarsBattery                 5000     60   4000  Ukr_GLAArmsDealerCommandSet,Ukr_GLAArmsDealerCommandSetDelivered,Ukr_Hrom_GLAArmsDealerCommandSet,Ukr_Hrom_GLAArmsDealerCommandSetDelivered,Ukr_Zel_GLAArmsDealerCommandSet,Ukr_Zel_GLAArmsDealerCommandSetDelivered REACHABLE
+Ukr_Hrom_GLAArmsDealer            2500     15   2000  Ukr_Hrom_GLAWorkerCommandSet       REACHABLE
+Ukr_Hrom_GLAHoleBase               100     10 9999999.9                                     NO-BUTTON
+Ukr_Hrom_GLAInfantryWorker         200      3    100                                     NO-BUTTON
+Ukr_Hrom_UkraineCommandCenter     2000     45   5000                                     NO-BUTTON
+Ukr_Liutyi                         800      5    600                                     NO-BUTTON
+Ukr_Melnik_GLABarracks             500     10   1000  Ukr_Melnik_GLAWorkerCommandSet     REACHABLE
+Ukr_Melnik_GLAHoleBase             100     10 9999999.9                                     NO-BUTTON
+Ukr_Melnik_GLAInfantryWorker       200      3    100                                     NO-BUTTON
+Ukr_Melnik_UkraineCommandCenter    2000     45   5000                                     NO-BUTTON
+Ukr_Minefield                      200      6    100  Ukr_GLAWorkerCommandSet,Ukr_Hrom_GLAWorkerCommandSet,Ukr_Melnik_GLAWorkerCommandSet,Ukr_Zel_GLAWorkerCommandSet REACHABLE
+Ukr_PatriotBattery                 900     25   1000  Ukr_GLAWorkerCommandSet,Ukr_Hrom_GLAWorkerCommandSet,Ukr_Melnik_GLAWorkerCommandSet,Ukr_Zel_GLAWorkerCommandSet REACHABLE
+Ukr_Shtab                          800     15    240  Ukr_Zel_GLAArmsDealerCommandSet,Ukr_Zel_GLAArmsDealerCommandSetDelivered REACHABLE
+Ukr_Sokol                         1500     15    350  Ukr_GLABarracksCommandSet,Ukr_Melnik_GLABarracksCommandSet REACHABLE
+Ukr_SpyDrone                       450      8    200  Ukr_AirfieldCommandSet,Ukr_AirfieldCommandSetF16 REACHABLE
+Ukr_StormVolunteer                 250      5    120  Ukr_GLABarracksCommandSet,Ukr_Melnik_GLABarracksCommandSet REACHABLE
+Ukr_Vesna                         1500     20    200  Ukr_GLABarracksCommandSet,Ukr_Melnik_GLABarracksCommandSet REACHABLE
+Ukr_Zel_GLAArmsDealer             2500     15   2000  Ukr_Zel_GLAWorkerCommandSet        REACHABLE
+Ukr_Zel_GLAHoleBase                100     10 9999999.9                                     NO-BUTTON
+Ukr_Zel_GLAInfantryWorker          200      3    100                                     NO-BUTTON
+Ukr_Zel_UkraineCommandCenter      2000     45   5000                                     NO-BUTTON
+
+=== 2. UPGRADES: sold? consumed? ===
+upgrade                            cost   time  sold-by                                    consumer
+Upgrade_UkrAPShells                1500     45  Ukr_Command_UpgradeAPShells [in-set]       Ukr_GALightTank/WeaponSetUpgrade
+Upgrade_UkrCompositeArmour         2000     60  Ukr_Command_UpgradeCompositeArmour [in-set] Ukr_GLAInfantryRebel/MaxHealthUpgrade,Ukr_StormVolunteer/MaxHealthUpgrade
+Upgrade_UkrCounterBattery          1000     30  Ukr_Command_UpgradeCounterBattery [in-set] Ukr_GAVehicleQuadCannon/SubObjectsUpgrade,Ukr_GAVehicleQuadCannon/WeaponSetUpgrade
+Upgrade_UkrF16Approval              500    600  Ukr_Command_UpgradeF16Approval [in-set]    Ukr_Airfield/CommandSetUpgrade
+Upgrade_UkrFibreOptic              1000     30  Ukr_Command_UpgradeFibreOptic [in-set]     Ukr_Bober/MaxHealthUpgrade,Ukr_Bober/StealthUpgrade,Ukr_FPVDrone/MaxHealthUpgrade,Ukr_FPVDrone/StealthUpgrade,Ukr_SpyDrone/MaxHealthUpgrade,Ukr_SpyDrone/StealthUpgrade
+Upgrade_UkrHimarsDelivery           250    600  Ukr_Command_UpgradeHimarsDelivery [in-set] Ukr_GLAArmsDealer/CommandSetUpgrade,Ukr_Hrom_GLAArmsDealer/CommandSetUpgrade,Ukr_Zel_GLAArmsDealer/CommandSetUpgrade
+Upgrade_UkrMiGArmour                800     30  Ukr_Command_UpgradeMiGArmour [in-set]      Ukr_ChinaJetMIG/MaxHealthUpgrade
+Upgrade_UkrNetPaint                2000     60  Ukr_Command_UpgradeNetPaint [in-set]       Ukr_GLAInfantryRebel/StealthUpgrade,Ukr_StormVolunteer/StealthUpgrade
+Upgrade_UkrRadar                      0      1  Ukr_Command_UpgradeUkrRadar [UNREACHABLE]  Ukr_GLACommandCenter/GrantUpgradeCreate,Ukr_GLACommandCenter/RadarUpgrade,Ukr_Hrom_UkraineCommandCenter/GrantUpgradeCreate,Ukr_Hrom_UkraineCommandCenter/RadarUpgrade,Ukr_Melnik_UkraineCommandCenter/GrantUpgradeCreate,Ukr_Melnik_UkraineCommandCenter/RadarUpgrade,Ukr_Zel_UkraineCommandCenter/GrantUpgradeCreate,Ukr_Zel_UkraineCommandCenter/RadarUpgrade
+Upgrade_UkrReactiveArmour          1500     45  Ukr_Command_UpgradeReactiveArmour [in-set] Ukr_GATankScorpion/ArmorUpgrade
+Upgrade_UkrRoofCages               1000     30  Ukr_Command_UpgradeRoofCages [in-set]      Ukr_GLAArmsDealer/ArmorUpgrade,Ukr_GLAArmsDealer/ModelConditionUpgrade,Ukr_GLABarracks/ArmorUpgrade,Ukr_GLABarracks/ModelConditionUpgrade,Ukr_GLABlackMarket/ArmorUpgrade,Ukr_GLABlackMarket/ModelConditionUpgrade,Ukr_GLACommandCenter/ArmorUpgrade,Ukr_GLACommandCenter/ModelConditionUpgrade,Ukr_GLAPalace/ArmorUpgrade,Ukr_GLAPalace/ModelConditionUpgrade,Ukr_GLASupplyStash/ArmorUpgrade,Ukr_GLASupplyStash/ModelConditionUpgrade,Ukr_HimarsBattery/ArmorUpgrade,Ukr_Hrom_GLAArmsDealer/ArmorUpgrade,Ukr_Hrom_GLAArmsDealer/ModelConditionUpgrade,Ukr_Hrom_UkraineCommandCenter/ArmorUpgrade,Ukr_Hrom_UkraineCommandCenter/ModelConditionUpgrade,Ukr_Melnik_GLABarracks/ArmorUpgrade,Ukr_Melnik_GLABarracks/ModelConditionUpgrade,Ukr_Melnik_UkraineCommandCenter/ArmorUpgrade,Ukr_Melnik_UkraineCommandCenter/ModelConditionUpgrade,Ukr_Zel_GLAArmsDealer/ArmorUpgrade,Ukr_Zel_GLAArmsDealer/ModelConditionUpgrade,Ukr_Zel_UkraineCommandCenter/ArmorUpgrade,Ukr_Zel_UkraineCommandCenter/ModelConditionUpgrade
+Upgrade_UkrSalvage                  800     30  Ukr_Command_UpgradeSalvage [UNREACHABLE]   *** NO CONSUMER ***
+Upgrade_UkrStarlinkUplink          1500     60  Ukr_Command_UpgradeStarlinkUplink [in-set] Ukr_GLACommandCenter/CommandSetUpgrade
+Upgrade_UkrVehicleCages            1500     45  Ukr_Command_UpgradeVehicleCages [in-set]   Ukr_GATankScorpion/ArmorUpgrade,Ukr_GAVehicleBombTruck/ArmorUpgrade
+Upgrade_UkrWinterCoats             1000     10  Ukr_Command_UpgradeWinterCoats [in-set]    Ukr_GLAInfantryWorker/LocomotorSetUpgrade,Ukr_Hrom_GLAInfantryWorker/LocomotorSetUpgrade,Ukr_Melnik_GLAInfantryWorker/LocomotorSetUpgrade,Ukr_Zel_GLAInfantryWorker/LocomotorSetUpgrade
+
+=== 3. SCIENCES: buyable? consumer? ===
+science                           pts buy-button                                           consumer
+SCIENCE_Ukr                         0 NOT-SOLD                                             *** NO CONSUMER ***
+SCIENCE_UkrAir                      1 Ukr_Command_PurchaseScienceAir @ Ukraine_SCIENCE_Ukr_CommandSetRank8 reach=True UPG-BUTTON:Ukr_Command_UpgradeMiGArmour->Upgrade_UkrMiGArmour
+SCIENCE_UkrAmmo                     1 Ukr_Command_PurchaseScienceAmmo @ Ukraine_SCIENCE_Ukr_CommandSetRank3|Ukraine_Zel_SCIENCE_Ukr_CommandSetRank3 reach=True UPG-BUTTON:Ukr_Command_UpgradeAPShells->Upgrade_UkrAPShells
+SCIENCE_UkrArmour                   1 Ukr_Command_PurchaseScienceArmour @ Ukraine_SCIENCE_Ukr_CommandSetRank3|Ukraine_Zel_SCIENCE_Ukr_CommandSetRank3 reach=True UPG-BUTTON:Ukr_Command_UpgradeCompositeArmour->Upgrade_UkrCompositeArmour,UPG-BUTTON:Ukr_Command_UpgradeReactiveArmour->Upgrade_UkrReactiveArmour
+SCIENCE_UkrArtillery1               1 NOT-SOLD                                             *** NO CONSUMER ***
+SCIENCE_UkrArtillery2               1 NOT-SOLD                                             *** NO CONSUMER ***
+SCIENCE_UkrCounterBattery           1 Ukr_Command_PurchaseScienceCounterBattery @ Ukraine_SCIENCE_Ukr_CommandSetRank3|Ukraine_Zel_SCIENCE_Ukr_CommandSetRank3 reach=True UPG-BUTTON:Ukr_Command_UpgradeCounterBattery->Upgrade_UkrCounterBattery
+SCIENCE_UkrDeepStrike               1 Command_PurchaseScienceUkrDeepStrike @ Ukraine_SCIENCE_Ukr_CommandSetRank3|Ukraine_Zel_SCIENCE_Ukr_CommandSetRank3 reach=True OBJ-PREREQ:Ukr_Liutyi,SPECIALPOWER:Ukr_SpecialPowerLiutyi,Ukr_Liutyi/
+SCIENCE_UkrDeepStrike2              1 NOT-SOLD                                             *** NO CONSUMER ***
+SCIENCE_UkrDrone1                   1 Ukr_Command_PurchaseScienceDrone1 @ Ukraine_SCIENCE_Ukr_CommandSetRank3|Ukraine_Zel_SCIENCE_Ukr_CommandSetRank3 reach=True OBJ-PREREQ:Ukr_FPVDrone,SPECIALPOWER:Ukr_SuperweaponDroneSwarm,SPECIALPOWER:Ukr_SuperweaponRally,Ukr_FPVDrone/
+SCIENCE_UkrDrone2                   1 NOT-SOLD                                             *** NO CONSUMER ***
+SCIENCE_UkrDrone3                   1 Ukr_Command_PurchaseScienceDrone3 @ Ukraine_SCIENCE_Ukr_CommandSetRank3|Ukraine_Zel_SCIENCE_Ukr_CommandSetRank3 reach=True UPG-BUTTON:Ukr_Command_UpgradeFibreOptic->Upgrade_UkrFibreOptic
+SCIENCE_UkrEW                       1 Ukr_Command_PurchaseScienceEW @ Ukraine_SCIENCE_Ukr_CommandSetRank3|Ukraine_Zel_SCIENCE_Ukr_CommandSetRank3 reach=True SPECIALPOWER:Ukr_SuperweaponEW
+SCIENCE_UkrHimars                   1 Ukr_Command_PurchaseScienceHimars @ Ukraine_SCIENCE_Ukr_CommandSetRank8 reach=True OBJ-PREREQ:Ukr_HimarsBattery,Ukr_HimarsBattery/
+SCIENCE_UkrMobilise                 1 NOT-SOLD                                             *** NO CONSUMER ***
+SCIENCE_UkrMotorPool                1 Ukr_Command_PurchaseScienceMotorPool @ Ukraine_SCIENCE_Ukr_CommandSetRank1 reach=True OBJ-PREREQ:Ukr_GALightTank,OBJ-PREREQ:Ukr_GATankMarauder,Ukr_GALightTank/WeaponSetUpgrade,Ukr_GATankMarauder/
+SCIENCE_UkrRecon                    1 Ukr_Command_PurchaseScienceRecon @ Ukraine_SCIENCE_Ukr_CommandSetRank1 reach=True OBJ-PREREQ:Ukr_SpyDrone,SPECIALPOWER:Ukr_SuperweaponIDCheck,Ukr_SpyDrone/
+SCIENCE_UkrSalvage                  1 Ukr_Command_PurchaseScienceSalvage @ Ukraine_SCIENCE_Ukr_CommandSetRank1 reach=True OBJ-PREREQ:Ukr_GLAInfantryHijacker,Ukr_GLAInfantryHijacker/,UPG-BUTTON:Ukr_Command_UpgradeSalvage->Upgrade_UkrSalvage
+SCIENCE_UkrSustainment1             1 Ukr_Command_PurchaseScienceSustainment1 @ Ukraine_Zel_SCIENCE_Ukr_CommandSetRank3 reach=True Ukr_GLACommandCenter/OCLSpecialPower/UpgradeOCL,Ukr_Hrom_UkraineCommandCenter/OCLSpecialPower/UpgradeOCL,Ukr_Melnik_UkraineCommandCenter/OCLSpecialPower/UpgradeOCL,Ukr_Zel_UkraineCommandCenter/OCLSpecialPower/UpgradeOCL
+SCIENCE_UkrSustainment2             1 Ukr_Command_PurchaseScienceSustainment2 @ Ukraine_Zel_SCIENCE_Ukr_CommandSetRank3 reach=True Ukr_GLACommandCenter/OCLSpecialPower/UpgradeOCL,Ukr_Hrom_UkraineCommandCenter/OCLSpecialPower/UpgradeOCL,Ukr_Melnik_UkraineCommandCenter/OCLSpecialPower/UpgradeOCL,Ukr_Zel_UkraineCommandCenter/OCLSpecialPower/UpgradeOCL
+SCIENCE_UkrSustainment3             1 Ukr_Command_PurchaseScienceSustainment3 @  reach=False *** NO CONSUMER ***
+SCIENCE_UkrTerritorialDefence       1 Ukr_Command_PurchaseScienceTerritorialDefence @ Ukraine_SCIENCE_Ukr_CommandSetRank1 reach=True SPECIALPOWER:Ukr_SuperweaponFieldRepair
+
+=== 4. SPECIAL POWERS: module? button? science? ===
+power                            module-on              buttons                    required science
+Ukr_SpecialPowerLiutyi           Ukr_Hrom_UkraineCommandCenter/SpectreGunshipDeploymentUpdate,Ukr_Liutyi/SpecialAbility,Ukr_Liutyi/SpectreGunshipUpdate,Ukr_Melnik_UkraineCommandCenter/SpectreGunshipDeploymentUpdate,Ukr_Zel_UkraineCommandCenter/SpectreGunshipDeploymentUpdate Ukr_Command_SpectreGunshipFromShortcut,Ukr_Command_SpectreGunship SCIENCE_UkrDeepStrike
+Ukr_SuperweaponDroneSwarm        Ukr_Hrom_UkraineCommandCenter/OCLSpecialPower Command_UkrDroneSwarmFromShortcut,Command_UkrDroneSwarm SCIENCE_UkrDrone1
+Ukr_SuperweaponEW                Ukr_GLACommandCenter/OCLSpecialPower,Ukr_Hrom_UkraineCommandCenter/OCLSpecialPower,Ukr_Melnik_UkraineCommandCenter/OCLSpecialPower,Ukr_Zel_UkraineCommandCenter/OCLSpecialPower Ukr_Command_GPSScramblerFromShortcut SCIENCE_UkrEW
+Ukr_SuperweaponFieldRepair       Ukr_GLACommandCenter/OCLSpecialPower,Ukr_Hrom_UkraineCommandCenter/OCLSpecialPower,Ukr_Melnik_UkraineCommandCenter/OCLSpecialPower,Ukr_Zel_UkraineCommandCenter/OCLSpecialPower Ukr_Command_FieldRepair,Ukr_Command_FieldRepairFromShortcut SCIENCE_UkrTerritorialDefence
+Ukr_SuperweaponHimars            Ukr_HimarsBattery/OCLSpecialPower Ukr_Command_ScudStorm,Ukr_Command_ScudStormFromShortcut 
+Ukr_SuperweaponIDCheck           Ukr_GLACommandCenter/OCLSpecialPower,Ukr_Melnik_UkraineCommandCenter/OCLSpecialPower Ukr_Command_SpySatelliteScanFromShortcut,Ukr_Command_SpySatelliteScan SCIENCE_UkrRecon
+Ukr_SuperweaponRally             Ukr_GLACommandCenter/OCLSpecialPower,Ukr_Melnik_UkraineCommandCenter/OCLSpecialPower,Ukr_Zel_UkraineCommandCenter/OCLSpecialPower Ukr_Command_AmbushFromShortcut,Ukr_Command_Ambush SCIENCE_UkrDrone1
+
+=== 5. REACHABLE COMMAND SETS (53) ===
+  = : UNDEFINED slots
+  AmericaJetRaptorCommandSet : UNDEFINED slots
+  AmericaTankCrusaderCommandSet : UNDEFINED slots
+  ChinaInfantryBlackLotusCommandSet : UNDEFINED slots
+  ChinaJetMIGCommandSet : UNDEFINED slots
+  ChinaTroopCrawlerCommandSet : UNDEFINED slots
+  GLAInfantryAngryMobCommandSet; : UNDEFINED slots
+  GLAInfantryHijackerCommandSet : UNDEFINED slots
+  GLAInfantryRebelCommandSet : UNDEFINED slots
+  GLAInfantrySaboteurCommandSet : UNDEFINED slots
+  GLAInfantryTerroristCommandSet : UNDEFINED slots
+  GLAInfantryTunnelDefenderCommandSet : UNDEFINED slots
+  GLASupplyStashCommandSet : UNDEFINED slots
+  GLATankMarauderCommandSet : UNDEFINED slots
+  GLATankScorpionCommandSet : UNDEFINED slots
+  GLATunnelNetworkCommandSet : UNDEFINED slots
+  GLAVehicleBombTruckCommandSet : UNDEFINED slots
+  GLAVehicleQuadCannon : UNDEFINED slots
+  GLAVehicleScudLauncherCommandSet : UNDEFINED slots
+  Hrom_SpecialPowerShortcutUkraine : 7 slots
+  Melnik_SpecialPowerShortcutUkraine : 6 slots
+  SpecialPowerShortcutUkraine : 5 slots
+  Ukr_AirfieldCommandSet : 4 slots
+  Ukr_AirfieldCommandSetF16 : 5 slots
+  Ukr_GLAArmsDealerCommandSet : 13 slots
+  Ukr_GLAArmsDealerCommandSetDelivered : 14 slots
+  Ukr_GLABarracksCommandSet : 14 slots
+  Ukr_GLABlackMarketCommandSet : 9 slots
+  Ukr_GLACommandCenterCommandSet : 7 slots
+  Ukr_GLACommandCenterCommandSetStarlink : 8 slots
+  Ukr_GLAPalaceCommandSet : 12 slots
+  Ukr_GLAStingerSiteCommandSet : 3 slots
+  Ukr_GLAWorkerCommandSet : 13 slots
+  Ukr_HimarsBatteryCommandSet : 2 slots
+  Ukr_Hrom_GLAArmsDealerCommandSet : 13 slots
+  Ukr_Hrom_GLAArmsDealerCommandSetDelivered : 14 slots
+  Ukr_Hrom_GLACommandCenterCommandSet : 7 slots
+  Ukr_Hrom_GLAWorkerCommandSet : 13 slots
+  Ukr_Melnik_GLABarracksCommandSet : 14 slots
+  Ukr_Melnik_GLACommandCenterCommandSet : 7 slots
+  Ukr_Melnik_GLAWorkerCommandSet : 13 slots
+  Ukr_PatriotBatteryCommandSet : 2 slots
+  Ukr_ReconDroneCommandSet : 4 slots
+  Ukr_TechnicalCommandSet : 9 slots
+  Ukr_Zel_GLAArmsDealerCommandSet : 13 slots
+  Ukr_Zel_GLAArmsDealerCommandSetDelivered : 14 slots
+  Ukr_Zel_GLACommandCenterCommandSet : 6 slots
+  Ukr_Zel_GLAWorkerCommandSet : 13 slots
+  Ukraine_SCIENCE_Ukr_CommandSetRank1 : 4 slots
+  Ukraine_SCIENCE_Ukr_CommandSetRank3 : 10 slots
+  Ukraine_SCIENCE_Ukr_CommandSetRank8 : 2 slots
+  Ukraine_Zel_SCIENCE_Ukr_CommandSetRank3 : 10 slots
+  Zel_SpecialPowerShortcutUkraine : 5 slots

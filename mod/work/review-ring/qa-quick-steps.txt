@@ -1,0 +1,29 @@
+## QA-MATCH quick discriminator: reach PLAY GAME, sample the first ~20 s only.
+## A frame-1 / no-objects defeat resolves by ~9 s (measured), so 20 s is enough.
+size:0
+wait:1200
+nav:664,134
+wait:4500
+click:673,294
+wait:2500
+click:673,294
+wait:5500
+click:672,251
+wait:2500
+click:672,251
+wait:6500
+click:183,531
+wait:2500
+click:183,531
+wait:4000
+shot:QK-p04
+wait:3000
+shot:QK-p07
+wait:2000
+shot:QK-p09
+wait:4000
+cap:QK-t13
+wait:5000
+shot:QK-p18
+wait:5000
+cap:QK-t23

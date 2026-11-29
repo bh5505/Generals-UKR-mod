@@ -1,0 +1,9 @@
+text_ukraina_256.png | 256x256 | 6.0% | Cyrillic UKRAINA bold yellow stencil text, transparent bg, ~85% width
+text_zsu_128.png | 128x128 | 16.7% | Cyrillic ZSU bold yellow stencil text, transparent bg
+text_slava_256.png | 256x256 | 3.8% | Cyrillic SLAVA UKRAINA bold blue text, transparent bg, one line
+text_number_128.png | 128x128 | 8.9% | Stencil number 001 off-white with small blue 5-point star left, transparent bg
+hazard_128.png | 128x128 | 100.0% | Opaque 45-deg hazard stripes 16px, alternating yellow and blue
+banner_blue_256.png | 256x256 | 100.0% | Opaque blue field, centered yellow UKRAINA at 75% width
+banner_yell_256.png | 256x256 | 100.0% | Opaque yellow field, centered blue SLAVA UKRAINA at 75% width
+crate_mark_128.png | 128x128 | 23.1% | Yellow square outline 6px with small yellow ZSU centered inside, transparent bg
+sign_arrow_64.png | 64x64 | 21.5% | Bold blue right-pointing block arrow with 12px head, transparent bg

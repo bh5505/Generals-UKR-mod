@@ -1,0 +1,71 @@
+﻿CommandSets defined: 511
+
+=== OBJECT CommandSet= resolution (faction overlay) ===
+  -> 0 problems
+
+=== CommandSetUpgrade targets must exist ===
+  ok swap Ukr_GLACommandCenter           -> Ukr_GLACommandCenterCommandSetStarlink
+  ok swap =                              -> Ukr_GLAArmsDealerCommandSetDelivered
+  ok swap =                              -> Ukr_Zel_GLAArmsDealerCommandSetDelivered
+  ok swap =                              -> Ukr_Hrom_GLAArmsDealerCommandSetDelivered
+  ok swap Ukr_Airfield                   -> Ukr_AirfieldCommandSetF16
+  ok swap Ukr_GLAInfantryWorker          -> Ukr_GLAWorkerCommandSet
+  ok swap Ukr_Zel_GLAInfantryWorker      -> Ukr_Zel_GLAWorkerCommandSet
+  ok swap Ukr_Hrom_GLAInfantryWorker     -> Ukr_Hrom_GLAWorkerCommandSet
+  ok swap Ukr_Melnik_GLAInfantryWorker   -> Ukr_Melnik_GLAWorkerCommandSet
+  -> 0 problems
+
+=== Commander/selected-unit sets referenced by UNITS ===
+  Ukr_GLACommandCenter             -> Ukr_GLACommandCenterCommandSet  [0 slots]
+  Ukr_GLACommandCenter             -> Ukr_GLACommandCenterCommandSetStarlink  [0 slots]
+  Ukr_Zel_UkraineCommandCenter     -> Ukr_Zel_GLACommandCenterCommandSet  [0 slots]
+  Ukr_Hrom_UkraineCommandCenter    -> Ukr_Hrom_GLACommandCenterCommandSet  [0 slots]
+  Ukr_Melnik_UkraineCommandCenter  -> Ukr_Melnik_GLACommandCenterCommandSet  [0 slots]
+  Ukr_GLABarracks                  -> Ukr_GLABarracksCommandSet  [0 slots]
+  Ukr_Melnik_GLABarracks           -> Ukr_Melnik_GLABarracksCommandSet  [0 slots]
+  =                                -> Ukr_GLAPalaceCommandSet  [0 slots]
+  =                                -> Ukr_GLAArmsDealerCommandSet  [0 slots]
+  =                                -> Ukr_GLAArmsDealerCommandSetDelivered  [0 slots]
+  =                                -> Ukr_Zel_GLAArmsDealerCommandSet  [0 slots]
+  =                                -> Ukr_Zel_GLAArmsDealerCommandSetDelivered  [0 slots]
+  =                                -> Ukr_Hrom_GLAArmsDealerCommandSet  [0 slots]
+  =                                -> Ukr_Hrom_GLAArmsDealerCommandSetDelivered  [0 slots]
+  Ukr_GLASupplyStash               -> GLASupplyStashCommandSet  [0 slots]
+  =                                -> Ukr_GLABlackMarketCommandSet  [0 slots]
+  =                                -> GLATunnelNetworkCommandSet  [0 slots]
+  =                                -> Ukr_GLAStingerSiteCommandSet  [0 slots]
+  =                                -> Ukr_HimarsBatteryCommandSet  [0 slots]
+  =                                -> Ukr_PatriotBatteryCommandSet  [0 slots]
+  Ukr_Airfield                     -> Ukr_AirfieldCommandSet  [0 slots]
+  Ukr_Airfield                     -> Ukr_AirfieldCommandSetF16  [0 slots]
+  Ukr_GLAInfantryWorker            -> Ukr_GLAWorkerCommandSet  [0 slots]
+  Ukr_GLAInfantryWorker            -> Ukr_GLAWorkerCommandSet  [0 slots]
+  Ukr_Zel_GLAInfantryWorker        -> Ukr_Zel_GLAWorkerCommandSet  [0 slots]
+  Ukr_Zel_GLAInfantryWorker        -> Ukr_Zel_GLAWorkerCommandSet  [0 slots]
+  Ukr_Hrom_GLAInfantryWorker       -> Ukr_Hrom_GLAWorkerCommandSet  [0 slots]
+  Ukr_Hrom_GLAInfantryWorker       -> Ukr_Hrom_GLAWorkerCommandSet  [0 slots]
+  Ukr_Melnik_GLAInfantryWorker     -> Ukr_Melnik_GLAWorkerCommandSet  [0 slots]
+  Ukr_Melnik_GLAInfantryWorker     -> Ukr_Melnik_GLAWorkerCommandSet  [0 slots]
+  =                                -> GLAInfantryRebelCommandSet  [0 slots]
+  Ukr_StormVolunteer               -> GLAInfantryRebelCommandSet  [0 slots]
+  =                                -> GLAInfantryTunnelDefenderCommandSet  [0 slots]
+  =                                -> GLAInfantryTerroristCommandSet  [0 slots]
+  =                                -> GLAInfantryAngryMobCommandSet  [0 slots]
+  =                                -> GLAInfantryHijackerCommandSet  [0 slots]
+  =                                -> GLAInfantrySaboteurCommandSet  [0 slots]
+  =                                -> GLAInfantrySaboteurCommandSet  [0 slots]
+  =                                -> ChinaInfantryBlackLotusCommandSet  [0 slots]
+  =                                -> ChinaInfantryBlackLotusCommandSet  [0 slots]
+  =                                -> GLATankMarauderCommandSet  [0 slots]
+  =                                -> GLATankScorpionCommandSet  [0 slots]
+  =                                -> GLAVehicleQuadCannon  [0 slots]
+  =                                -> GLAVehicleBombTruckCommandSet  [0 slots]
+  =                                -> Ukr_TechnicalCommandSet  [0 slots]
+  =                                -> GLAVehicleScudLauncherCommandSet  [0 slots]
+  Ukr_AmericaTankAbrams            -> AmericaTankCrusaderCommandSet  [0 slots]
+  =                                -> ChinaTroopCrawlerCommandSet  [0 slots]
+  =                                -> ChinaJetMIGCommandSet  [0 slots]
+  =                                -> Ukr_ReconDroneCommandSet  [0 slots]
+  =                                -> GLATankScorpionCommandSet  [0 slots]
+  =                                -> GLATankScorpionCommandSet  [0 slots]
+  =                                -> AmericaJetRaptorCommandSet  [0 slots]

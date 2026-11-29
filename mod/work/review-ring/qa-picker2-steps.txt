@@ -1,0 +1,52 @@
+## Reach the skirmish players pane, open the AI Army dropdown, and walk the list
+## with the Down key so the list scrolls to the Ukraine entries (templates 15..18).
+## Each 'cap' is a QaCap evidence capture; the list must be captured while open,
+## so the Down presses happen before the capture in the same invocation.
+size:0
+wait:1200
+nav:664,134
+wait:4500
+click:673,294
+wait:2500
+click:673,294
+wait:5500
+click:672,251
+wait:2500
+click:672,251
+wait:6000
+cap:PK2-players
+click:343,143
+wait:2500
+keys:down
+wait:400
+keys:down
+wait:400
+keys:down
+wait:400
+keys:down
+wait:400
+keys:down
+wait:400
+keys:down
+wait:400
+keys:down
+wait:400
+keys:down
+wait:400
+keys:down
+wait:900
+shot:PK2-dd-scrolled
+wait:1200
+keys:down
+wait:400
+keys:down
+wait:400
+keys:down
+wait:400
+keys:down
+wait:400
+keys:down
+wait:400
+keys:down
+wait:900
+shot:PK2-dd-scrolled2

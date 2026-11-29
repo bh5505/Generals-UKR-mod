@@ -1,0 +1,20 @@
+﻿scb size: 2272899 chars
+
+=== Does any Ukraine team dict name a UNIT template? ===
+  GLAInfantryRebel             x202
+  GLATankScorpion              x178
+  GLAVehicleTechnical          x69
+  GLAVehicleQuadCannon         x171
+
+=== team dict -> owner pairs present ===
+  --- teamSkirmishUkraine (first ASCII occurrence at 2272623)
+      GLAInfantryHijacker.k..?....l.......m.......n.......o.......p.......q.......r.......s.......t.......u.......v.......w.......x.......y.......z.....{.......|.......}.......~..d.........?.....?.?.......?...._GLA_5TH_WAVE_H.?....GLA Behavior: Hijacker Hunt...f....teamSkirmishUkraine.g....SkirmishUkraine.h....i......f....teamSkirmishUkraineZelenskyy.g....SkirmishUkraineZelenskyy.h....i......f....teamSkirmishUkraineHrom.g....SkirmishUkraineHrom.h....i......f....teamSkirmishUkraineMelnyk.g....SkirmishUkraineMelnyk.h....i.
+  --- teamSkirmishUkraineZelenskyy (first ASCII occurrence at 2272681)
+      ..p.......q.......r.......s.......t.......u.......v.......w.......x.......y.......z.....{.......|.......}.......~..d.........?.....?.?.......?...._GLA_5TH_WAVE_H.?....GLA Behavior: Hijacker Hunt...f....teamSkirmishUkraine.g....SkirmishUkraine.h....i......f....teamSkirmishUkraineZelenskyy.g....SkirmishUkraineZelenskyy.h....i......f....teamSkirmishUkraineHrom.g....SkirmishUkraineHrom.h....i......f....teamSkirmishUkraineMelnyk.g....SkirmishUkraineMelnyk.h....i...?.............
+  --- teamSkirmishUkraineHrom (first ASCII occurrence at 2272757)
+      ......z.....{.......|.......}.......~..d.........?.....?.?.......?...._GLA_5TH_WAVE_H.?....GLA Behavior: Hijacker Hunt...f....teamSkirmishUkraine.g....SkirmishUkraine.h....i......f....teamSkirmishUkraineZelenskyy.g....SkirmishUkraineZelenskyy.h....i......f....teamSkirmishUkraineHrom.g....SkirmishUkraineHrom.h....i......f....teamSkirmishUkraineMelnyk.g....SkirmishUkraineMelnyk.h....i...?.............
+  --- teamSkirmishUkraineMelnyk (first ASCII occurrence at 2272823)
+      ...._GLA_5TH_WAVE_H.?....GLA Behavior: Hijacker Hunt...f....teamSkirmishUkraine.g....SkirmishUkraine.h....i......f....teamSkirmishUkraineZelenskyy.g....SkirmishUkraineZelenskyy.h....i......f....teamSkirmishUkraineHrom.g....SkirmishUkraineHrom.h....i......f....teamSkirmishUkraineMelnyk.g....SkirmishUkraineMelnyk.h....i...?.............
+
+=== Any 'Ukr_' prefix at all inside the .scb? ===
+  Ukr_ occurrences: 0

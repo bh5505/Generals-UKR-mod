@@ -1,0 +1,15 @@
+# batch 4 spec: 3 blanks + 8 duplicate pairs, part 1
+# name	src	L	T	R	B	sheet
+UkrPortrait_ArmourPlant	mod\work\round6\batch\src\armourplant.jpg	745	101	865	197	ukr_ui_portraits.tga
+UkrPortrait_VolunteerCentre	mod\work\round6\batch\src\volunteercentre.jpg	1	201	121	297	ukr_ui_portraits.tga
+UkrSSScudStorm	mod\work\round6\batch\src\ssscudstorm.jpg	187	101	247	149	ukr_ui_cameos.tga
+UkrPortrait_Barracks	mod\work\round6\batch\src\barracks_portrait.jpg	621	101	741	197	ukr_ui_portraits.tga
+UkrPortrait_Himars	mod\work\round6\batch\src\himars_portrait.jpg	497	101	617	197	ukr_ui_portraits.tga
+UkrPortrait_HimarsMobile	mod\work\round6\batch\src\himars_mobile.jpg	497	301	617	397	ukr_ui_portraits.tga
+UkrPortrait_ControlledMine	mod\work\round6\batch\src\controlledmine.jpg	373	201	493	297	ukr_ui_portraits.tga
+UkrPortrait_RebuildSite	mod\work\round6\batch\src\rebuildsite.jpg	497	401	617	497	ukr_ui_portraits.tga
+UkrPortrait_AidDepot	mod\work\round6\batch\src\aiddepot.jpg	869	101	989	197	ukr_ui_portraits.tga
+UkrPortrait_Volunteer	mod\work\round6\batch\src\volunteer_portrait.jpg	869	1	989	97	ukr_ui_portraits.tga
+UkrPortrait_Mobilisation	mod\work\round6\batch\src\mobilisation.jpg	1	101	121	197	ukr_ui_portraits.tga
+UkrSUHeadquarters	mod\work\round6\batch\src\headquarters.jpg	187	151	247	199	ukr_ui_cameos.tga
+UkrSUPalace	mod\work\round6\batch\src\palace.jpg	435	151	495	199	ukr_ui_cameos.tga

@@ -1,0 +1,3 @@
+mod\work\round6\out\zelenskyy.png|Zelenskyy 192
+mod\work\round6\out\hrom.png|Hrom 192
+mod\work\round6\out\melnyk.png|Melnyk 192

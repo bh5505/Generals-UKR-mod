@@ -1,0 +1,5 @@
+Shipped portraits sheet cell 0|mod\work\review-ring\r6\sheetcells\sheet_T72.png
+Shipped portraits sheet cell 1|mod\work\review-ring\r6\sheetcells\sheet_T64.png
+
+Shipped cameo t72|mod\work\round6\out\t72.png
+Shipped cameo t64|mod\work\round6\out\t64.png
