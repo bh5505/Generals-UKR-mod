@@ -100,4 +100,103 @@ Music batches use the music prompts in the main request file, not the announcer 
 
 ## Recommendation
 
-Paste **Batch 01** into Flow now. Listen to the five. If the accent and delivery are right, continue with Batch 02 (same announcer). If not, regenerate Batch 01 before spending the other 198.
+Batch 01 is installed. Paste **Batch 02** next (same woman). Then Batch 03 finishes the announcer.
+
+---
+
+## What to paste into Flow for Batch 02 (19 lines)
+
+Same announcer as Batch 01. Copy everything inside the box.
+
+```
+BATCH 02 — Ukraine Mod announcer (19 lines)
+
+Rules for every clip:
+- English with a Ukrainian accent. Not American, not British.
+- Silent studio. No music, no echo, no radio crackle, no sound effects under the voice.
+- SAME woman as Batch 01: about forty, calm military announcer, medium-low voice, steady, slightly detached.
+- She says the sentence EXACTLY ONCE, then is silent. No second reading. No extra words.
+- Do not shout. Do not whisper.
+- Keep each clip short (aim under 2 seconds of speech).
+- Pronounce HIMARS as HIGH-marz when it appears. Do not say "Scud" unless the sentence below literally contains those letters.
+
+Generate nineteen separate clips. Keep the SAME woman for all nineteen.
+
+1) filename target: EvaUkr_LowPower.wav
+   Sentence: "Low power."
+   Delivery: flat report.
+
+2) filename target: EvaUkr_AllyUnderAttack.wav
+   Sentence: "Ally under attack."
+   Delivery: urgent, one step calmer than "Base under attack."
+
+3) filename target: EvaUkr_BeaconDetected.wav
+   Sentence: "Beacon detected."
+   Delivery: neutral.
+
+4) filename target: EvaUkr_UpgradeComplete.wav
+   Sentence: "Upgrade complete."
+   Delivery: short, satisfied.
+
+5) filename target: EvaUkr_CashStolen.wav
+   Sentence: "Funds stolen."
+   Delivery: sharp report. Not angry.
+
+6) filename target: EvaUkr_VehicleStolen.wav
+   Sentence: "Vehicle stolen."
+   Delivery: sharp report.
+
+7) filename target: EvaUkr_BuildingStolen.wav
+   Sentence: "Building captured."
+   Delivery: heavier than a unit loss.
+
+8) filename target: EvaUkr_BuildingBeingStolen.wav
+   Sentence: "Building being captured."
+   Delivery: a warning, still controlled.
+
+9) filename target: EvaUkr_BuildingSabotaged.wav
+   Sentence: "Building sabotaged."
+   Delivery: a warning.
+
+10) filename target: EvaUkr_SuperweaponDetected_Enemy_Nuke.wav
+    Sentence: "Enemy nuclear missile detected."
+    Delivery: controlled alarm.
+
+11) filename target: EvaUkr_SuperweaponDetected_Enemy_ParticleCannon.wav
+    Sentence: "Enemy particle cannon detected."
+    Delivery: controlled alarm.
+
+12) filename target: EvaUkr_SuperweaponDetected_Enemy_ScudStorm.wav
+    Sentence: "Enemy superweapon detected."
+    Delivery: controlled alarm. Do NOT say "Scud".
+
+13) filename target: EvaUkr_SuperweaponLaunched_Enemy_Nuke.wav
+    Sentence: "Enemy nuclear missile in the air."
+    Delivery: alarm, still not a shout.
+
+14) filename target: EvaUkr_SuperweaponLaunched_Enemy_ParticleCannon.wav
+    Sentence: "Enemy particle cannon firing."
+    Delivery: alarm.
+
+15) filename target: EvaUkr_SuperweaponLaunched_Enemy_ScudStorm.wav
+    Sentence: "Enemy superweapon launched."
+    Delivery: alarm. Do NOT say "Scud".
+
+16) filename target: EvaUkr_SuperweaponLaunched_Enemy_Sneak_Attack.wav
+    Sentence: "Enemy attack from behind."
+    Delivery: urgent.
+
+17) filename target: EvaUkr_SuperweaponLaunched_Enemy_GPS_Scrambler.wav
+    Sentence: "Enemy jamming our radar."
+    Delivery: warning, technical.
+
+18) filename target: EvaUkr_SuperweaponReady_Own_Nuke.wav
+    Sentence: "Nuclear missile ready."
+    Delivery: reward. A small lift.
+
+19) filename target: EvaUkr_SuperweaponReady_Own_ParticleCannon.wav
+    Sentence: "Particle cannon ready."
+    Delivery: reward.
+```
+
+When the zip lands, send it the same way as Batch 01.
