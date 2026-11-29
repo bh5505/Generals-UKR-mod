@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import json
 import os
-import select
+import queue
 import subprocess
 import sys
 import threading
@@ -24,27 +24,42 @@ def main() -> int:
         cwd=cwd,
     )
     err: list[str] = []
-    threading.Thread(
-        target=lambda: err.extend(line.rstrip() for line in proc.stderr),
-        daemon=True,
-    ).start()
+    messages: queue.Queue[dict | None] = queue.Queue()
+
+    def read_stderr() -> None:
+        assert proc.stderr is not None
+        for line in proc.stderr:
+            err.append(line.rstrip())
+
+    def read_stdout() -> None:
+        assert proc.stdout is not None
+        for line in proc.stdout:
+            line = line.strip()
+            if not line:
+                continue
+            messages.put(json.loads(line))
+        messages.put(None)
+
+    threading.Thread(target=read_stderr, daemon=True).start()
+    threading.Thread(target=read_stdout, daemon=True).start()
 
     def send(obj: dict) -> None:
         assert proc.stdin is not None
         proc.stdin.write(json.dumps(obj) + "\n")
         proc.stdin.flush()
 
+    def next_msg(timeout: float) -> dict | None:
+        try:
+            return messages.get(timeout=timeout)
+        except queue.Empty:
+            raise TimeoutError("timed out waiting for ACP message") from None
+
     def wait_id(want: int, timeout: float = 60.0) -> dict:
         end = time.time() + timeout
-        assert proc.stdout is not None
         while time.time() < end:
-            ready, _, _ = select.select([proc.stdout], [], [], max(0.0, end - time.time()))
-            if not ready:
-                break
-            line = proc.stdout.readline()
-            if not line:
-                break
-            msg = json.loads(line)
+            msg = next_msg(max(0.1, end - time.time()))
+            if msg is None:
+                raise RuntimeError("opencode closed stdout before response")
             if msg.get("id") == want:
                 return msg
         raise TimeoutError(f"timed out waiting for response id={want}")
@@ -114,15 +129,10 @@ def main() -> int:
         end = time.time() + 120
         chunks: list[str] = []
         prompt_result = None
-        assert proc.stdout is not None
         while time.time() < end:
-            ready, _, _ = select.select([proc.stdout], [], [], max(0.0, end - time.time()))
-            if not ready:
+            msg = next_msg(max(0.1, end - time.time()))
+            if msg is None:
                 break
-            line = proc.stdout.readline()
-            if not line:
-                break
-            msg = json.loads(line)
             if msg.get("method") == "session/request_permission":
                 send(
                     {
