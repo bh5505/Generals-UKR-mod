@@ -55,62 +55,68 @@ Trim silence under ~30 ms. Ship speech to `mod/uk/Data/Audio/Speech/English/` (a
 
 ---
 
-## What to paste into Flow for Batch 02 (10 lines)
+## What to paste into Flow for Batch 02 (10 clips)
 
-Same announcer woman as Batch 01. Copy everything inside the box.
+Same announcer woman as Batch 01. **Ask Flow for video clips (MP4), not WAV.** Batch 01 came back as `.mp4` files like `Woman_announces_base_under_attack_….mp4` — that is the correct product. We convert to WAV on this end.
+
+Copy everything inside the box.
 
 ```
-BATCH 02 — Ukraine Mod announcer (10 lines)
+BATCH 02 — Ukraine Mod announcer (10 video clips)
+
+Output: ten separate short VIDEO clips (MP4), same format as the previous batch.
+Do NOT produce WAV, MP3, or audio-only files. Video with a clear spoken audio track is required.
 
 Rules for every clip:
 - English with a Ukrainian accent. Not American, not British.
 - Silent studio. No music, no echo, no radio crackle, no sound effects under the voice.
-- SAME woman as Batch 01: about forty, calm military announcer, medium-low voice, steady, slightly detached.
+- SAME woman as the previous five clips: about forty, calm military announcer, medium-low voice, steady, slightly detached.
 - She says the sentence EXACTLY ONCE, then is silent. No second reading. No extra words.
 - Do not shout. Do not whisper.
-- Keep each clip short (aim under 2 seconds of speech).
+- Keep speech under about 2 seconds. Short video is fine.
 
-Generate ten separate clips. Keep the SAME woman for all ten.
+Generate ten separate MP4 clips. Keep the SAME woman for all ten.
+Name or label each clip so the sentence is obvious (for example Woman_announces_low_power.mp4).
 
-1) filename target: EvaUkr_LowPower.wav
+1) label: low_power
    Sentence: "Low power."
    Delivery: flat report.
 
-2) filename target: EvaUkr_AllyUnderAttack.wav
+2) label: ally_under_attack
    Sentence: "Ally under attack."
    Delivery: urgent, one step calmer than "Base under attack."
 
-3) filename target: EvaUkr_BeaconDetected.wav
+3) label: beacon_detected
    Sentence: "Beacon detected."
    Delivery: neutral.
 
-4) filename target: EvaUkr_UpgradeComplete.wav
+4) label: upgrade_complete
    Sentence: "Upgrade complete."
    Delivery: short, satisfied.
 
-5) filename target: EvaUkr_CashStolen.wav
+5) label: funds_stolen
    Sentence: "Funds stolen."
    Delivery: sharp report. Not angry.
 
-6) filename target: EvaUkr_VehicleStolen.wav
+6) label: vehicle_stolen
    Sentence: "Vehicle stolen."
    Delivery: sharp report.
 
-7) filename target: EvaUkr_BuildingStolen.wav
+7) label: building_captured
    Sentence: "Building captured."
    Delivery: heavier than a unit loss.
 
-8) filename target: EvaUkr_BuildingBeingStolen.wav
+8) label: building_being_captured
    Sentence: "Building being captured."
    Delivery: a warning, still controlled.
 
-9) filename target: EvaUkr_BuildingSabotaged.wav
+9) label: building_sabotaged
    Sentence: "Building sabotaged."
    Delivery: a warning.
 
-10) filename target: EvaUkr_SuperweaponDetected_Enemy_Nuke.wav
+10) label: enemy_nuclear_missile_detected
     Sentence: "Enemy nuclear missile detected."
     Delivery: controlled alarm.
 ```
 
-When the zip lands, send it the same way as Batch 01. Ask for Batch 03 next.
+When the zip of MP4s lands, send it here. Ask for Batch 03 next.
