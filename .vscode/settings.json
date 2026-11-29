@@ -1,0 +1,16 @@
+{
+  // Drive OpenCode from Cursor via the ACP Client extension
+  // (formulahendry.acp-client). Cursor's built-in Agent chat is NOT an ACP
+  // client — install the recommended extension, then use the ACP panel.
+  //
+  // If the extension cannot find `opencode`, set "command" to the absolute
+  // path from `which opencode` / `where.exe opencode`.
+  "acp.agents": {
+    "OpenCode": {
+      "command": "opencode",
+      "args": ["acp"]
+    }
+  },
+  "acp.autoApprovePermissions": "ask",
+  "acp.logTraffic": true
+}
