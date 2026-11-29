@@ -78,7 +78,7 @@ Ship path after review: `mod/uk/Data/Audio/Speech/English/` under those same fiv
 
 | Batch | Count | Contents |
 |---|---|---|
-| **01** | **5** | **Announcer FIRST five** — paste block above |
+| **01** | **5** | **DONE 2026-11-29.** Announcer FIRST five — installed to `Speech/English/`. Intake: `mod/work/audio/flow-20261129-batch01/` |
 | 02 | 19 | Rest of announcer, part A (LowPower through Own ScudStorm ready/launched/detected) |
 | 03 | 19 | Rest of announcer, part B (ally + enemy hero lines + remaining) |
 | 04 | 14 | Unit cast RIFLE (all Strilets / shared infantry lines) |
