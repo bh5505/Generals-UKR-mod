@@ -33,3 +33,15 @@ hash -r || true
 echo "InstallOpenCode: $(command -v opencode) -> $(opencode --version)"
 opencode acp --help >/dev/null
 echo "InstallOpenCode: ACP subcommand OK"
+
+# OpenCode Console service account (Cloud Agents inject oc_service_account).
+# Also accept oc_service_settings / OPENCODE_API_KEY aliases.
+KEY="${OPENCODE_API_KEY:-${oc_service_account:-${oc_service_settings:-}}}"
+if [[ -n "${KEY}" ]]; then
+  export OPENCODE_API_KEY="${KEY}"
+  # Background service keeps its own env; ACP/standalone inherit the process env.
+  opencode service set env OPENCODE_API_KEY "${KEY}" >/dev/null
+  echo "InstallOpenCode: OpenCode Console service account wired (OPENCODE_API_KEY)"
+else
+  echo "InstallOpenCode: no service-account secret present; free models only"
+fi

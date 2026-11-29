@@ -3,12 +3,12 @@
   // (formulahendry.acp-client). Cursor's built-in Agent chat is NOT an ACP
   // client — install the recommended extension, then use the ACP panel.
   //
-  // If the extension cannot find `opencode`, set "command" to the absolute
-  // path from `which opencode` / `where.exe opencode`.
+  // tools/opencode-acp.sh maps Cloud secrets (oc_service_account /
+  // oc_service_settings) onto OPENCODE_API_KEY for the Console service account.
   "acp.agents": {
     "OpenCode": {
-      "command": "opencode",
-      "args": ["acp"]
+      "command": "${workspaceFolder}/tools/opencode-acp.sh",
+      "args": []
     }
   },
   "acp.autoApprovePermissions": "ask",
