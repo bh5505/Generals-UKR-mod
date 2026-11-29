@@ -16,32 +16,32 @@ Full line text and casting rules: `GOOGLE-FLOW-AUDIO-REQUEST.md`.
 | **02** | **10** | Announcer: LowPower → Enemy Nuke detected (MP4 paste already issued) |
 | **03** | **9** | Announcer: Enemy Particle detected → Own Particle ready |
 | **04** | **9** | Announcer: Own HIMARS ready → Ally Particle launched |
-| **05** | **9** | Announcer: Ally superweapon → Own sniper compromised — **paste below** |
-| 06 | 1 | Announcer leftover: Own ColonelBurton (last EVA line) |
+| **05** | **9** | Announcer: Ally superweapon → Own sniper compromised (paste issued) |
+| **06** | **1** | Announcer leftover: Own ColonelBurton (paste issued) |
 | 07 | 9 | Unit RIFLE part A |
 | 08 | 5 | Unit RIFLE part B |
-| 08 | 9 | VOL (3) + BUILD part A (6) |
-| 09 | 9 | BUILD part B |
-| 10 | 9 | MOB (6) + VSN (3) |
-| 11 | 8 | SAB |
-| 12 | 9 | TRP part A |
-| 13 | 1 | TRP leftover |
-| 14 | 9 | T72 (+ upgrade `ukura`) |
-| 15 | 8 | ABR |
-| 16 | 9 | MAR (8) + STG (1) |
-| 17 | 9 | SHK part A |
-| 18 | 2 | SHK leftover |
-| 19 | 9 | HIM part A |
-| 20 | 2 | HIM leftover + `ukurb` |
-| 21 | 8 | BOM |
-| 22 | 9 | PIK part A |
-| 23 | 1 | PIK leftover |
-| 24 | 9 | RPG |
-| 25 | 9 | MIG |
-| 26 | 9 | F16 part A |
-| 27 | 2 | F16 leftover + eject `ukpeja` |
-| 28 | 2 | Music: `UKR_Theme` + `UKR_Score` (still video or audio per Flow; we re-encode) |
-| 29 | 4 | In-match `UKR_Game_01` … `04` |
+| 09 | 9 | VOL (3) + BUILD part A (6) |
+| 10 | 9 | BUILD part B |
+| 11 | 9 | MOB (6) + VSN (3) |
+| 12 | 8 | SAB |
+| 13 | 9 | TRP part A |
+| 14 | 1 | TRP leftover |
+| 15 | 9 | T72 (+ upgrade `ukura`) |
+| 16 | 8 | ABR |
+| 17 | 9 | MAR (8) + STG (1) |
+| 18 | 9 | SHK part A |
+| 19 | 2 | SHK leftover |
+| 20 | 9 | HIM part A |
+| 21 | 2 | HIM leftover + `ukurb` |
+| 22 | 8 | BOM |
+| 23 | 9 | PIK part A |
+| 24 | 1 | PIK leftover |
+| 25 | 9 | RPG |
+| 26 | 9 | MIG |
+| 27 | 9 | F16 part A |
+| 28 | 2 | F16 leftover + eject `ukpeja` |
+| 29 | 2 | Music: `UKR_Theme` + `UKR_Score` (still video or audio per Flow; we re-encode) |
+| 30 | 4 | In-match `UKR_Game_01` … `04` |
 
 Keep one cast description fixed inside a unit batch. Do not mix tanker and pilot in one request.
 
