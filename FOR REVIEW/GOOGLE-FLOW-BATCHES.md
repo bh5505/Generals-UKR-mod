@@ -200,3 +200,102 @@ Generate nineteen separate clips. Keep the SAME woman for all nineteen.
 ```
 
 When the zip lands, send it the same way as Batch 01.
+
+---
+
+## What to paste into Flow for Batch 03 (19 lines)
+
+Last announcer batch. Same woman. Copy everything inside the box.
+
+```
+BATCH 03 — Ukraine Mod announcer (19 lines)
+
+Rules for every clip:
+- English with a Ukrainian accent. Not American, not British.
+- Silent studio. No music, no echo, no radio crackle, no sound effects under the voice.
+- SAME woman as Batch 01 and Batch 02: about forty, calm military announcer, medium-low voice, steady, slightly detached.
+- She says the sentence EXACTLY ONCE, then is silent. No second reading. No extra words.
+- Do not shout. Do not whisper.
+- Keep each clip short (aim under 2 seconds of speech).
+- Pronounce HIMARS as HIGH-marz. Do not say "Scud" unless the sentence below literally contains those letters.
+
+Generate nineteen separate clips. Keep the SAME woman for all nineteen.
+
+1) filename target: EvaUkr_SuperweaponReady_Own_ScudStorm.wav
+   Sentence: "HIMARS ready."
+   Delivery: reward. A small lift. HIGH-marz.
+
+2) filename target: EvaUkr_SuperweaponLaunched_Own_Nuke.wav
+   Sentence: "Our nuclear missile is away."
+   Delivery: confirmation, confident.
+
+3) filename target: EvaUkr_SuperweaponLaunched_Own_ParticleCannon.wav
+   Sentence: "Our particle cannon has fired."
+   Delivery: confirmation.
+
+4) filename target: EvaUkr_SuperweaponLaunched_Own_ScudStorm.wav
+   Sentence: "Our HIMARS is away."
+   Delivery: confirmation. HIGH-marz.
+
+5) filename target: EvaUkr_SuperweaponDetected_Own_Nuke.wav
+   Sentence: "Our nuclear missile detected."
+   Delivery: confirmation.
+
+6) filename target: EvaUkr_SuperweaponDetected_Own_ParticleCannon.wav
+   Sentence: "Our particle cannon detected."
+   Delivery: confirmation.
+
+7) filename target: EvaUkr_SuperweaponDetected_Own_ScudStorm.wav
+   Sentence: "Our HIMARS is online."
+   Delivery: confirmation. HIGH-marz.
+
+8) filename target: EvaUkr_SuperweaponLaunched_Ally_Nuke.wav
+   Sentence: "Ally launched nuclear missile."
+   Delivery: report, not an alarm.
+
+9) filename target: EvaUkr_SuperweaponLaunched_Ally_ParticleCannon.wav
+   Sentence: "Ally particle cannon fired."
+   Delivery: report.
+
+10) filename target: EvaUkr_SuperweaponLaunched_Ally_ScudStorm.wav
+    Sentence: "Ally superweapon launched."
+    Delivery: report. Do NOT say "Scud". An ally may not be Ukraine.
+
+11) filename target: EvaUkr_SuperweaponDetected_Ally_Nuke.wav
+    Sentence: "Ally nuclear missile detected."
+    Delivery: report.
+
+12) filename target: EvaUkr_SuperweaponDetected_Ally_ParticleCannon.wav
+    Sentence: "Ally particle cannon detected."
+    Delivery: report.
+
+13) filename target: EvaUkr_SuperweaponDetected_Ally_ScudStorm.wav
+    Sentence: "Ally scud storm detected."
+    Delivery: report. This one DOES say "scud storm" — the ally may be GLA.
+
+14) filename target: EvaUkr_EnemyBlackLotusDetected.wav
+    Sentence: "Enemy infiltrator detected."
+    Delivery: warning.
+
+15) filename target: EvaUkr_EnemyJarmenKellDetected.wav
+    Sentence: "Enemy sniper detected."
+    Delivery: warning.
+
+16) filename target: EvaUkr_EnemyColonelBurtonDetected.wav
+    Sentence: "Enemy commando detected."
+    Delivery: warning.
+
+17) filename target: EvaUkr_OwnBlackLotusDetected.wav
+    Sentence: "Our agent is compromised."
+    Delivery: bad news, flat.
+
+18) filename target: EvaUkr_OwnJarmenKellDetected.wav
+    Sentence: "Our sniper is compromised."
+    Delivery: flat.
+
+19) filename target: EvaUkr_OwnColonelBurtonDetected.wav
+    Sentence: "Our commando is compromised."
+    Delivery: flat.
+```
+
+When the zip lands, send it the same way as Batch 01. After this, the announcer set is complete; Batch 04 starts unit voices (RIFLE).
