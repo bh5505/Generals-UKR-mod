@@ -24,7 +24,7 @@ def main() -> int:
         cwd=cwd,
     )
     err: list[str] = []
-    messages: queue.Queue[dict | None] = queue.Queue()
+    messages: queue.Queue[dict | BaseException | None] = queue.Queue()
 
     def read_stderr() -> None:
         assert proc.stderr is not None
@@ -33,12 +33,22 @@ def main() -> int:
 
     def read_stdout() -> None:
         assert proc.stdout is not None
-        for line in proc.stdout:
-            line = line.strip()
-            if not line:
-                continue
-            messages.put(json.loads(line))
-        messages.put(None)
+        try:
+            for line in proc.stdout:
+                line = line.strip()
+                if not line:
+                    continue
+                try:
+                    messages.put(json.loads(line))
+                except json.JSONDecodeError as exc:
+                    messages.put(
+                        ValueError(
+                            f"invalid ACP JSON from opencode stdout: {line!r}"
+                        ).with_traceback(exc.__traceback__)
+                    )
+                    return
+        finally:
+            messages.put(None)
 
     threading.Thread(target=read_stderr, daemon=True).start()
     threading.Thread(target=read_stdout, daemon=True).start()
@@ -50,9 +60,12 @@ def main() -> int:
 
     def next_msg(timeout: float) -> dict | None:
         try:
-            return messages.get(timeout=timeout)
+            item = messages.get(timeout=timeout)
         except queue.Empty:
             raise TimeoutError("timed out waiting for ACP message") from None
+        if isinstance(item, BaseException):
+            raise item
+        return item
 
     def wait_id(want: int, timeout: float = 60.0) -> dict:
         end = time.time() + timeout
