@@ -1,6 +1,22 @@
 {
   "$schema": "https://opencode.ai/config.json",
 
+  // Default for new ACP / TUI sessions and for subagents that inherit the
+  // parent model. Named role agents under .opencode/agents/ already pin this.
+  // MODEL POLICY: mod\work\ORG.md §8.
+  "model": "console-commandcode/deepseek/deepseek-v4.1-flash",
+
+  // Pin built-in ACP delegation targets so explore/general do not drift off
+  // the fleet default when a parent session has a different model selected.
+  "agents": {
+    "explore": {
+      "model": "console-commandcode/deepseek/deepseek-v4.1-flash"
+    },
+    "general": {
+      "model": "console-commandcode/deepseek/deepseek-v4.1-flash"
+    }
+  },
+
   // --- Fleet capacity -------------------------------------------------------
   // The default is 1, which means a subagent CANNOT start its own subagents.
   // That made the fleet a hard 2-level tree (orchestrator + one ring) no matter
