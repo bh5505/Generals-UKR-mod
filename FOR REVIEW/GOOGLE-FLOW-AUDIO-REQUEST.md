@@ -4,6 +4,8 @@
 
 Written 29 November 2026. Every filename is the name the 2003 engine already looks up. A wrong character plays silence, with no error.
 
+**Flow limit:** at most **24 generations per request**. Flow returns **video**, not `.wav` / `.mp3`, and cannot run ffmpeg or write `delivery/` on your machine. Use `GOOGLE-FLOW-BATCHES.md` for paste-ready chunks. **Start with Batch 01 (5 announcer lines).**
+
 ## What is still needed
 
 The game already has audio. Almost all of it is a text-to-speech robot, one speaker, one pitch. A previous Grok pass made five announcer lines in Ukrainian; those were the wrong language and were pulled. Decision D7 stands: **English, spoken with a Ukrainian accent.** No real person's voice. No singing.
