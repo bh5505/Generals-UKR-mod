@@ -1,13 +1,27 @@
 # --- WARNING -----------------------------------------------------------------
-# The project tree is ~35 GB, but only ~235 MB is source. Almost all of the bulk
+# The project tree is ~35 GB, but only ~250 MB is source. Almost all of the bulk
 # is generated output: packed .big archives, per-version snapshots, bisect
 # scratch, extracted archives, and per-agent working copies.
 #
-# GitHub hard-rejects any single file over 100 MB, warns above 50 MB, and
+# GitHub hard-rejects any single file over 100 MiB, warns above 50 MiB, and
 # recommends repos stay under 1 GB. This file is what makes the migration legal.
 #
-# VERIFIED before committing: 73 files exceed 100 MB (9.9 GB total); of the
-# source set, the largest single file is 4.0 MB and NONE exceed 100 MB.
+# VERIFIED before committing: 73 files exceed 100 MiB (9.9 GB total); of the
+# source set, the largest single file is 4.0 MB and NONE exceed 100 MiB.
+#
+# -----------------------------------------------------------------------------
+# IMPORTANT — read before editing the mod/work rules.
+#
+# An exclusion like `mod/work/*` EXCLUDES THE DIRECTORY ITSELF. Git then never
+# descends into it, so no later `!` negation inside it can ever match. That bug
+# is why `mod/work/Art` was silently absent from the first migration despite
+# being explicitly intended to be tracked.
+#
+# The rule is therefore:
+#     mod/work/*      EXCLUDES the directory  -> un-rescuable by any `!`
+#     mod/work/**     EXCLUDES the contents   -> parents stay traversable
+#
+# Use `mod/work/**`, never `mod/work/*`, and every `!` below will work.
 # -----------------------------------------------------------------------------
 
 # === PACKED ARTEFACTS =========================================================
@@ -22,15 +36,16 @@ mod/dist-src/UkraineMod.big
 # release history; these are duplicates of it.
 mod/versions/
 
-# === THE WHOLE SCRATCH TREE ===================================================
+# === THE SCRATCH TREE =========================================================
 # 24.1 GB / 96,323 files of working data. mod/work/ccx alone is 50,683 files.
 #
-# The exception list further down pulls back the few things under mod/work that
-# are genuine source rather than scratch: the queue (merge packages), the
-# decision record, the review-ring reports, and the agent briefs.
-mod/work/*
+# NOTE `/**` not `/*` — see the warning at the top. With `/*` every `!` below
+# would be dead and the whole of mod/work would stay untracked.
+mod/work/**
 
 # === WHAT SURVIVES IN mod/work ================================================
+# Merge packages, the decision record, the review ledger, agent briefs, and the
+# pre-edit art snapshots (the only non-regenerable history in the scratch tree).
 !mod/work/queue/
 !mod/work/queue/**
 !mod/work/DECISIONS.md
@@ -48,24 +63,25 @@ mod/work/*
 !mod/work/round7/**
 !mod/work/art-star/
 !mod/work/art-star/**
-!mod/work/artdir/
-!mod/work/artdir/**
 !mod/work/renderer/
 !mod/work/renderer/**
 !mod/work/starfix/
 !mod/work/starfix/**
 
-# But never the bulky artefacts inside those, even where the dir is kept
-mod/work/**/*.big
-mod/work/**/*.tga
-mod/work/**/*.png
-mod/work/**/*.w3d
+# ART SNAPSHOTS — 158 MB, 1,120 files.
+# These are point-in-time copies of art sheets taken BEFORE each edit pass. They
+# are the only record of what a sheet looked like prior to a given change, and
+# they cannot be regenerated from the shipping set. Small enough to keep.
+!mod/work/Art/
 !mod/work/Art/**
+!mod/work/artdir/
+!mod/work/artdir/**
+!mod/work/art-upgrades-v2/
 !mod/work/art-upgrades-v2/**
 
-# === EDITOR / TOOLING RESIDUE =================================================
-# CheckShipHygiene exists because .bak files once shipped inside the archive.
-# Keep them out of git for the same reason.
+# === RESIDUE, EVEN INSIDE KEPT DIRECTORIES ====================================
+# These come last so they override the negations above. `.tga` and `.png` are
+# NOT excluded here any more — the art snapshot directories are the point.
 *.bak
 *.bak-*
 *.orig
@@ -74,7 +90,13 @@ mod/work/**/*.w3d
 *.log
 *.dmp
 *.pre-round*
+*.pre-round.bak
 ReleaseCrashInfo*.txt
+
+# Binary scratch that is genuinely large and reproducible, even where the
+# containing directory is kept.
+mod/work/**/*.big
+mod/work/**/UkraineMod*.big
 
 # === SYSTEM NOISE =============================================================
 Thumbs.db

@@ -147,21 +147,37 @@ $excluded = [ordered]@{
 }
 
 # --------------------------------------------------------------------------------------------
-# verdict classification - failure is sticky
+# verdict classification - failure is sticky.
+#
+# Exit codes are NOT all 0-or-1. Some gates use a richer contract; CheckCsfFatal documents
+#   0 = all fatal checks passed, 1 = at least one FATAL failed, 2 = ONLY WARN-level findings,
+#   3 = file/tooling problem
+# so "exit != 0 => FAIL" would grade a warn-only CSF as broken. That is the same class of bug as
+# the original -SkipFreshPack one this header describes: a wrapper that lies about a good tree.
+# A non-zero exit therefore only OVERRIDES a verdict when the text does not already say PASS.
 # --------------------------------------------------------------------------------------------
 function Get-Verdict([string]$outText, [int]$exitCode) {
   $lines = $outText -split "`r?`n"
   $verdict = $null
+  $vline = ''
   foreach ($l in $lines) {
     if ($l -match '^\s*(RESULT|GATE)\s*:\s*(\S+)') { $verdict = $Matches[2].ToUpper(); $vline = $l.Trim(); continue }
     if ($l -match '^\s*PASS\b') { if (-not $verdict) { $verdict = 'PASS'; $vline = $l.Trim() }; continue }
     if ($l -match '^\s*FAIL\b')  { $verdict = 'FAIL'; $vline = $l.Trim(); continue }
   }
-  if (-not $vline) { $vline = '' }
-  if ($exitCode -ne 0)                        { return @('FAIL',    $(if ($vline) { $vline } else { "exit code $exitCode, no verdict line" })) }
-  if ($verdict -eq 'PASS' -or $verdict -eq 'CLEAN' -or $verdict -eq 'OK') { return @('PASS', $vline) }
-  if (-not $verdict)                          { return @('ERRORED', $(if ($vline) { $vline } else { 'no verdict line and no exit code' })) }
-  return @('FAIL', $vline)
+
+  $isPass = ($verdict -eq 'PASS' -or $verdict -eq 'CLEAN' -or $verdict -eq 'OK')
+
+  if ($isPass) {
+    # a PASS verdict with a non-zero exit is only acceptable where the gate DEFINES that exit
+    # to mean "passed with warnings". Anything else is a contradiction and must not be green.
+    if ($exitCode -eq 0) { return @('PASS', $vline) }
+    if ($exitCode -eq 2 -and $outText -match 'warning') { return @('PASS-WARN', $vline) }
+    return @('ERRORED', ($vline + "  [contradiction: exit $exitCode with a PASS verdict]"))
+  }
+  if ($verdict) { return @('FAIL', $vline) }
+  if ($exitCode -ne 0) { return @('FAIL', "exit code $exitCode, no verdict line") }
+  return @('ERRORED', 'no verdict line and no exit code')
 }
 
 function Get-GateParams([string]$path) {
@@ -292,22 +308,31 @@ foreach ($g in $gates) {
 $cov = Get-SuiteCoverage -ToolsDir $tools -GateList $gates -ExclusionMap $excluded
 
 $pass  = @($results | Where-Object { $_.Status -eq 'PASS' })
+$warn  = @($results | Where-Object { $_.Status -eq 'PASS-WARN' })
 $fail  = @($results | Where-Object { $_.Status -eq 'FAIL' })
 $err   = @($results | Where-Object { $_.Status -eq 'ERRORED' })
 $miss  = @($results | Where-Object { $_.Status -eq 'MISSING' })
+
+# every result must land in exactly one bucket, or the count silently under-reports
+$bucketed = $pass.Count + $warn.Count + $fail.Count + $err.Count + $miss.Count
+if ($bucketed -ne $results.Count) {
+  'INCONSISTENT TALLY: {0} results but {1} bucketed - a status is unhandled' -f $results.Count, $bucketed
+  $results | Group-Object Status | ForEach-Object { '   status ' + $_.Name + ' x ' + $_.Count }
+}
 
 '================================================================'
 ' GATE SUITE'
 '================================================================'
 foreach ($r in $results) {
-  '  {0,-8} {1,-28} {2}' -f $r.Status, $r.Gate, $r.Detail
+  '  {0,-9} {1,-28} {2}' -f $r.Status, $r.Gate, $r.Detail
 }
 ''
-'  gates:   ' + $results.Count
-'  PASS:    ' + $pass.Count
-'  FAIL:    ' + $fail.Count
-'  ERRORED: ' + $err.Count
-'  MISSING: ' + $miss.Count
+'  gates:    ' + $results.Count
+'  PASS:     ' + $pass.Count
+'  PASS-WARN:' + $warn.Count
+'  FAIL:     ' + $fail.Count
+'  ERRORED:  ' + $err.Count
+'  MISSING:  ' + $miss.Count
 ''
 '----------------------------------------------------------------'
 ' COMPLETENESS - every Check*.ps1 in tools\ must be accounted for'
@@ -329,14 +354,15 @@ if ($cov.Stale.Count -gt 0) {
 ''
 if (($fail.Count + $err.Count + $miss.Count) -eq 0) {
   if ($cov.Unaccounted.Count -eq 0) {
-    'RESULT: PASS - all {0} gates green, {1} of {2} checks accounted for' -f $results.Count, $cov.Accounted, $cov.OnDisk
+    'RESULT: PASS - {0} of {1} gates green, {2} passed with warnings, {3} of {4} checks accounted for' -f $pass.Count, $results.Count, $warn.Count, $cov.Accounted, $cov.OnDisk
   } else {
-    'RESULT: PASS ({0} gates green) with {1} UNWIRED gate(s) - coverage is not complete' -f $results.Count, $cov.Unaccounted.Count
+    'RESULT: PASS ({0} green, {1} warn) with {2} UNWIRED gate(s) - coverage is not complete' -f $pass.Count, $warn.Count, $cov.Unaccounted.Count
   }
 } else {
-  'RESULT: FAIL - {0} fail, {1} errored, {2} missing, {3} unwired' -f $fail.Count, $err.Count, $miss.Count, $cov.Unaccounted.Count
+  'RESULT: FAIL - {0} fail, {1} errored, {2} missing, {3} unwired ({4} green, {5} warn)' -f $fail.Count, $err.Count, $miss.Count, $cov.Unaccounted.Count, $pass.Count, $warn.Count
   $fail + $err + $miss | ForEach-Object { '   ' + $_.Status + ' ' + $_.Gate + ' :: ' + $_.Detail }
   if ($cov.Unaccounted.Count -gt 0) {
     $cov.Unaccounted | ForEach-Object { '   UNWIRED ' + $_ + ' :: not in the suite and not explained' }
   }
 }
+$warn | ForEach-Object { '   PASS-WARN ' + $_.Gate + ' :: ' + $_.Detail }
