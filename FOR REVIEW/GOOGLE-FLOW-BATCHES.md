@@ -242,4 +242,34 @@ Name or label each clip so the sentence is obvious (for example Woman_announces_
    Delivery: flat.
 ```
 
-When the zip of MP4s lands, send it here. Ask for Batch 06 (last announcer line: "Our commando is compromised.").
+When the zip of MP4s lands, send it here. Ask for Batch 06 next.
+
+---
+
+## What to paste into Flow for Batch 06 (1 video clip)
+
+Last announcer line. Same woman. **MP4 only.** After this, EVA is complete; Batch 07 starts unit voices (RIFLE).
+
+```
+BATCH 06 — Ukraine Mod announcer (1 video clip)
+
+Output: one short VIDEO clip (MP4), same format as before.
+Do NOT produce WAV, MP3, or audio-only files. Video with a clear spoken audio track is required.
+
+Rules:
+- English with a Ukrainian accent. Not American, not British.
+- Silent studio. No music, no echo, no radio crackle, no sound effects under the voice.
+- SAME woman as the previous announcer clips: about forty, calm military announcer, medium-low voice, steady, slightly detached.
+- She says the sentence EXACTLY ONCE, then is silent. No second reading. No extra words.
+- Do not shout. Do not whisper.
+- Keep speech under about 2 seconds. Short video is fine.
+
+Generate one MP4 clip.
+Name or label: Woman_announces_our_commando_is_compromised.mp4
+
+1) label: our_commando_is_compromised
+   Sentence: "Our commando is compromised."
+   Delivery: flat.
+```
+
+When the zip lands, send it here. Ask for Batch 07 (unit RIFLE, 9 clips) next.
