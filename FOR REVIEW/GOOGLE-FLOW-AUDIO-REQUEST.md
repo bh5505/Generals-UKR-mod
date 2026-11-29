@@ -4,7 +4,7 @@
 
 Written 29 November 2026. Every filename is the name the 2003 engine already looks up. A wrong character plays silence, with no error.
 
-**Flow limit:** at most **24 generations per request**. Flow returns **video**, not `.wav` / `.mp3`, and cannot run ffmpeg or write `delivery/` on your machine. Use `GOOGLE-FLOW-BATCHES.md` for paste-ready chunks. **Start with Batch 01 (5 announcer lines).**
+**Flow limit:** at most **10 generations per request** (19 failed). Flow returns **video**, not `.wav` / `.mp3`, and cannot run ffmpeg or write `delivery/` on your machine. Use `GOOGLE-FLOW-BATCHES.md` for paste-ready chunks. Batch 01 is done; next is Batch 02 (10 announcer lines).
 
 ## What is still needed
 
