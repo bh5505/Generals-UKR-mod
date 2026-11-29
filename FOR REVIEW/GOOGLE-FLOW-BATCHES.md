@@ -338,4 +338,53 @@ Name or label each clip so the sentence is obvious (for example Man_says_yes_com
    Delivery: firm, not excited.
 ```
 
-When the zip lands, send it here. Ask for Batch 08 (RIFLE leftover, 5 clips) next.
+When the zip lands, send it here. Ask for Batch 08 next.
+
+---
+
+## What to paste into Flow for Batch 08 (5 video clips)
+
+**Same RIFLE cast as Batch 07.** Last five rifleman lines. **MP4 only.**
+
+```
+BATCH 08 — Ukraine Mod unit voice RIFLE (5 video clips)
+
+Output: five separate short VIDEO clips (MP4), same format as before.
+Do NOT produce WAV, MP3, or audio-only files. Video with a clear spoken audio track is required.
+
+Cast (SAME young man as Batch 07 — do not switch voices):
+- Young man, early twenties. Light voice, eager, medium-fast.
+- A rifleman answering orders on a radio.
+
+Rules for every clip:
+- English with a Ukrainian accent. Not American, not British.
+- Silent studio. No music, no echo, no radio crackle, no sound effects under the voice.
+- He says the sentence EXACTLY ONCE, then is silent. No second reading. No extra words.
+- Do not shout into distortion. Do not whisper.
+- Keep speech under about 1.5 seconds. Short video is fine.
+
+Generate five separate MP4 clips. Keep the SAME young man for all five.
+Name or label each clip so the sentence is obvious.
+
+1) label: taking_the_building
+   Sentence: "Taking the building."
+   Delivery: acknowledging.
+
+2) label: we_must_fall_back
+   Sentence: "We must fall back!"
+   Delivery: afraid, still intelligible.
+
+3) label: capturing_the_building
+   Sentence: "Capturing the building."
+   Delivery: working, concentrated.
+
+4) label: flag_going_up
+   Sentence: "Flag going up!"
+   Delivery: a small lift. The capture succeeded.
+
+5) label: trap_is_set
+   Sentence: "Trap is set."
+   Delivery: flat, quiet, satisfied.
+```
+
+When the zip lands, send it here. Ask for Batch 09 (VOL + BUILD part A, 9 clips) next.
