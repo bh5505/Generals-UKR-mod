@@ -272,4 +272,70 @@ Name or label: Woman_announces_our_commando_is_compromised.mp4
    Delivery: flat.
 ```
 
-When the zip lands, send it here. Ask for Batch 07 (unit RIFLE, 9 clips) next.
+When the zip lands, send it here. Ask for Batch 07 next.
+
+---
+
+## What to paste into Flow for Batch 07 (9 video clips)
+
+**New cast: RIFLE** — not the announcer woman. Young male infantry on a radio. **MP4 only.**
+
+```
+BATCH 07 — Ukraine Mod unit voice RIFLE (9 video clips)
+
+Output: nine separate short VIDEO clips (MP4), same format as the announcer batches.
+Do NOT produce WAV, MP3, or audio-only files. Video with a clear spoken audio track is required.
+
+Cast (use this SAME man for all nine — do not reuse the announcer woman):
+- Young man, early twenties. Light voice, eager, medium-fast.
+- A rifleman answering orders on a radio. Not a tanker, not a pilot, not an announcer.
+
+Rules for every clip:
+- English with a Ukrainian accent. Not American, not British.
+- Silent studio. No music, no echo, no radio crackle, no sound effects under the voice.
+- He says the sentence EXACTLY ONCE, then is silent. No second reading. No extra words.
+- Do not shout into distortion. Do not whisper.
+- Keep speech under about 1.5 seconds. Short video is fine.
+- Pronounce Strilets as strih-LETS.
+
+Generate nine separate MP4 clips. Keep the SAME young man for all nine.
+Name or label each clip so the sentence is obvious (for example Man_says_yes_command.mp4).
+
+1) label: yes_command
+   Sentence: "Yes, command?"
+   Delivery: relaxed, half a beat of confidence. First bark a player hears.
+
+2) label: strilets_here_command
+   Sentence: "Strilets here, command."
+   Delivery: select. strih-LETS.
+
+3) label: moving_out_now
+   Sentence: "Moving out now."
+   Delivery: acknowledging an order.
+
+4) label: on_the_move
+   Sentence: "On the move."
+   Delivery: acknowledging.
+
+5) label: going_to_position
+   Sentence: "Going to position."
+   Delivery: acknowledging.
+
+6) label: opening_fire
+   Sentence: "Opening fire!"
+   Delivery: committed. Not a scream.
+
+7) label: attacking_target
+   Sentence: "Attacking target."
+   Delivery: committed.
+
+8) label: strilets_ready_for_duty
+   Sentence: "Strilets ready for duty."
+   Delivery: just finished training. Slightly raw. strih-LETS.
+
+9) label: we_take_them_alive
+   Sentence: "We take them alive."
+   Delivery: firm, not excited.
+```
+
+When the zip lands, send it here. Ask for Batch 08 (RIFLE leftover, 5 clips) next.
