@@ -14,11 +14,12 @@ Full line text and casting rules: `GOOGLE-FLOW-AUDIO-REQUEST.md`.
 |---|---|---|
 | **01** | **5** | **DONE.** Announcer FIRST five. `mod/work/audio/flow-20261129-batch01/` |
 | **02** | **10** | Announcer: LowPower → Enemy Nuke detected (MP4 paste already issued) |
-| **03** | **9** | Announcer: Enemy Particle detected → Own Particle ready — **paste below** |
-| 04 | 9 | Announcer: Own HIMARS ready → Ally Particle launched |
-| 05 | 9 | Announcer: Ally superweapon launched → Own ColonelBurton (finishes EVA; 9 lines) |
-| 06 | 9 | Unit RIFLE part A |
-| 07 | 5 | Unit RIFLE part B |
+| **03** | **9** | Announcer: Enemy Particle detected → Own Particle ready |
+| **04** | **9** | Announcer: Own HIMARS ready → Ally Particle launched |
+| **05** | **9** | Announcer: Ally superweapon → Own sniper compromised — **paste below** |
+| 06 | 1 | Announcer leftover: Own ColonelBurton (last EVA line) |
+| 07 | 9 | Unit RIFLE part A |
+| 08 | 5 | Unit RIFLE part B |
 | 08 | 9 | VOL (3) + BUILD part A (6) |
 | 09 | 9 | BUILD part B |
 | 10 | 9 | MOB (6) + VSN (3) |
@@ -178,4 +179,67 @@ Name or label each clip so the sentence is obvious (for example Woman_announces_
    Delivery: report.
 ```
 
-When the zip of MP4s lands, send it here. Ask for Batch 05 next (last 9 announcer lines).
+When the zip of MP4s lands, send it here. Ask for Batch 05 next.
+
+---
+
+## What to paste into Flow for Batch 05 (9 video clips)
+
+Same announcer woman. **MP4 only — no WAV.** After this, one announcer line remains (Batch 06), then unit voices.
+
+```
+BATCH 05 — Ukraine Mod announcer (9 video clips)
+
+Output: nine separate short VIDEO clips (MP4), same format as before.
+Do NOT produce WAV, MP3, or audio-only files. Video with a clear spoken audio track is required.
+
+Rules for every clip:
+- English with a Ukrainian accent. Not American, not British.
+- Silent studio. No music, no echo, no radio crackle, no sound effects under the voice.
+- SAME woman as the previous announcer clips: about forty, calm military announcer, medium-low voice, steady, slightly detached.
+- She says the sentence EXACTLY ONCE, then is silent. No second reading. No extra words.
+- Do not shout. Do not whisper.
+- Keep speech under about 2 seconds. Short video is fine.
+- Do not say "Scud" unless the sentence below literally contains those letters.
+
+Generate nine separate MP4 clips. Keep the SAME woman for all nine.
+Name or label each clip so the sentence is obvious (for example Woman_announces_ally_superweapon_launched.mp4).
+
+1) label: ally_superweapon_launched
+   Sentence: "Ally superweapon launched."
+   Delivery: report. Do NOT say "Scud". An ally may not be Ukraine.
+
+2) label: ally_nuclear_missile_detected
+   Sentence: "Ally nuclear missile detected."
+   Delivery: report.
+
+3) label: ally_particle_cannon_detected
+   Sentence: "Ally particle cannon detected."
+   Delivery: report.
+
+4) label: ally_scud_storm_detected
+   Sentence: "Ally scud storm detected."
+   Delivery: report. This one DOES say "scud storm" — the ally may be GLA.
+
+5) label: enemy_infiltrator_detected
+   Sentence: "Enemy infiltrator detected."
+   Delivery: warning.
+
+6) label: enemy_sniper_detected
+   Sentence: "Enemy sniper detected."
+   Delivery: warning.
+
+7) label: enemy_commando_detected
+   Sentence: "Enemy commando detected."
+   Delivery: warning.
+
+8) label: our_agent_is_compromised
+   Sentence: "Our agent is compromised."
+   Delivery: bad news, flat.
+
+9) label: our_sniper_is_compromised
+   Sentence: "Our sniper is compromised."
+   Delivery: flat.
+```
+
+When the zip of MP4s lands, send it here. Ask for Batch 06 (last announcer line: "Our commando is compromised.").
