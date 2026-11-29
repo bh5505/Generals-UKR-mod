@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "useapi-google-flow": {
+      "url": "https://api.useapi.net/v1/google-flow/mcp",
+      "headers": {
+        "Authorization": "Bearer ${env:USEAPI_TOKEN}"
+      }
+    }
+  }
+}
