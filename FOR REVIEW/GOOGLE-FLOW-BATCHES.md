@@ -116,3 +116,66 @@ Name or label each clip so the sentence is obvious (for example Woman_announces_
 ```
 
 When the zip of MP4s lands, send it here. Ask for Batch 04 next.
+
+---
+
+## What to paste into Flow for Batch 04 (9 video clips)
+
+Same announcer woman. **MP4 only — no WAV.** Copy everything inside the box.
+
+```
+BATCH 04 — Ukraine Mod announcer (9 video clips)
+
+Output: nine separate short VIDEO clips (MP4), same format as before.
+Do NOT produce WAV, MP3, or audio-only files. Video with a clear spoken audio track is required.
+
+Rules for every clip:
+- English with a Ukrainian accent. Not American, not British.
+- Silent studio. No music, no echo, no radio crackle, no sound effects under the voice.
+- SAME woman as the previous announcer clips: about forty, calm military announcer, medium-low voice, steady, slightly detached.
+- She says the sentence EXACTLY ONCE, then is silent. No second reading. No extra words.
+- Do not shout. Do not whisper.
+- Keep speech under about 2 seconds. Short video is fine.
+- Pronounce HIMARS as HIGH-marz. Do not say "Scud" unless the sentence below literally contains those letters.
+
+Generate nine separate MP4 clips. Keep the SAME woman for all nine.
+Name or label each clip so the sentence is obvious (for example Woman_announces_himars_ready.mp4).
+
+1) label: himars_ready
+   Sentence: "HIMARS ready."
+   Delivery: reward. A small lift. HIGH-marz.
+
+2) label: our_nuclear_missile_is_away
+   Sentence: "Our nuclear missile is away."
+   Delivery: confirmation, confident.
+
+3) label: our_particle_cannon_has_fired
+   Sentence: "Our particle cannon has fired."
+   Delivery: confirmation.
+
+4) label: our_himars_is_away
+   Sentence: "Our HIMARS is away."
+   Delivery: confirmation. HIGH-marz.
+
+5) label: our_nuclear_missile_detected
+   Sentence: "Our nuclear missile detected."
+   Delivery: confirmation.
+
+6) label: our_particle_cannon_detected
+   Sentence: "Our particle cannon detected."
+   Delivery: confirmation.
+
+7) label: our_himars_is_online
+   Sentence: "Our HIMARS is online."
+   Delivery: confirmation. HIGH-marz.
+
+8) label: ally_launched_nuclear_missile
+   Sentence: "Ally launched nuclear missile."
+   Delivery: report, not an alarm.
+
+9) label: ally_particle_cannon_fired
+   Sentence: "Ally particle cannon fired."
+   Delivery: report.
+```
+
+When the zip of MP4s lands, send it here. Ask for Batch 05 next (last 9 announcer lines).
