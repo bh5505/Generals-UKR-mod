@@ -59,4 +59,4 @@ chain; several domains were rated GREEN without a fresh adversarial pass.
 
 1. ~~Wait for remaining audits~~ — **12/12 DONE**.
 2. ~~Write `ROUND8-SYNTHESIS.md`~~ — done; star confirmed FIXED by art-director.
-3. ~~R8-B3 integrator~~ **DONE** (`69410f1`, gaps 2→0). **Still in flight:** qa gate harden, gameplay WeaponSet manifests, text advert CSF.
+3. ~~R8-B3~~ **DONE**. Gameplay WeaponSet manifests **queued** (option A accepted) — integrator drain in flight. **Still in flight:** qa gate harden, text advert CSF.
