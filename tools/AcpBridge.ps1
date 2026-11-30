@@ -36,8 +36,8 @@ $script:StatusDir = Join-Path $script:BridgeRoot 'status'
 $script:Examples = Join-Path $script:BridgeRoot 'examples'
 
 function Get-NowStamp {
-  # America/Chicago offset as reported by local clock on this self-hosted PC.
-  return (Get-Date).ToString('yyyy-MM-ddTHH:mm:sszzz')
+  # DateTimeOffset: PS 5.1 DateTime.ToString('zzz') is not portable across hosts.
+  return [DateTimeOffset]::Now.ToString('yyyy-MM-ddTHH:mm:sszzz')
 }
 
 function Ensure-Dirs {
@@ -269,7 +269,10 @@ function Action-Complete {
   $j.Meta['status'] = 'done'
   $j.Meta['updated'] = Get-NowStamp
   $j.Meta['result_summary'] = $Summary
-  if ($Artifacts) { $j.Meta['artifacts'] = ($Artifacts -replace ',', '; ') }
+  if ($Artifacts) {
+    $parts = @($Artifacts -split '[,;]' | ForEach-Object { $_.Trim() } | Where-Object { $_ })
+    $j.Meta['artifacts'] = ($parts -join '; ')
+  }
   $body = $j.Body
   if ($Summary) {
     $body = $body.TrimEnd() + "`r`n`r`n## Result`r`n`r`n" + $Summary + "`r`n"
@@ -361,8 +364,15 @@ function Action-Smoke {
   $donePath = Join-Path $script:Done ($smokeId + '.md')
   if (-not (Test-Path -LiteralPath $donePath)) { throw 'smoke missing done file' }
   $idx = Join-Path $script:StatusDir 'index.json'
-  $idxObj = Get-Content -LiteralPath $idx -Raw -Encoding UTF8 | ConvertFrom-Json
-  $hit = @($idxObj.jobs | Where-Object { $_.id -eq $smokeId -and $_.status -eq 'done' })
+  try {
+    $idxObj = Get-Content -LiteralPath $idx -Raw -Encoding UTF8 | ConvertFrom-Json
+  } catch {
+    throw ('smoke: status index unreadable: ' + $_.Exception.Message)
+  }
+  $hit = @()
+  if ($idxObj -and $idxObj.jobs) {
+    $hit = @($idxObj.jobs | Where-Object { $_.id -eq $smokeId -and $_.status -eq 'done' })
+  }
   if ($hit.Count -lt 1) { throw 'smoke index missing done job' }
 
   Write-Output 'SMOKE_OK'

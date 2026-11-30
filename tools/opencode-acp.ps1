@@ -11,7 +11,13 @@ $repo = Split-Path $PSScriptRoot -Parent
 $sh = Join-Path $PSScriptRoot 'opencode-acp.sh'
 if (-not (Test-Path -LiteralPath $sh)) { throw ("missing " + $sh) }
 
+# Single-quote for bash: wrap and escape embedded single quotes.
+function ConvertTo-BashSingleQuoted([string]$s) {
+  return ("'" + ($s -replace "'", "'\''") + "'")
+}
+
 # Convert C:\generals-ukr -> /mnt/c/generals-ukr for WSL.
+# Drive-letter paths only; UNC (\\server\share) is not mapped for this local checkout.
 function ConvertTo-WslPath([string]$winPath) {
   $full = [System.IO.Path]::GetFullPath($winPath)
   if ($full -match '^([A-Za-z]):\\(.*)$') {
@@ -19,20 +25,29 @@ function ConvertTo-WslPath([string]$winPath) {
     $rest = ($Matches[2] -replace '\\', '/')
     return ('/mnt/' + $drive + '/' + $rest)
   }
+  if ($full.StartsWith('\\')) {
+    throw ('opencode-acp.ps1: UNC paths are not supported for WSL ACP launch: ' + $full)
+  }
   return $full
 }
 
 $wslRepo = ConvertTo-WslPath $repo
 $wslSh = ConvertTo-WslPath $sh
-$argLine = ''
-if ($AcpArgs -and $AcpArgs.Count -gt 0) {
-  $argLine = ($AcpArgs | ForEach-Object { $_ }) -join ' '
+
+$quotedArgs = @()
+if ($AcpArgs) {
+  foreach ($a in $AcpArgs) {
+    $quotedArgs += (ConvertTo-BashSingleQuoted ([string]$a))
+  }
 }
+$argLine = ($quotedArgs -join ' ')
 
 $wsl = Get-Command wsl.exe -ErrorAction SilentlyContinue
 if ($wsl) {
-  $cmd = "cd '$wslRepo' && exec bash '$wslSh' $argLine"
-  Write-Host ("opencode-acp.ps1: WSL -> " + $cmd)
+  # Repo/script paths are derived here (not from argv); ACP args are single-quoted.
+  $cmd = 'cd ' + (ConvertTo-BashSingleQuoted $wslRepo) + ' && exec bash ' + (ConvertTo-BashSingleQuoted $wslSh)
+  if ($argLine) { $cmd = $cmd + ' ' + $argLine }
+  Write-Host ('opencode-acp.ps1: WSL -> bash -lc (quoted)')
   & wsl.exe -e bash -lc $cmd
   exit $LASTEXITCODE
 }
@@ -48,7 +63,9 @@ if (-not $bash) {
   throw 'No WSL and no Git Bash. Install OpenCode under WSL (tools/InstallOpenCode.sh) or Git for Windows.'
 }
 
-Write-Host ("opencode-acp.ps1: Git Bash -> " + $sh)
-$bashArgs = @('"' + $sh + '"') + @($AcpArgs)
-& $bash -lc ($bashArgs -join ' ')
+Write-Host ('opencode-acp.ps1: Git Bash -> ' + $sh)
+# Pass script + args as separate argv tokens (no join that re-splits on spaces).
+$gitCmd = (ConvertTo-BashSingleQuoted $sh)
+if ($argLine) { $gitCmd = $gitCmd + ' ' + $argLine }
+& $bash -lc $gitCmd
 exit $LASTEXITCODE
