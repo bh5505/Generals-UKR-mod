@@ -421,8 +421,8 @@ TECHNICAL_WRITER              K(new)    RELEASE_MANAGER       -                 
 | "A done milestone requires art and text and powers and a screenshot" | Same rule, plus **manifest merged + version tag**, and DONE is tracked per object | The rule existed; compliance was never measured |
 | No balance / UI / audio / language owner | Four new standing roles proposed (§ `GAP-REPORT-001.md` §4) | Four red domains with no accountable role |
 
-## 8. MODEL POLICY (user directive, 2026-11-28)
-All subagent dispatches run on the cheapest adequate model: **console-commandcode/z-ai/glm-5.3-flash** (in All subagent dispatches run on **console-commandcode/deepseek/deepseek-v4.1-flash**.045 / out All subagent dispatches run on **console-commandcode/deepseek/deepseek-v4.1-flash**.15 per Mtok) or console-commandcode/deepseek/deepseek-v4.1-flash (in All subagent dispatches run on **console-commandcode/deepseek/deepseek-v4.1-flash**.06 / out All subagent dispatches run on **console-commandcode/deepseek/deepseek-v4.1-flash**.24). Qwen is exposed by the provider but NOT dispatchable (model id mismatch) - do not use it. (in $0.06 / out $0.24 per Mtok).
-The orchestrator session stays on its model. Every new agent brief must pass
-model = "console-commandcode/deepseek/deepseek-v4.1-flash" in the subagent call.
-Running agents finish on their current model; no mid-flight switch.
+## 8. MODEL POLICY (user directive, 2026-11-30)
+
+Every agent in the Cursor OpenCode ACP harness uses **console-commandcode/deepseek/deepseek-v4.1-flash** ($0.06 / $0.24 per Mtok). That is the session default in `opencode.jsonc`, the primary agents (`build`, `plan`), the delegation agents (`general`, `explore`), the maintenance agents (`title`, `summary`, `compaction`), and every role under `.opencode/agents/`.
+
+A new session starts on this model. A session that already selected a model keeps it until the next session. Every new agent brief passes `model = "console-commandcode/deepseek/deepseek-v4.1-flash"`.

@@ -1,18 +1,35 @@
 {
   "$schema": "https://opencode.ai/config.json",
 
-  // Default for new ACP / TUI sessions and for subagents that inherit the
-  // parent model. Named role agents under .opencode/agents/ already pin this.
-  // MODEL POLICY: mod\work\ORG.md §8.
+  // Default for a new ACP / TUI session. A session that already picked a
+  // model keeps that selection. MODEL POLICY: mod\work\ORG.md §8.
   "model": "console-commandcode/deepseek/deepseek-v4.1-flash",
 
-  // Pin built-in ACP delegation targets so explore/general do not drift off
-  // the fleet default when a parent session has a different model selected.
+  // Every built-in agent uses the same model. Subagents and the hidden
+  // maintenance agents (title, summary, compaction) follow these pins.
+  // Primary agents (build, plan) do not replace a model the session already
+  // stored; the root model above is what a new session starts on.
+  // Named role agents under .opencode/agents/ pin the same id in frontmatter.
   "agents": {
-    "explore": {
+    "build": {
+      "model": "console-commandcode/deepseek/deepseek-v4.1-flash"
+    },
+    "plan": {
       "model": "console-commandcode/deepseek/deepseek-v4.1-flash"
     },
     "general": {
+      "model": "console-commandcode/deepseek/deepseek-v4.1-flash"
+    },
+    "explore": {
+      "model": "console-commandcode/deepseek/deepseek-v4.1-flash"
+    },
+    "title": {
+      "model": "console-commandcode/deepseek/deepseek-v4.1-flash"
+    },
+    "summary": {
+      "model": "console-commandcode/deepseek/deepseek-v4.1-flash"
+    },
+    "compaction": {
       "model": "console-commandcode/deepseek/deepseek-v4.1-flash"
     }
   },
