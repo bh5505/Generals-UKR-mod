@@ -1,0 +1,62 @@
+{
+  "Texture": "ukr_bnw_patriot.tga",
+  "Parts": [
+    {
+      "type": "box",
+      "mesh": "PAD",
+      "w": 40,
+      "d": 40,
+      "z0": 0,
+      "z1": 1,
+      "cx": 0,
+      "cy": 0,
+      "vTop": 0.7,
+      "vBottom": 1.0,
+      "capTop": true,
+      "capBottom": true
+    },
+    {
+      "type": "box",
+      "mesh": "BASE",
+      "w": 18,
+      "d": 18,
+      "z0": 1,
+      "z1": 6,
+      "cx": 0,
+      "cy": 0,
+      "vTop": 0.35,
+      "vBottom": 0.7,
+      "capTop": true,
+      "capBottom": false
+    },
+    {
+      "type": "box",
+      "mesh": "LAUNCH",
+      "w": 8,
+      "d": 20,
+      "z0": 6,
+      "z1": 14,
+      "cx": 0,
+      "cy": 0,
+      "vTop": 0.0,
+      "vBottom": 0.35,
+      "capTop": true,
+      "capBottom": false
+    },
+    {
+      "type": "prism",
+      "mesh": "RADAR",
+      "sides": 10,
+      "r0": 5,
+      "r1": 5,
+      "z0": 10,
+      "z1": 11,
+      "cx": 12,
+      "cy": 0,
+      "vTop": 0.0,
+      "vBottom": 0.35,
+      "capTop": true,
+      "capBottom": true
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "Texture": "ukr_bnw_palace.tga",
+  "Parts": [
+    {
+      "type": "box",
+      "mesh": "PLINTH",
+      "w": 90,
+      "d": 70,
+      "z0": 0,
+      "z1": 2,
+      "cx": 0,
+      "cy": 0,
+      "vTop": 0.88,
+      "vBottom": 1.0,
+      "capTop": true,
+      "capBottom": true
+    },
+    {
+      "type": "box",
+      "mesh": "BODY",
+      "w": 84,
+      "d": 64,
+      "z0": 2,
+      "z1": 22,
+      "cx": 0,
+      "cy": 0,
+      "vTop": 0.26,
+      "vBottom": 0.75,
+      "capTop": false,
+      "capBottom": false
+    },
+    {
+      "type": "box",
+      "mesh": "ROOF",
+      "w": 88,
+      "d": 68,
+      "z0": 22,
+      "z1": 26,
+      "cx": 0,
+      "cy": 0,
+      "vTop": 0.0,
+      "vBottom": 0.2,
+      "capTop": true,
+      "capBottom": false
+    },
+    {
+      "type": "box",
+      "mesh": "PORTICO",
+      "w": 24,
+      "d": 10,
+      "z0": 2,
+      "z1": 14,
+      "cx": 0,
+      "cy": 37,
+      "vTop": 0.26,
+      "vBottom": 0.75,
+      "capTop": true,
+      "capBottom": false
+    },
+    {
+      "type": "prism",
+      "mesh": "DOME",
+      "sides": 10,
+      "r0": 8,
+      "r1": 2,
+      "z0": 26,
+      "z1": 36,
+      "cx": 0,
+      "cy": 0,
+      "vTop": 0.0,
+      "vBottom": 0.2,
+      "capTop": true,
+      "capBottom": false
+    }
+  ]
+}

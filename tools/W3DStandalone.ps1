@@ -807,7 +807,10 @@ $fileBytes = Join-Bytes @($hierBytes, $meshBytes, $hlodBytes)
 # ---- write ----
 $outDir = Split-Path $OutFile -Parent
 if ($outDir -and -not (Test-Path $outDir)) { New-Item -ItemType Directory -Path $outDir -Force | Out-Null }
-[System.IO.File]::WriteAllBytes((Resolve-Path -LiteralPath (Split-Path $OutFile -Parent)).Path + '\' + (Split-Path $OutFile -Leaf), $fileBytes)
+# Join-Path (not string + '\') so Linux/mac paths stay valid; the old '\' join
+# created a literal backslash in the filename on non-Windows hosts.
+$outAbs = Join-Path (Resolve-Path -LiteralPath $outDir).Path (Split-Path $OutFile -Leaf)
+[System.IO.File]::WriteAllBytes($outAbs, $fileBytes)
 
 Write-Output ("WROTE {0}  {1:N0} bytes  model={2}  meshes={3}  mode={4}" -f `
   (Split-Path $OutFile -Leaf), $fileBytes.Length, $ModelName, $subs.Count, $Mode)
