@@ -39,9 +39,11 @@ echo "InstallOpenCode: ACP subcommand OK"
 KEY="${OPENCODE_API_KEY:-${oc_service_account:-${oc_service_settings:-}}}"
 if [[ -n "${KEY}" ]]; then
   export OPENCODE_API_KEY="${KEY}"
+  export OPENCODE_DISABLE_FREE_MODELS=1
   # Background service keeps its own env; ACP/standalone inherit the process env.
   opencode service set env OPENCODE_API_KEY "${KEY}" >/dev/null
+  opencode service set env OPENCODE_DISABLE_FREE_MODELS 1 >/dev/null
   echo "InstallOpenCode: OpenCode Console service account wired (OPENCODE_API_KEY)"
 else
-  echo "InstallOpenCode: no service-account secret present; free models only"
+  echo "InstallOpenCode: no service-account secret present; DeepSeek needs OPENCODE_API_KEY"
 fi

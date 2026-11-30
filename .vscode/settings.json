@@ -5,6 +5,8 @@
   //
   // tools/opencode-acp.sh maps Cloud secrets (oc_service_account /
   // oc_service_settings) onto OPENCODE_API_KEY for the Console service account.
+  // The ACP client cannot pin a model. Every OpenCode agent uses
+  // console-commandcode/deepseek/deepseek-v4.1-flash from opencode.jsonc.
   "acp.agents": {
     "OpenCode": {
       "command": "${workspaceFolder}/tools/opencode-acp.sh",
