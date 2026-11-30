@@ -1,7 +1,9 @@
+# APPLIED — integrator 2026-11-30 (option A, cursor/org-audit-round8-eb88)
+
 # R8-TECHNICAL-WEAPON-L1 — mount PRIMARY gun on Ukr_GAVehicleTechnical
 
 **Lane:** L1 (`Data\INI\Object\Ukr-057_Ukr_GAVehicleTechnical.ini`) — **gameplay proposes, integrator writes.**
-**Not applied.** Round 8 BLACK: `CAN_ATTACK`, turret `ControlledWeaponSlots = PRIMARY`, but **no** `WeaponSet` (`Ukr-057:88-109`).
+**Applied.** Round 8 BLACK: `CAN_ATTACK`, turret `ControlledWeaponSlots = PRIMARY`, but **no** `WeaponSet` (`Ukr-057:88-109`).
 
 **Requested by:** gameplay engineer, 2026-11-30.
 **Branch context:** `cursor/org-audit-round8-eb88`.

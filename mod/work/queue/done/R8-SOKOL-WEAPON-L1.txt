@@ -1,7 +1,9 @@
+# APPLIED — integrator 2026-11-30 (option A, cursor/org-audit-round8-eb88)
+
 # R8-SOKOL-WEAPON-L1 — mount sniper WeaponSet on Ukr_Sokol
 
 **Lane:** L1 (`Data\INI\Object\Ukr-050_Ukr_Sokol.ini`) — **gameplay proposes, integrator writes.**
-**Not applied.** Round 8 BLACK: `CAN_ATTACK` with no `WeaponSet` (`GAMEPLAY-ROUND8.md` section 4).
+**Applied.** Round 8 BLACK: `CAN_ATTACK` with no `WeaponSet` (`GAMEPLAY-ROUND8.md` section 4).
 
 **Requested by:** gameplay engineer, 2026-11-30.
 **Branch context:** `cursor/org-audit-round8-eb88`.
