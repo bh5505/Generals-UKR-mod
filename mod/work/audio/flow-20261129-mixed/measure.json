@@ -1,0 +1,65 @@
+[
+  {
+    "name": "EvaUkr_SuperweaponReady_Own_ScudStorm",
+    "dur": 1.006,
+    "peak_pct": 97.66,
+    "at_fs": 0,
+    "top_pct": 2.698,
+    "bytes": 44410,
+    "sha16": "d1a2a84e80c862cd"
+  },
+  {
+    "name": "EvaUkr_SuperweaponDetected_Own_Nuke",
+    "dur": 1.407,
+    "peak_pct": 75.93,
+    "at_fs": 0,
+    "top_pct": 4.419,
+    "bytes": 62092,
+    "sha16": "6a63cc2cee748bef"
+  },
+  {
+    "name": "EvaUkr_OwnJarmenKellDetected",
+    "dur": 1.591,
+    "peak_pct": 79.55,
+    "at_fs": 0,
+    "top_pct": 13.821,
+    "bytes": 70206,
+    "sha16": "a505d7badf451308"
+  },
+  {
+    "name": "EvaUkr_SuperweaponDetected_Ally_ParticleCannon",
+    "dur": 1.519,
+    "peak_pct": 97.66,
+    "at_fs": 0,
+    "top_pct": 1.472,
+    "bytes": 67032,
+    "sha16": "462ed5ff6856166c"
+  },
+  {
+    "name": "ukwsea",
+    "dur": 0.78,
+    "peak_pct": 67.68,
+    "at_fs": 0,
+    "top_pct": 0.023,
+    "bytes": 34442,
+    "sha16": "7a2772dd91bb83cc"
+  },
+  {
+    "name": "ukwmoa",
+    "dur": 0.66,
+    "peak_pct": 71.02,
+    "at_fs": 0,
+    "top_pct": 0.533,
+    "bytes": 29150,
+    "sha16": "38ffc3d37c2a564e"
+  },
+  {
+    "name": "ukwmob",
+    "dur": 0.403,
+    "peak_pct": 73.16,
+    "at_fs": 0,
+    "top_pct": 0.49,
+    "bytes": 17818,
+    "sha16": "6b84ba1debb79793"
+  }
+]

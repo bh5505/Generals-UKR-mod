@@ -1,0 +1,322 @@
+[
+  {
+    "name": "EvaUkr_OwnColonelBurtonDetected",
+    "src": "Military_announcer_reports_compr__57aaa958_2a35.mp4",
+    "words": "Our commando is compromised.",
+    "kind": "eva",
+    "window": [
+      0.9,
+      2.52
+    ],
+    "dur": 1.62,
+    "peak_pct": 88.15,
+    "at_fs": 0,
+    "top_pct": 3.979,
+    "sha16": "33294ea1a7d38c5f",
+    "bytes": 71486
+  },
+  {
+    "name": "EvaUkr_SuperweaponDetected_Ally_ScudStorm",
+    "src": "Military_announcer_reports_scud___1b2d92ec_fe83.mp4",
+    "words": "Ally scud storm detected.",
+    "kind": "eva",
+    "window": [
+      1.16,
+      2.52
+    ],
+    "dur": 1.36,
+    "peak_pct": 88.54,
+    "at_fs": 0,
+    "top_pct": 7.934,
+    "sha16": "56e9e6885ad697bb",
+    "bytes": 60020
+  },
+  {
+    "name": "EvaUkr_SuperweaponDetected_Own_ParticleCannon",
+    "src": "Military_announcer_speaking_in_s__fd59ffd5_f6b3.mp4",
+    "words": "Our particle cannon detected.",
+    "kind": "eva",
+    "window": [
+      0.64,
+      2.16
+    ],
+    "dur": 1.52,
+    "peak_pct": 97.66,
+    "at_fs": 0,
+    "top_pct": 1.749,
+    "sha16": "1befd3367ee25da1",
+    "bytes": 67076
+  },
+  {
+    "name": "EvaUkr_SuperweaponReady_Own_Nuke",
+    "src": "Military_announcer_speaks_nuclea__11a9a6d2_baa6.mp4",
+    "words": "Nuclear missile ready.",
+    "kind": "eva",
+    "window": [
+      1.18,
+      2.14
+    ],
+    "dur": 0.96,
+    "peak_pct": 82.88,
+    "at_fs": 0,
+    "top_pct": 3.261,
+    "sha16": "869ceb77d8fe2284",
+    "bytes": 42380
+  },
+  {
+    "name": "ukwbca",
+    "src": "Foreman_announcing_building_comp__13045d0b_a1f5.mp4",
+    "words": "Building complete.",
+    "kind": "sounds",
+    "window": [
+      1.24,
+      2.04
+    ],
+    "dur": 0.8,
+    "peak_pct": 72.82,
+    "at_fs": 0,
+    "top_pct": 0.338,
+    "sha16": "6bb93ce9c12fd8f0",
+    "bytes": 35324
+  },
+  {
+    "name": "ukwbna",
+    "src": "Foreman_refuses_building_on_radio_a9068251_f50f.mp4",
+    "words": "Cannot build there.",
+    "kind": "sounds",
+    "window": [
+      1.48,
+      2.26
+    ],
+    "dur": 0.78,
+    "peak_pct": 78.88,
+    "at_fs": 0,
+    "top_pct": 0.069,
+    "sha16": "f8d1d43f82a3c578",
+    "bytes": 34442
+  },
+  {
+    "name": "ukwmua",
+    "src": "Foreman_speaking_on_radio_134f9239_3ee4.mp4",
+    "words": "Quick march!",
+    "kind": "sounds",
+    "window": [
+      1.22,
+      1.68
+    ],
+    "dur": 0.46,
+    "peak_pct": 72.92,
+    "at_fs": 0,
+    "top_pct": 0.054,
+    "sha16": "8163853a57e45153",
+    "bytes": 20330
+  },
+  {
+    "name": "ukwseb",
+    "src": "Foreman_speaks_on_radio_eb79e477_3c7d.mp4",
+    "words": "Ready to work.",
+    "kind": "sounds",
+    "window": [
+      1.56,
+      2.22
+    ],
+    "dur": 0.66,
+    "peak_pct": 74.67,
+    "at_fs": 0,
+    "top_pct": 0.063,
+    "sha16": "1a052b12cbf644da",
+    "bytes": 29150
+  },
+  {
+    "name": "ukwfea",
+    "src": "Foreman_warns_on_radio_8834028c_6e2d.mp4",
+    "words": "We must run!",
+    "kind": "sounds",
+    "window": [
+      1.42,
+      2.18
+    ],
+    "dur": 0.76,
+    "peak_pct": 73.75,
+    "at_fs": 0,
+    "top_pct": 0.428,
+    "sha16": "f1e3c5c847dc6e46",
+    "bytes": 33560
+  },
+  {
+    "name": "ukrebatb",
+    "src": "Man_saying_attacking_target_4a70baf1_3f4b.mp4",
+    "words": "Attacking target.",
+    "kind": "sounds",
+    "window": [
+      1.26,
+      2.02
+    ],
+    "dur": 0.76,
+    "peak_pct": 82.36,
+    "at_fs": 0,
+    "top_pct": 0.938,
+    "sha16": "2ec0b2ce5e1f3fa2",
+    "bytes": 33560
+  },
+  {
+    "name": "ukwcma",
+    "src": "Man_speaking_on_radio_ed36dae6_90d0.mp4",
+    "words": "Clearing mines.",
+    "kind": "sounds",
+    "window": [
+      1.42,
+      2.0
+    ],
+    "dur": 0.58,
+    "peak_pct": 81.34,
+    "at_fs": 0,
+    "top_pct": 0.103,
+    "sha16": "ea91769000077857",
+    "bytes": 25622
+  },
+  {
+    "name": "EvaUkr_SuperweaponLaunched_Own_ParticleCannon",
+    "src": "Military_announcer_confirms_cann__1de4f8e2_6034.mp4",
+    "words": "Our particle cannon has fired.",
+    "kind": "eva",
+    "window": [
+      0.74,
+      2.44
+    ],
+    "dur": 1.7,
+    "peak_pct": 97.66,
+    "at_fs": 0,
+    "top_pct": 4.638,
+    "sha16": "b4e44bc375e5f893",
+    "bytes": 75014
+  },
+  {
+    "name": "EvaUkr_SuperweaponDetected_Own_ScudStorm",
+    "src": "Military_announcer_confirms_HIMA__5fae431a_b300.mp4",
+    "words": "Our HIMARS is online.",
+    "kind": "eva",
+    "window": [
+      0.68,
+      2.28
+    ],
+    "dur": 1.6,
+    "peak_pct": 81.89,
+    "at_fs": 0,
+    "top_pct": 2.783,
+    "sha16": "390ff9707b00bc4d",
+    "bytes": 70604
+  },
+  {
+    "name": "EvaUkr_SuperweaponLaunched_Own_ScudStorm",
+    "src": "Military_announcer_confirms_HIMA__8ab2ecd8_fd1a.mp4",
+    "words": "Our HIMARS is away.",
+    "kind": "eva",
+    "window": [
+      0.96,
+      2.12
+    ],
+    "dur": 1.16,
+    "peak_pct": 97.66,
+    "at_fs": 0,
+    "top_pct": 1.811,
+    "sha16": "febfa1300e4ade3c",
+    "bytes": 51200
+  },
+  {
+    "name": "EvaUkr_SuperweaponLaunched_Own_Nuke",
+    "src": "Military_announcer_confirms_nucl__a33dc190_354f.mp4",
+    "words": "Our nuclear missile is away.",
+    "kind": "eva",
+    "window": [
+      1.3,
+      2.8
+    ],
+    "dur": 1.5,
+    "peak_pct": 97.66,
+    "at_fs": 0,
+    "top_pct": 3.42,
+    "sha16": "80132ba7d4c8d557",
+    "bytes": 66194
+  },
+  {
+    "name": "EvaUkr_OwnBlackLotusDetected",
+    "src": "Military_announcer_delivers_bad___52a22135_c680.mp4",
+    "words": "Our agent is compromised.",
+    "kind": "eva",
+    "window": [
+      0.92,
+      2.32
+    ],
+    "dur": 1.4,
+    "peak_pct": 97.66,
+    "at_fs": 0,
+    "top_pct": 2.11,
+    "sha16": "10ed2cecdc426dc1",
+    "bytes": 61784
+  },
+  {
+    "name": "EvaUkr_EnemyJarmenKellDetected",
+    "src": "Military_announcer_issues_warning_ef6dd909_ef1e.mp4",
+    "words": "Enemy sniper detected.",
+    "kind": "eva",
+    "window": [
+      1.16,
+      2.26
+    ],
+    "dur": 1.1,
+    "peak_pct": 66.96,
+    "at_fs": 0,
+    "top_pct": 8.041,
+    "sha16": "97262e99e879c236",
+    "bytes": 48554
+  },
+  {
+    "name": "EvaUkr_SuperweaponLaunched_Ally_ParticleCannon",
+    "src": "Military_announcer_reporting_can__3675c315_137f.mp4",
+    "words": "Ally particle cannon fired.",
+    "kind": "eva",
+    "window": [
+      1.2,
+      2.62
+    ],
+    "dur": 1.42,
+    "peak_pct": 84.89,
+    "at_fs": 0,
+    "top_pct": 0.51,
+    "sha16": "0945c3a27989f5c3",
+    "bytes": 62666
+  },
+  {
+    "name": "EvaUkr_SuperweaponDetected_Ally_Nuke",
+    "src": "Military_announcer_reporting_mis__2b8cfd89_510c.mp4",
+    "words": "Ally nuclear missile detected.",
+    "kind": "eva",
+    "window": [
+      0.48,
+      2.2
+    ],
+    "dur": 1.72,
+    "peak_pct": 97.66,
+    "at_fs": 0,
+    "top_pct": 3.091,
+    "sha16": "a73a9b1e2dc005b5",
+    "bytes": 75896
+  },
+  {
+    "name": "EvaUkr_SuperweaponLaunched_Ally_Nuke",
+    "src": "Military_announcer_reporting_mis__2f31519e_c20f.mp4",
+    "words": "Ally launched nuclear missile.",
+    "kind": "eva",
+    "window": [
+      1.24,
+      2.9
+    ],
+    "dur": 1.66,
+    "peak_pct": 97.66,
+    "at_fs": 0,
+    "top_pct": 6.124,
+    "sha16": "70608e1c0d833bd1",
+    "bytes": 73250
+  }
+]
