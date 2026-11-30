@@ -53,6 +53,7 @@ mod/work/**
 !mod/work/ISSUES-CATALOGUE.md
 !mod/work/ORG.md
 !mod/work/DISPATCH-DOCTRINE.md
+!mod/work/PAUSED-PROCESSES-RESUME.md
 !mod/work/review-ring/
 !mod/work/review-ring/**
 !mod/work/audio/
