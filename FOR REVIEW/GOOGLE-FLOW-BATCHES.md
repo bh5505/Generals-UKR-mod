@@ -430,4 +430,69 @@ Name or label each clip so the sentence is obvious.
    Delivery: just built. Slightly raw.
 ```
 
-When the zip lands, send it here. Ask for Batch 10 (BUILD foreman, 9 clips) next.
+When the zip lands, send it here. Ask for Batch 10 next.
+
+---
+
+## What to paste into Flow for Batch 10 (9 video clips)
+
+**New cast: BUILD** — foreman, late thirties. Not RIFLE, not VOL, not the announcer. **MP4 only.**
+
+```
+BATCH 10 — Ukraine Mod unit voice BUILD (9 video clips)
+
+Output: nine separate short VIDEO clips (MP4), same format as before.
+Do NOT produce WAV, MP3, or audio-only files. Video with a clear spoken audio track is required.
+
+Cast (SAME man for all nine — a builder, not a soldier):
+- Man, late thirties. Practical, unhurried. A construction foreman on a radio.
+- English with a Ukrainian accent.
+- NOT the rifleman, NOT the volunteer, NOT the announcer woman.
+
+Rules for every clip:
+- Silent studio. No music, no echo, no radio crackle, no sound effects under the voice.
+- He says the sentence EXACTLY ONCE, then is silent. No second reading. No extra words.
+- Do not shout. Do not whisper.
+- Keep speech under about 1.5 seconds. Short video is fine.
+
+Generate nine separate MP4 clips. Keep the SAME man for all nine.
+Name or label each clip so the sentence is obvious.
+
+1) label: builder_here
+   Sentence: "Builder here."
+   Delivery: select.
+
+2) label: ready_to_work
+   Sentence: "Ready to work."
+   Delivery: select.
+
+3) label: going_to_site
+   Sentence: "Going to site."
+   Delivery: move.
+
+4) label: moving
+   Sentence: "Moving."
+   Delivery: move.
+
+5) label: quick_march
+   Sentence: "Quick march!"
+   Delivery: a bit quicker — he has been upgraded.
+
+6) label: we_must_run
+   Sentence: "We must run!"
+   Delivery: afraid.
+
+7) label: building_complete
+   Sentence: "Building complete."
+   Delivery: satisfied, short.
+
+8) label: cannot_build_there
+   Sentence: "Cannot build there."
+   Delivery: flat refusal. Not angry.
+
+9) label: clearing_mines
+   Sentence: "Clearing mines."
+   Delivery: working.
+```
+
+When the zip lands, send it here. Ask for Batch 11 (BUILD leftover, 6 clips) next.
