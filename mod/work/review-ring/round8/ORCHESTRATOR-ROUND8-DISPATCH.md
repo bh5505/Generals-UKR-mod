@@ -11,47 +11,52 @@ User asked to spin up an audit of all org-chart areas and continue addressing op
 Round 7 left the highest-severity holes on *shell/identity* surfaces and a HIMARS-as-SCUD
 chain; several domains were rated GREEN without a fresh adversarial pass.
 
-## Spawn roster (registered at spawn)
+## Spawn roster (hygiene: mark DONE at report)
 
-| # | Role | Output path | Agent ID | Status at spawn |
+| # | Role | Output path | Agent ID | Status |
 |---|---|---|---|---|
-| 1 | gap-officer | `round8/GAP-OFFICER-ROUND8.md` | `bc-cc1b7101-c9e7-58f3-80bd-1eaa39dec909` | ACTIVE |
-| 2 | architect | `round8/ARCHITECT-ROUND8.md` | `bc-bfbf798e-18a2-51ce-aec5-acf2b69c135c` | ACTIVE |
-| 3 | integrator | `round8/INTEGRATOR-ROUND8.md` | `bc-08b7c0d7-5c0c-5ec9-91e9-c192fa4c7d17` | ACTIVE |
-| 4 | art-director | `round8/ART-DIRECTOR-ROUND8.md` | `bc-c9622f08-d469-51c0-8c46-7fba8f3eb338` | ACTIVE |
-| 5 | qa-lead | `round8/QA-LEAD-ROUND8.md` | `bc-13ac17be-5f4e-58b3-983e-1ae72b4453e5` | ACTIVE |
-| 6 | gameplay | `round8/GAMEPLAY-ROUND8.md` | `bc-9ac772b4-720f-5834-9d6e-88a9f22a8d36` | ACTIVE |
-| 7 | text-lead | `round8/TEXT-LEAD-ROUND8.md` | `bc-bccf032f-d81d-5872-b97f-0e7c660f457b` | ACTIVE |
-| 8 | release | `round8/RELEASE-ROUND8.md` | `bc-caf3973e-8b64-5f87-8ddf-116f53547f56` | ACTIVE |
-| 9 | audio-lead | `round8/AUDIO-LEAD-ROUND8.md` | `bc-0d40f6ca-e28e-53fc-82de-5f1001939a40` | ACTIVE |
-| 10 | renderer | `round8/RENDERER-ROUND8.md` | `bc-5a26e500-1bf4-539b-8b47-32a710b3e8d6` | ACTIVE |
-| 11 | red-team | `round8/RED-TEAM-ROUND8.md` | `bc-013dd299-2663-5aff-8e95-1f5f4b86747d` | ACTIVE |
-| 12 | ui-shell (proposed) | `round8/UI-SHELL-ROUND8.md` | `bc-6e3b5c71-5b25-5c71-bf71-46f20a95e4af` | ACTIVE |
+| 1 | gap-officer | `round8/GAP-OFFICER-ROUND8.md` | [Gap Officer](bc-cc1b7101-c9e7-58f3-80bd-1eaa39dec909) | **DONE** |
+| 2 | architect | `round8/ARCHITECT-ROUND8.md` | [Architect](bc-bfbf798e-18a2-51ce-aec5-acf2b69c135c) | **DONE** — B3 **APPROVED** |
+| 3 | integrator | `round8/INTEGRATOR-ROUND8.md` | [Integrator](bc-08b7c0d7-5c0c-5ec9-91e9-c192fa4c7d17) | **DONE** |
+| 4 | art-director | `round8/ART-DIRECTOR-ROUND8.md` | [Art Director](bc-c9622f08-d469-51c0-8c46-7fba8f3eb338) | ACTIVE (report pending) |
+| 5 | qa-lead | `round8/QA-LEAD-ROUND8.md` | [QA Lead](bc-13ac17be-5f4e-58b3-983e-1ae72b4453e5) | **DONE** |
+| 6 | gameplay | `round8/GAMEPLAY-ROUND8.md` | [Gameplay](bc-9ac772b4-720f-5834-9d6e-88a9f22a8d36) | **DONE** |
+| 7 | text-lead | `round8/TEXT-LEAD-ROUND8.md` | [Text Lead](bc-bccf032f-d81d-5872-b97f-0e7c660f457b) | **DONE** |
+| 8 | release | `round8/RELEASE-ROUND8.md` | [Release](bc-caf3973e-8b64-5f87-8ddf-116f53547f56) | ACTIVE (report pending) |
+| 9 | audio-lead | `round8/AUDIO-LEAD-ROUND8.md` | [Audio Lead](bc-0d40f6ca-e28e-53fc-82de-5f1001939a40) | **DONE** |
+| 10 | renderer | `round8/RENDERER-ROUND8.md` | [Renderer](bc-5a26e500-1bf4-539b-8b47-32a710b3e8d6) | ACTIVE (report pending) |
+| 11 | red-team | `round8/RED-TEAM-ROUND8.md` | [Red Team](bc-013dd299-2663-5aff-8e95-1f5f4b86747d) | ACTIVE (report pending) |
+| 12 | ui-shell (proposed) | `round8/UI-SHELL-ROUND8.md` | [UI Shell](bc-6e3b5c71-5b25-5c71-bf71-46f20a95e4af) | **DONE** — recommends approve K role |
 
-Mark IDLE/DONE the moment each reports. Never leave ACTIVE after finish (roster hygiene, doctrine §6).
+## Decisions locked this cycle (orchestrator)
 
-## Standing constraints for every brief
+| ID | Decision | Trade-off | Source |
+|---|---|---|---|
+| **R8-B3** | **APPROVE** Zelenskyy Arms Dealer slot 5: `InflatableHimars` → `UkrLightTank` on both base + Delivered sets | Loses one of two HIMARS decoys; `CheckAICommandSets` 2→0 | [Architect](bc-bfbf798e-18a2-51ce-aec5-acf2b69c135c) |
+| **R8-UI** | **Recommend** standing `UI_SHELL_DESIGNER` (Product Owner approval) | Adds a permanent owner for score/picker/load/menu frames | [UI Shell](bc-6e3b5c71-5b25-5c71-bf71-46f20a95e4af) |
+| **R8-STAR** | Round 7 Soviet-star headline is **stale** on live textures (hash/mtime); still need content-gate proof (`CheckForbiddenSymbols` blocked on Linux `C:` paths) | Do not re-brief art for star removal; brief art for score/badge/HIMARS shell instead | [Gap Officer](bc-cc1b7101-c9e7-58f3-80bd-1eaa39dec909) |
 
-- **No `Generals.exe`** this cycle (Linux cloud VM; exclusive resource; user machine doctrine).
-- **No product writes** during audit — reports only under `mod/work/review-ring/round8/`.
-- **`ukrmod-ops` skill absent** in this environment; briefs pointed at `AGENTS.md` + `ORG.md`.
-- Lanes: only integrator writes L1/L2/L3; only text-lead L5; art L6/L7; audio L9.
+## Priority stack after landed reports (impression order)
 
-## Seed open items (from Round 7 — to be confirmed/falsified)
+1. `MutiPlayer_ScoreScreen` (ui-shell / art-director)
+2. Army picker imagery (architect + ui-shell)
+3. Load-screen persona / null portrait (architect rule → integrator)
+4. Main menu/shell (ui-shell)
+5. Sokol + Technical weaponless `CAN_ATTACK` (gameplay → integrator)
+6. Apply **R8-B3** (integrator L3) — cheap, gated
+7. AI script library / SCB (gameplay; `AUDIO-MUSIC-SCRIPT-L4` blocked)
+8. HIMARS residual: `SCCScudStorm_GLA` + `ScudStormInitiated` (art L8 / audio L9)
+9. Ship pack + git tag (release) — blocked here: no `UkraineMod.big` on VM
+10. `CheckCameos` / `CheckSciences` + wire `CheckForbiddenSymbols` into deploy (qa-lead)
 
-1. Command-bar / faction-page **Soviet star** → tryzub (`art-director`)
-2. `MutiPlayer_ScoreScreen` still retail (`ui-shell` / `art-director`)
-3. `GameinfoUkr` 24×22 badge (`art-director`)
-4. HIMARS = green SCUD + poison death (`gameplay` propose / `integrator` write)
-5. Load-screen null portrait / ZH `LoadScreenImage` dead (`ui-shell` / `integrator`)
-6. `ROUND7-B3-E1` Zelenskyy LightTank vs decoy slot (`architect` decision)
-7. `AUDIO-MUSIC-SCRIPT-L4` SCB blocked (`audio-lead` / unowned binary)
-8. AI Script-not-defined / factory blocks (`gameplay` / `qa-lead`)
-9. Gate blindness to image content (`qa-lead`)
-10. Version-tag / deploy parity debt (`release`)
+## Standing constraints
 
-## Orchestrator next actions after reports land
+- **No `Generals.exe`** this cycle (Linux cloud VM).
+- **No product writes** until synthesis closes and fix briefs issue.
+- **`ukrmod-ops` skill absent** — briefs use `AGENTS.md` + `ORG.md`.
 
-1. Mark roster DONE; synthesize `ROUND8-SYNTHESIS.md` (headline + ranked actions).
-2. Escalate only decisions (B3 trade, UI_SHELL role approval, ship/no-ship).
-3. Spawn *fix* agents only for items with a clear owner + falsifiable DoD — not more audits.
+## Next orchestrator actions
+
+1. Wait for art-director / release / renderer / red-team reports → mark DONE.
+2. Write `ROUND8-SYNTHESIS.md` (headline + ranked fix briefs).
+3. Spawn fix agents only for items with locked decision + falsifiable DoD (start: R8-B3 integrator).
