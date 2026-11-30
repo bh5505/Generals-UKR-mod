@@ -1,0 +1,5 @@
+OBJECT:UkrPickup	Pickup with MG
+CONTROLBAR:ConstructUkrPickup	&Pickup with MG
+CONTROLBAR:ToolTipUkrPickup	Pickup with MG - fast and cheap, carries five infantry. Mounted machine gun. Paper armour.
+CONTROLBAR:UkrConstructPickup	&Pickup with MG
+CONTROLBAR:UkrToolTipPickup	Pickup with MG - fast and cheap, carries five infantry. Mounted machine gun. Paper armour.

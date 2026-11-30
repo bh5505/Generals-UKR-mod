@@ -20,9 +20,9 @@
 | `CONTROLBAR:ToolTipUkrMobilisationPoint` | Keeps pushing mobilised infantry forward… | Angry-mob nexus; spawns irregular infantry in bursts; Palace + Barracks | `Ukr-047` `MOB_NEXUS` + `SpawnBehavior` (30 s, retail angry mob templates) |
 | `CONTROLBAR:UkrToolTipMobilisationPoint` | (same stale line) | Same as wired key above | Orphan duplicate; kept in sync |
 | `CONTROLBAR:ToolTipConstructUkrLightTank` | Cheap enough to lose. | Costs 900 credits and needs Motor Pool. | `Ukr-052` `BuildCost = 900`; `SCIENCE_UkrMotorPool` prerequisite |
-| `OBJECT:UkrPickup` | Pickup (DShK) | Pickup truck | `Ukr-057` — no `Weapon=` block |
-| `CONTROLBAR:ConstructUkrPickup` | &Pickup (DShK) | &Pickup truck | Matches display name |
-| `CONTROLBAR:ToolTipUkrPickup` | Heavy machine gun. | No mounted weapon in this build. | `Ukr-057` ends at transport; no weapon set |
+| `OBJECT:UkrPickup` | Pickup (DShK) | Pickup with MG *(follow-up)* | `Ukr-057` `Ukr_TechnicalMachineGunWeapon` |
+| `CONTROLBAR:ConstructUkrPickup` | &Pickup (DShK) | &Pickup with MG | Matches display name |
+| `CONTROLBAR:ToolTipUkrPickup` | Heavy machine gun. | Mounted machine gun. | Weapon set landed R8-TECHNICAL-WEAPON-L1 |
 | `OBJECT:StingerSoldier` | Stinger Soldier | Igla operator | `Ukr-031:455` `SpawnTemplateName = GLAInfantryStingerSoldier` (retail template) — **CSF stopgap** |
 | `CONTROLBAR:ToolTipUkrMobilise` | Recruiting offices / ambush volunteers | Not purchasable in this build (no rank panel button) | `UkraineHandwrittenButtons.ini` purchase commented; no `OCL_UkrMobilise` |
 | `CONTROLBAR:ToolTipUkrArtillery1` | Towed guns… | Same + science not on rank panel yet | `HandwrittenButtons.ini` Artillery1 commented |
@@ -47,7 +47,7 @@
 
 | Item | Owner | Note |
 |---|---|---|
-| Pickup `CAN_ATTACK` with no weapons | L1 | Restore `TechnicalMachineGun` / weapon set or drop attack flags |
+| ~~Pickup weapon~~ | ~~L1~~ | **Closed:** `Ukr-057` `WeaponSet` + `Ukr_TechnicalMachineGunWeapon` (follow-up L5 below) |
 | Mobilisation spawns retail `GLAInfantryAngryMob*` models | L1/L6 | Thematic Ukraine infantry, not GLA gypsy mob cast |
 | `SCIENCE_UkrMobilise` + `OCL_UkrMobilise` | L4 / architect | Wire rank-8 button or delete science |
 | Artillery1/2 sciences + barrels | gameplay | Commented buttons; copy now honest |
@@ -55,6 +55,24 @@
 | B-09 palace upgrade names (#10) | L5 when package lands | Held |
 | `CheckDisplayNames.ps1` hardcoded paths | integrator | False FAIL on cloud agents |
 | Melnyk unique mechanics package | architect | Portrait-only general; features text now honest |
+
+---
+
+## Follow-up: Pickup MG (R8-TECHNICAL-WEAPON-L1)
+
+After `Ukr-057` gained `PRIMARY Ukr_TechnicalMachineGunWeapon`, the initial advert pass (“no mounted weapon”) was wrong.
+
+**+5 keys** via `csf-r8-pickup-mg-pairs.tsv` (2026-11-30):
+
+| Label | New text |
+|---|---|
+| `OBJECT:UkrPickup` | Pickup with MG |
+| `CONTROLBAR:ConstructUkrPickup` | &Pickup with MG |
+| `CONTROLBAR:ToolTipUkrPickup` | …Mounted machine gun. Paper armour. |
+| `CONTROLBAR:UkrConstructPickup` | (orphan duplicate, synced) |
+| `CONTROLBAR:UkrToolTipPickup` | (orphan duplicate, synced) |
+
+No **DShK** in copy — weapon INI name is `Ukr_TechnicalMachineGunWeapon`, not a DShK template.
 
 ---
 
