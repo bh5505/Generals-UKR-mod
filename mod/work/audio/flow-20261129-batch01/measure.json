@@ -1,0 +1,57 @@
+[
+  {
+    "name": "EvaUkr_BaseUnderAttack",
+    "dur": 1.16,
+    "peak_pct": 82.53,
+    "at_fs": 0,
+    "mean_abs": 2974.5,
+    "top_pct": 3.932,
+    "burst_pct": 78.7,
+    "sha16": "8fa0a95eda03506b",
+    "bytes": 51182
+  },
+  {
+    "name": "EvaUkr_BuildingLost",
+    "dur": 0.941,
+    "peak_pct": 82.37,
+    "at_fs": 0,
+    "mean_abs": 3312.6,
+    "top_pct": 2.501,
+    "burst_pct": 63.9,
+    "sha16": "8fb20f45ab83cd1f",
+    "bytes": 41534
+  },
+  {
+    "name": "EvaUkr_GeneralLevelUp",
+    "dur": 1.262,
+    "peak_pct": 79.24,
+    "at_fs": 0,
+    "mean_abs": 3016.5,
+    "top_pct": 4.757,
+    "burst_pct": 92.7,
+    "sha16": "1cff371bdb24fb61",
+    "bytes": 55708
+  },
+  {
+    "name": "EvaUkr_InsufficientFunds",
+    "dur": 1.125,
+    "peak_pct": 71.32,
+    "at_fs": 0,
+    "mean_abs": 3511.2,
+    "top_pct": 12.413,
+    "burst_pct": 56.9,
+    "sha16": "774ba75cd481dfcb",
+    "bytes": 49656
+  },
+  {
+    "name": "EvaUkr_UnitLost",
+    "dur": 0.844,
+    "peak_pct": 74.27,
+    "at_fs": 0,
+    "mean_abs": 3411.4,
+    "top_pct": 5.477,
+    "burst_pct": 65.9,
+    "sha16": "d913a5bcc011d155",
+    "bytes": 37256
+  }
+]
