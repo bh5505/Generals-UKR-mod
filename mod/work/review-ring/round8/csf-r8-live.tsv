@@ -1587,7 +1587,7 @@ OBJECT:Pilot	Pilot
 OBJECT:Pump	Pump
 OBJECT:Shop	Shop
 OBJECT:StingerMissile	Stinger Missile
-OBJECT:StingerSoldier	Stinger Soldier
+OBJECT:StingerSoldier	Igla operator
 OBJECT:StorageTank	Storage Tank
 OBJECT:Well	Well
 OBJECT:WineVat	Vat
@@ -7750,7 +7750,7 @@ OBJECT:UkrT72	T-72
 OBJECT:UkrTrophyTank	Trophy Tank
 OBJECT:UkrShilka	Shilka
 OBJECT:UkrDemolitionTruck	Demolition Truck
-OBJECT:UkrPickup	Pickup (DShK)
+OBJECT:UkrPickup	Pickup truck
 CONTROLBAR:UkrConstructRebuildSite	Rebuild &Site
 CONTROLBAR:UkrConstructCommandPost	&Command Post
 CONTROLBAR:UkrConstructKazarma	Kazar&ma
@@ -7804,7 +7804,7 @@ CONTROLBAR:UkrToolTipSaper	Saper - builds all structures, repairs buildings, and
 CONTROLBAR:UkrToolTipStrilets	Strilets - a rifleman, a machine gun, nothing else. Cheap enough to hold a street with. This is where the army starts.
 CONTROLBAR:UkrToolTipHranatometnyk	Hranatometnyk - our rocket teams. The patience that stopped the columns outside Kyiv lives in every gun. Strong vs. tanks, weak in a firefight.
 CONTROLBAR:UkrToolTipPidryvnyk	Pidryvnyk - a soldier carrying a one-way charge. Strong vs. structures. He does not come back.
-CONTROLBAR:UkrToolTipMobilisationPoint	Mobilisation Point - keeps pushing mobilised infantry forward, as long as there are people left to call.
+CONTROLBAR:UkrToolTipMobilisationPoint	Mobilisation Point - angry-mob nexus that spawns irregular infantry in bursts while it survives. Requires Palace and Barracks.
 CONTROLBAR:UkrToolTipTrophyTeam	Trophy Team - recovers and crews abandoned vehicles. Hidden while it stands still; moving gives it away.
 CONTROLBAR:UkrToolTipDiversant	Diversant - a sabotage group. Disables enemy structures. Not a combat unit.
 CONTROLBAR:UkrToolTipSokil	Sokil - infiltrator carrying no weapon. Nothing on the map. Slips inside an enemy structure and shuts it down.
@@ -7888,11 +7888,11 @@ CONTROLBAR:UkrToolTipWesternAid	Unlocks donated Western armour, including the Le
 TOOLTIP:UkrBioUkraine	Two jets, no navy, and no intention of losing. Cheap infantry, armour, drones.
 TOOLTIP:UkrBioZelenskyy	Air defence and national will. Raise the Patriot before the first tank, not after.
 TOOLTIP:UkrBioHrom	Machines instead of men: cheap FPV swarms and heavy strike drones. Spend them.
-TOOLTIP:UkrBioMelnyk	Men instead of machines. More infantry, sooner, than anything that can kill them.
+TOOLTIP:UkrBioMelnyk	Men instead of machines. Same infantry roster as Ukraine; no extra training or build bonuses in this build.
 GUI:UkrFeaturesUkraine	Drones and donated armour
-GUI:UkrFeaturesZelenskyy	Air defence and war economy
+GUI:UkrFeaturesZelenskyy	Air defence and field sustainment
 GUI:UkrFeaturesHrom	Unmanned systems
-GUI:UkrFeaturesMelnyk	Mass mobilisation
+GUI:UkrFeaturesMelnyk	Barracks infantry and the mobilisation nexus
 GUI:Ukr_SuperweaponRally	Zasidka
 CONTROLBAR:UkrConstructPatriotBattery	&Patriot Battery
 SCIENCE:UkrTerritorialDefence	Territorial Defence
@@ -7904,7 +7904,7 @@ CONTROLBAR:ToolTipUkrSalvage	Welders and stolen parts. Damaged vehicles come bac
 SCIENCE:UkrMotorPool	Motor Pool
 CONTROLBAR:ToolTipUkrMotorPool	Light armour from the depot. Thin, fast, and better than walking.
 SCIENCE:UkrMobilise	General Mobilisation
-CONTROLBAR:ToolTipUkrMobilise	The recruiting offices open properly. The ambush brings volunteers instead of stragglers.
+CONTROLBAR:ToolTipUkrMobilise	General Mobilisation science - reserve call-up is defined but not purchasable in this build (no rank panel button).
 SCIENCE:UkrDrone1	FPV Strike
 CONTROLBAR:ToolTipUkrDrone1	First-person-view drones with a shaped charge. One use each, and the operator is a volunteer too.
 SCIENCE:UkrDrone2	Drone Relay
@@ -7912,9 +7912,9 @@ CONTROLBAR:ToolTipUkrDrone2	More drones, and a relay so the operator does not ha
 SCIENCE:UkrDrone3	Fibre-Optic Control
 CONTROLBAR:ToolTipUkrDrone3	Licences the fibre-optic kit: the drones take more punishment and go dark between runs.
 SCIENCE:UkrArtillery1	Towed Artillery
-CONTROLBAR:ToolTipUkrArtillery1	Towed guns. Long reach, no armour, and they must be unhooked before they can fire.
+CONTROLBAR:ToolTipUkrArtillery1	Towed guns. Long reach, no armour, and they must be unhooked before they can fire. Science not on the rank panel yet.
 SCIENCE:UkrArtillery2	Self-Propelled Artillery
-CONTROLBAR:ToolTipUkrArtillery2	Guns that carry their own engine. Less reach than the towed battery, and they survive the answer.
+CONTROLBAR:ToolTipUkrArtillery2	Guns that carry their own engine. Less reach than the towed battery, and they survive the answer. Science not on the rank panel yet.
 SCIENCE:UkrAmmo	Anti-Armour Ammunition
 CONTROLBAR:ToolTipUkrAmmo	Licences the anti-armour shells: the T-64's gun hits 25% harder.
 SCIENCE:UkrArmour	Armour Upgrades
@@ -7991,7 +7991,7 @@ CONTROLBAR:ToolTipUkrHranatometnyk	Hranatometnyk - our rocket teams. The patienc
 CONTROLBAR:ConstructUkrPidryvnyk	&Pidryvnyk
 CONTROLBAR:ToolTipUkrPidryvnyk	Pidryvnyk - a soldier carrying a one-way charge. Strong vs. structures. He does not come back.
 CONTROLBAR:ConstructUkrMobilisationPoint	&Mobilisation Point
-CONTROLBAR:ToolTipUkrMobilisationPoint	Mobilisation Point - keeps pushing mobilised infantry forward, as long as there are people left to call.
+CONTROLBAR:ToolTipUkrMobilisationPoint	Mobilisation Point - angry-mob nexus that spawns irregular infantry in bursts while it survives. Requires Palace and Barracks.
 CONTROLBAR:ConstructUkrTrophyTeam	&Trophy Team
 CONTROLBAR:ToolTipUkrTrophyTeam	Trophy Team - recovers and crews abandoned vehicles. Hidden while it stands still; moving gives it away.
 CONTROLBAR:ConstructUkrDiversant	&Diversant
@@ -7999,7 +7999,7 @@ CONTROLBAR:ToolTipUkrDiversant	Diversant - a sabotage group. Disables enemy stru
 CONTROLBAR:ConstructUkrSokil	So&kil
 CONTROLBAR:ToolTipUkrSokil	Sokil - an infiltrator carrying no weapon. Never shows on the map. Slips inside an enemy structure and shuts it down.
 CONTROLBAR:ConstructUkrLightTank	T-&64
-CONTROLBAR:ToolTipConstructUkrLightTank	T-64 - light tank. Fast, thinly armoured, hard-hitting gun. Cheap enough to lose.
+CONTROLBAR:ToolTipConstructUkrLightTank	T-64 - light tank. Fast, thinly armoured, hard-hitting gun. Costs 900 credits and needs Motor Pool.
 CONTROLBAR:ConstructUkrT72	T-&72
 CONTROLBAR:ToolTipUkrT72	T-72 - main battle tank. Strong vs. vehicles and structures.
 CONTROLBAR:ConstructUkrTrophyTank	&Trophy Tank
@@ -8008,8 +8008,8 @@ CONTROLBAR:ConstructUkrShilka	&Shilka
 CONTROLBAR:ToolTipUkrShilka	Shilka - quadruple 23 mm gun. Strong vs. infantry, light vehicles and aircraft.
 CONTROLBAR:ConstructUkrDemolitionTruck	&Demolition Truck
 CONTROLBAR:ToolTipUkrDemolitionTruck	Demolition Truck - a vehicle packed with explosives. Can be disguised, then detonated.
-CONTROLBAR:ConstructUkrPickup	&Pickup (DShK)
-CONTROLBAR:ToolTipUkrPickup	Pickup (DShK) - fast and cheap, carries five infantry. Heavy machine gun. Paper armour.
+CONTROLBAR:ConstructUkrPickup	&Pickup truck
+CONTROLBAR:ToolTipUkrPickup	Pickup truck - fast and cheap, carries five infantry. No mounted weapon in this build. Paper armour.
 CONTROLBAR:ConstructUkrM142	M142 &HIMARS
 CONTROLBAR:ToolTipUkrM142	M142 HIMARS - mobile rocket launcher. One rocket, then ten seconds of reloading. Leave before the answer.
 CONTROLBAR:ConstructUkrAbrams	&Leopard 2A4
