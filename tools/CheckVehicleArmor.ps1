@@ -25,14 +25,62 @@
 param(
   [string]$Overlay = 'mod\uk\Data\INI\Object',
   [string]$Base    = 'mod\work\INIZH\Data\INI\Object',
+  [string]$ArmorOverlay = '',
+  [string]$ArmorBase = '',
   [switch]$SelfTest
 )
 
 $ErrorActionPreference = 'Stop'
+$RepoRoot = Split-Path $PSScriptRoot -Parent
+if (-not $ArmorOverlay) { $ArmorOverlay = Join-Path $RepoRoot 'mod\uk\Data\INI\Armor' }
+if (-not $ArmorBase)    { $ArmorBase    = Join-Path $RepoRoot 'mod\work\INIZH\Data\INI\Armor' }
 
 # Objects that are knowingly armourless, with the reason. Keep this SHORT.
 $Intentional = @{
   # none yet
+}
+
+$script:LegalArmor = @{}
+$script:RetailArmorResolved = $false
+
+function Import-ArmorNames([string]$dir) {
+  if (-not (Test-Path $dir)) { return }
+  $armorIni = Join-Path $dir 'Armor.ini'
+  if (Test-Path $armorIni) { $script:RetailArmorResolved = $true }
+  foreach ($f in (Get-ChildItem $dir -Filter '*.ini' -ErrorAction SilentlyContinue)) {
+    $at = [System.IO.File]::ReadAllText($f.FullName)
+    foreach ($m in [regex]::Matches($at, '(?m)^Armor\s+([A-Za-z][A-Za-z0-9_]+)\s*(?:;.*)?$')) {
+      $script:LegalArmor[$m.Groups[1].Value] = 1
+    }
+  }
+}
+
+function Import-ArmorAllowlist([string]$path) {
+  if (-not (Test-Path $path)) { return }
+  foreach ($line in [System.IO.File]::ReadAllLines($path)) {
+    if ($line -match '^\s*#') { continue }
+    if ($line -match '^\s*([A-Za-z][A-Za-z0-9_]+)\s*$') {
+      $script:LegalArmor[$Matches[1]] = 1
+    }
+  }
+}
+
+Import-ArmorNames $ArmorBase
+Import-ArmorNames $ArmorOverlay
+if (-not $script:RetailArmorResolved) {
+  Import-ArmorAllowlist (Join-Path $RepoRoot 'tools\qc\RetailArmorAllowlist.txt')
+}
+
+function Get-ArmorSetNames([string]$body) {
+  $names = @()
+  $lines = $body -split "`r?`n"
+  $inSet = $false
+  foreach ($ln in $lines) {
+    if ($ln -match '(?m)^\s*ArmorSet\b') { $inSet = $true; continue }
+    if ($inSet -and $ln -match '(?m)^\s*Armor\s*=\s*(\S+)') { $names += $Matches[1] }
+    if ($inSet -and $ln -match '(?m)^\s*End\s*$') { $inSet = $false }
+  }
+  return $names
 }
 
 function Get-ObjectBlocks([string]$dir){
@@ -76,7 +124,26 @@ function Analyse([object[]]$blocks, [string]$dir){
     if($sort -notmatch '^(VEHICLE|STRUCTURE|INFANTRY)$'){ continue }
 
     $hasArmor = ($b.Body -match '(?m)^\s*ArmorSet')
-    if($hasArmor){ continue }
+    if ($hasArmor) {
+      $armorNames = @(Get-ArmorSetNames $b.Body)
+      if ($armorNames.Count -eq 0) {
+        $findings += [pscustomobject]@{
+          Name=$b.Name; File=$b.File; Kind='FAIL'
+          Message='ArmorSet present but no Armor = line (empty set)'
+        }
+        continue
+      }
+      if ($script:LegalArmor.Count -gt 0) {
+        $bad = @($armorNames | Where-Object { -not $script:LegalArmor.ContainsKey($_) })
+        if ($bad.Count -gt 0) {
+          $findings += [pscustomobject]@{
+            Name=$b.Name; File=$b.File; Kind='FAIL'
+            Message="ArmorSet references unknown armour name(s): $($bad -join ', ')"
+          }
+        }
+      }
+      continue
+    }
 
     $bvLine = if($b.Body -match '(?m)^\s*BuildVariations\s*=\s*(.+)$'){ $Matches[1].Trim() } else { '' }
     if($bvLine){
@@ -109,7 +176,10 @@ function Analyse([object[]]$blocks, [string]$dir){
 # ------------------------------------------------------------------------------------ SelfTest
 if($SelfTest){
   Write-Host '=== CheckVehicleArmor -SelfTest (inject faults, prove the rule fires) ==='
-  $names = @('Faulty_NoArmor','Faulty_BadVariation','Good_HasArmor','Good_Structure','Ignore_Projectile','Ignore_Infantry','Faulty_Structure_NoArmor','Ignore_Prop')
+  # Retail Armor.ini may be absent in CI; seed the names the injected good cases use.
+  $script:LegalArmor['TankArmor'] = 1
+  $script:LegalArmor['StructureArmor'] = 1
+  $names = @('Faulty_NoArmor','Faulty_BadVariation','Good_HasArmor','Good_Structure','Ignore_Projectile','Ignore_Infantry','Faulty_Structure_NoArmor','Ignore_Prop','Faulty_BadArmorName')
   $bodies = @(
     "EditorSorting = VEHICLE`r`nKindOf = PRELOAD SELECTABLE CAN_ATTACK VEHICLE SCORE`r`nBuildCost = 100`r`n",
     "EditorSorting = VEHICLE`r`nKindOf = PRELOAD SELECTABLE CAN_ATTACK VEHICLE SCORE`r`nBuildVariations = NoSuchChassis`r`n",
@@ -118,9 +188,10 @@ if($SelfTest){
     "EditorSorting = VEHICLE`r`nKindOf = PRELOAD PROJECTILE`r`n",
     "EditorSorting = INFANTRY`r`nKindOf = PRELOAD SELECTABLE CAN_ATTACK INFANTRY SCORE`r`n",
     "EditorSorting = STRUCTURE`r`nKindOf = PRELOAD STRUCTURE IMMOBILE MP_COUNT_FOR_VICTORY SCORE_CREATE`r`n",
-    "EditorSorting = MISC_MAN_MADE`r`nKindOf = PRELOAD STRUCTURE IMMOBILE FORCEATTACKABLE`r`n"
+    "EditorSorting = MISC_MAN_MADE`r`nKindOf = PRELOAD STRUCTURE IMMOBILE FORCEATTACKABLE`r`n",
+    "EditorSorting = VEHICLE`r`nKindOf = PRELOAD SELECTABLE CAN_ATTACK VEHICLE SCORE`r`nArmorSet`r`n  Armor = NoSuchArmorAT_ALL`r`nEnd`r`n"
   )
-  $wants = @('FAIL','FAIL','PASS','PASS','PASS','PASS','FAIL','PASS')
+  $wants = @('FAIL','FAIL','PASS','PASS','PASS','PASS','FAIL','PASS','FAIL')
   $fails = 0
   for($i=0; $i -lt $names.Count; $i++){
     $blk = [pscustomobject]@{ Name=$names[$i]; Body=$bodies[$i]; File='selftest' }
@@ -153,6 +224,7 @@ $info = @($res | Where-Object { $_.Kind -eq 'INFO' })
 Write-Host "=== CheckVehicleArmor ==="
 Write-Host "object dir      : $Overlay"
 Write-Host "blocks parsed   : $($blocks.Count)"
+Write-Host "armour defs     : $($script:LegalArmor.Count) (retail + overlay)"
 Write-Host ""
 foreach($f in $fail){ Write-Host "FAIL $($f.Name)  [$($f.File)]"; Write-Host "     $($f.Message)" }
 foreach($f in $info){ Write-Host "INFO $($f.Name)  [$($f.File)]"; Write-Host "     $($f.Message)" }

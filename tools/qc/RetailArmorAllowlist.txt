@@ -1,0 +1,17 @@
+# Retail armour template names referenced by mod/uk faction objects.
+# Used when mod/work/INIZH/Data/INI/Armor.ini is absent (Linux CI).
+# Regenerate: rg -oP '(?m)^\s*Armor\s*=\s*\K[A-Za-z][A-Za-z0-9_]*' mod/uk/Data/INI/Object | sed 's/.*://' | sort -u
+AirplaneArmor
+BaseDefenseArmor
+GLAUpgradedStructureArmor
+GLAUpgradedStructureArmorTough
+HumanArmor
+InvulnerableAllArmor
+MineArmor
+QuadCannonArmor
+StingerSiteArmor
+StructureArmor
+StructureArmorTough
+TankArmor
+TruckArmor
+WallArmor
