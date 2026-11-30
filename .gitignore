@@ -48,6 +48,8 @@ mod/work/**
 # pre-edit art snapshots (the only non-regenerable history in the scratch tree).
 !mod/work/queue/
 !mod/work/queue/**
+!mod/work/acp-bridge/
+!mod/work/acp-bridge/**
 !mod/work/DECISIONS.md
 !mod/work/CAMPAIGN-PLAN.md
 !mod/work/ISSUES-CATALOGUE.md
@@ -97,6 +99,9 @@ ReleaseCrashInfo*.txt
 # containing directory is kept.
 mod/work/**/*.big
 mod/work/**/UkraineMod*.big
+
+# ACP bridge runtime snapshots (jobs themselves may be committed when useful).
+mod/work/acp-bridge/status/*.json
 
 # === SYSTEM NOISE =============================================================
 Thumbs.db

@@ -9,6 +9,16 @@
     "OpenCode": {
       "command": "${workspaceFolder}/tools/opencode-acp.sh",
       "args": []
+    },
+    "OpenCode (Windows/WSL)": {
+      "command": "powershell.exe",
+      "args": [
+        "-NoProfile",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "${workspaceFolder}/tools/opencode-acp.ps1"
+      ]
     }
   },
   "acp.autoApprovePermissions": "ask",
