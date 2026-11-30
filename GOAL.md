@@ -77,6 +77,11 @@ a Drone Jammer that eats incoming FPVs).
 
 Newest first. Each entry: date — what changed — evidence pointer.
 
+- **2026-11-30** — Post-GitHub pause resume inventory written. All pre-migration
+  in-flight processes mapped against open PRs #1–#6 and Round 8 audits.
+  Evidence: `mod/work/PAUSED-PROCESSES-RESUME.md`. Unlocked: R8-B3 (Zelenskyy
+  T-64). Blocked: SCB writer (AI attack + in-match music). Conflict: Flow PRs
+  #4/#5 — merge only one.
 - **2026-11-28** — Cycle 005 wave deployed. Real model renders replaced drawn art (v2.14);
   decoy fleet shipped (v2.15a); full voice rollout: 137 clips, 107 clone events, 227 fields,
   zero retail voice refs (`mod/work/audio/VOICE-ROLLOUT.md`); Winter Coats + Palace re-theme +
