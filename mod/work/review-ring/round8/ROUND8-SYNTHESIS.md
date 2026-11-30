@@ -1,6 +1,6 @@
 # ROUND 8 SYNTHESIS — 2026-11-30
 
-**Orchestrator.** Sources: 11/12 role audits under `mod/work/review-ring/round8/` (art-director still pending; star status taken from Gap Officer + Red Team).  
+**Orchestrator.** Sources: **12/12** role audits under `mod/work/review-ring/round8/`.  
 **Ship call:** **NO-SHIP** ([Release](bc-caf3973e-8b64-5f87-8ddf-116f53547f56)).
 
 ---
@@ -16,7 +16,7 @@
 | Domain | R8 | One line |
 |---|---|---|
 | Models / W3D hygiene | **GREEN** | 463 UKR w3d; `CheckSubObjects` PASS ([Renderer](bc-5a26e500-1bf4-539b-8b47-32a710b3e8d6)) |
-| Heraldry textures | **GREEN*** | Star hashes gone; tryzub on disk (*content gate not runnable on Linux) |
+| Heraldry textures | **GREEN** | Star FIXED — corr 0.028/0.013 vs 0.75 ([Art Director](bc-c9622f08-d469-51c0-8c46-7fba8f3eb338)) |
 | Cameos (pixels) | **GREEN** | Duplicate-cameo census clean |
 | Cameo **gate** | **RED** | Vacuous PASS at `-MinColours 256` ([Red Team](bc-013dd299-2663-5aff-8e95-1f5f4b86747d)) |
 | Text (reachable CSF) | **GREEN** | 0 GLA reachable; advert-vs-build ~8 lies remain ([Text Lead](bc-bccf032f-d81d-5872-b97f-0e7c660f457b)) |
@@ -27,8 +27,6 @@
 | Audio EVA/voices | **GREEN**/AMBER | EVA 43/43; in-match music still USA via SCB ([Audio Lead](bc-0d40f6ca-e28e-53fc-82de-5f1001939a40)) |
 | Release / DoD | **RED** | NO-SHIP; 0 tags; dist `.big` absent here |
 | Gate honesty | **AMBER** | 3 gates PASS broken input; `CheckCameos`/`CheckSciences` still missing ([QA Lead](bc-13ac17be-5f4e-58b3-983e-1ae72b4453e5)) |
-
-\*Confirm with art-director report when it lands.
 
 ---
 
@@ -43,7 +41,7 @@
 
 ---
 
-## Ranked fix briefs (spawn after art-director DONE)
+## Ranked fix briefs (fleet complete — spawn now)
 
 | Pri | Work | Lane | Owner | Falsifiable DoD |
 |---:|---|---|---|---|
@@ -78,4 +76,4 @@
 
 ## Fleet hygiene
 
-11/12 reports landed. Art-director still ACTIVE. Side branches `cursor/renderer-round8-audit-e8d6` and `cursor/ui-shell-round8-audit-e4af` are obsolete once reports are on `cursor/org-audit-round8-eb88` — do not open separate PRs for them.
+**12/12 DONE.** Side branches `cursor/renderer-round8-audit-e8d6` and `cursor/ui-shell-round8-audit-e4af` are obsolete — do not open separate PRs for them.

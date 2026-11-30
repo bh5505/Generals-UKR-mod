@@ -18,7 +18,7 @@ chain; several domains were rated GREEN without a fresh adversarial pass.
 | 1 | gap-officer | `round8/GAP-OFFICER-ROUND8.md` | [Gap Officer](bc-cc1b7101-c9e7-58f3-80bd-1eaa39dec909) | **DONE** |
 | 2 | architect | `round8/ARCHITECT-ROUND8.md` | [Architect](bc-bfbf798e-18a2-51ce-aec5-acf2b69c135c) | **DONE** — B3 **APPROVED** |
 | 3 | integrator | `round8/INTEGRATOR-ROUND8.md` | [Integrator](bc-08b7c0d7-5c0c-5ec9-91e9-c192fa4c7d17) | **DONE** |
-| 4 | art-director | `round8/ART-DIRECTOR-ROUND8.md` | [Art Director](bc-c9622f08-d469-51c0-8c46-7fba8f3eb338) | ACTIVE — last pending |
+| 4 | art-director | `round8/ART-DIRECTOR-ROUND8.md` | [Art Director](bc-c9622f08-d469-51c0-8c46-7fba8f3eb338) | **DONE** — star FIXED |
 | 5 | qa-lead | `round8/QA-LEAD-ROUND8.md` | [QA Lead](bc-13ac17be-5f4e-58b3-983e-1ae72b4453e5) | **DONE** |
 | 6 | gameplay | `round8/GAMEPLAY-ROUND8.md` | [Gameplay](bc-9ac772b4-720f-5834-9d6e-88a9f22a8d36) | **DONE** |
 | 7 | text-lead | `round8/TEXT-LEAD-ROUND8.md` | [Text Lead](bc-bccf032f-d81d-5872-b97f-0e7c660f457b) | **DONE** |
@@ -57,6 +57,6 @@ chain; several domains were rated GREEN without a fresh adversarial pass.
 
 ## Next orchestrator actions
 
-1. Wait for art-director / release / renderer / red-team reports → mark DONE.
-2. Write `ROUND8-SYNTHESIS.md` (headline + ranked fix briefs).
-3. Spawn fix agents only for items with locked decision + falsifiable DoD (start: R8-B3 integrator).
+1. ~~Wait for remaining audits~~ — **12/12 DONE**.
+2. ~~Write `ROUND8-SYNTHESIS.md`~~ — done; star confirmed FIXED by art-director.
+3. **IN FLIGHT:** fix agents — R8-B3 integrator first; parallel non-L3 work (qa gates, gameplay WeaponSet propose, text advert lies).
