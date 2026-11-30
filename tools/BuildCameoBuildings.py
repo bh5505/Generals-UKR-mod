@@ -9,7 +9,8 @@ Outputs:
   mod/uk/Art/Textures/ukr_bnw_*.tga   (atlases)
   mod/uk/Art/W3D/UKRBNW.w3d etc.
   mod/work/cameo-buildings/recipes/*.json
-  /opt/cursor/artifacts/building-rebuild/* preview PNGs
+  preview PNGs under mod/work/cameo-buildings/previews/
+    (override with UKR_CAMEO_PREV_DIR)
 """
 from __future__ import annotations
 
@@ -28,7 +29,8 @@ TEX = ROOT / "mod/uk/Art/Textures"
 W3D = ROOT / "mod/uk/Art/W3D"
 WORK = ROOT / "mod/work/cameo-buildings"
 RECIPES = WORK / "recipes"
-PREV = Path("/opt/cursor/artifacts/building-rebuild")
+# Default under the repo so non-Cursor hosts do not need write access to /opt.
+PREV = Path(os.environ.get("UKR_CAMEO_PREV_DIR", str(WORK / "previews")))
 PWSH = "pwsh"
 
 # Official Ukraine colours

@@ -2,7 +2,8 @@
 """Retarget Ukraine structure Draw Model= lines onto cameo-matched UKR*NW W3Ds.
 
 Prefix rules (construction fence models *_A4* / *_A6* are left alone):
-  UkrCmdHQ* / UKROC_FLAG           -> UKRCCNW
+  UkrCmdHQ*                        -> UKRCCNW
+  UKROC_FLAG* / OCFlagGLA*         -> UKRCCXFLAG  (small flag Draw, not a second CC)
   UKRBARRACKS* / UKRBARRKSEG*      -> UKRBNW
   UKRA1ARM* / UKRA2ARM* / UKRA3ARM* (not A4/A6/A7) -> UKRARNW
   UKRS1SUPPLY* / UKRS1SUPPEG*      -> UKRSUPNW
