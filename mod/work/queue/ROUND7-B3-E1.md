@@ -1,8 +1,7 @@
 # ROUND7-B3-E1 - the two GAMEPLAY-ROUND7 diffs that were NOT shipped
 
 **Raised by:** integrator, 2026-11-29, when draining `GAMEPLAY-ROUND7.md`.
-**Status: deferred.** Deliberately deferred, not forgotten. Both are one- or two-line changes with a
-written spec already in `done\GAMEPLAY-ROUND7.md`; neither needs new authoring, only a decision.
+**Status: split.** B3 **shipped** R8 (`INTEGRATOR-R8-B3.md`). E1 still deferred pending audio-lead.
 
 **Why this file exists at all:** the `.md` queue hole meant `GAMEPLAY-ROUND7.md` could never block a
 freeze. That is fixed (`Freeze-And-Pack.ps1` T7c), and this file is the honest residue of the package
@@ -10,9 +9,12 @@ so the next freeze cannot silently forget it either.
 
 ---
 
-## B3 - Zelenskyy has no producer for `Ukr_GALightTank` (2 lines, L3, needs a design decision)
+## B3 - Zelenskyy has no producer for `Ukr_GALightTank` — **DONE (R8-B3, 2026-11-30)**
 
-**Measured state, this tree, 2026-11-29 10:20.** Both Zelenskyy Arms Dealer sets are completely full;
+**Shipped:** integrator L3, architect-approved R8-B3. Slot 5 in both `Ukr_Zel_GLAArmsDealerCommandSet*`
+is `Ukr_Command_ConstructUkrLightTank`; `CheckAICommandSets` 2 -> 0 gaps. Evidence: `mod/work/review-ring/round8/INTEGRATOR-R8-B3.md`.
+
+~~**Measured state, this tree, 2026-11-29 10:20.** Both Zelenskyy Arms Dealer sets are completely full;
 there is no spare slot, so the tank can only go where a **duplicate** decoy sits.
 
 | Set | slot 3 | slot 5 | slot 6 |
@@ -37,7 +39,7 @@ the base set's slot-9 decoy are untouched) and gains a T-64 that survives `Upgra
 Gate: **2 -> 0**, the AI build list goes fully green.
 
 **Do NOT apply without `architect` sign-off.** It is a player-visible roster trade, not a bug fix.
-This is the one thing in the whole round-7 submission where a general loses something.
+This is the one thing in the whole round-7 submission where a general loses something.~~
 
 ---
 
@@ -68,6 +70,4 @@ none of those).
 
 ## What is actually left for a future round, in one line
 
-Two lines of L3 (Zelenskyy T-64, needs a design call) and one line of L4-adjacent audio
-(the superweapon siren, needs an approval). Nothing here is blocked on art, text, or measurement of a
-model.
+One line of L4-adjacent audio (the superweapon siren / E1, needs audio-lead approval). B3 is closed.
