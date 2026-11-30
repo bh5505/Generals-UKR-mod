@@ -32,7 +32,7 @@ chain; several domains were rated GREEN without a fresh adversarial pass.
 
 | ID | Decision | Trade-off | Source |
 |---|---|---|---|
-| **R8-B3** | **APPROVE** Zelenskyy Arms Dealer slot 5: `InflatableHimars` → `UkrLightTank` on both base + Delivered sets | Loses one of two HIMARS decoys; `CheckAICommandSets` 2→0 | [Architect](bc-bfbf798e-18a2-51ce-aec5-acf2b69c135c) |
+| **R8-B3** | **APPLIED** Zelenskyy Arms Dealer slot 5 → LightTank (both sets) — `CheckAICommandSets` **2→0 PASS** (`69410f1`) | Loses one of two HIMARS decoys | [Integrator B3](bc-79139717-3201-5eaf-9f51-d464aa8036c4) via [Architect](bc-bfbf798e-18a2-51ce-aec5-acf2b69c135c) |
 | **R8-UI** | **Recommend** standing `UI_SHELL_DESIGNER` (Product Owner approval) | Adds a permanent owner for score/picker/load/menu frames | [UI Shell](bc-6e3b5c71-5b25-5c71-bf71-46f20a95e4af) |
 | **R8-STAR** | Round 7 Soviet-star headline is **stale** on live textures (hash/mtime); still need content-gate proof (`CheckForbiddenSymbols` blocked on Linux `C:` paths) | Do not re-brief art for star removal; brief art for score/badge/HIMARS shell instead | [Gap Officer](bc-cc1b7101-c9e7-58f3-80bd-1eaa39dec909) |
 
@@ -59,4 +59,4 @@ chain; several domains were rated GREEN without a fresh adversarial pass.
 
 1. ~~Wait for remaining audits~~ — **12/12 DONE**.
 2. ~~Write `ROUND8-SYNTHESIS.md`~~ — done; star confirmed FIXED by art-director.
-3. **IN FLIGHT:** fix agents — R8-B3 integrator first; parallel non-L3 work (qa gates, gameplay WeaponSet propose, text advert lies).
+3. ~~R8-B3 integrator~~ **DONE** (`69410f1`, gaps 2→0). **Still in flight:** qa gate harden, gameplay WeaponSet manifests, text advert CSF.

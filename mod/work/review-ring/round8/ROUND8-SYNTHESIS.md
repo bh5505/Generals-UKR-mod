@@ -34,7 +34,7 @@
 
 | ID | Decision | Owner to execute |
 |---|---|---|
-| **R8-B3** | APPROVE Zel Arms Dealer slot 5 → LightTank (both sets) | **integrator** L3 |
+| **R8-B3** | **APPLIED** (`69410f1`) — Zel slot 5 → LightTank; `CheckAICommandSets` PASS | ~~integrator~~ DONE |
 | **R8-UI** | Recommend standing `UI_SHELL_DESIGNER` | Product Owner |
 | **R8-STAR** | Do **not** re-work star removal; brief score/badge/HIMARS shell instead | art-director / ui-shell |
 | **R8-SHIP** | NO-SHIP until deploy + SHA parity + QA sandbox | release |
@@ -45,7 +45,7 @@
 
 | Pri | Work | Lane | Owner | Falsifiable DoD |
 |---:|---|---|---|---|
-| 1 | Apply **R8-B3** (2 lines × 2 sets) | L3 | integrator | `CheckAICommandSets` 2→0 |
+| 1 | ~~Apply **R8-B3**~~ **DONE** | L3 | integrator | `CheckAICommandSets` **PASS** |
 | 2 | WeaponSet for Sokol + Technical (or strip `CAN_ATTACK`) | L1 propose→integrator | gameplay → integrator | `CheckCombatWiring` / object has PRIMARY weapon |
 | 3 | `MutiPlayer_ScoreScreen` MappedImage + texture | L8 | ui-shell + art-director | name resolves; capture end-of-match |
 | 4 | HIMARS residual: replace `SCCScudStorm_GLA` + `ScudStormInitiated` | L8/L9 | art / audio → integrator wiring | no `*_GLA` reticle; non-SCUD initiate sound |
@@ -63,7 +63,7 @@
 | Package | Status |
 |---|---|
 | `AUDIO-MUSIC-SCRIPT-L4.txt` | blocked (no SCB round-trip owner) |
-| `ROUND7-B3-E1.md` | **unblocked by R8-B3** — ready to merge |
+| `ROUND7-B3-E1.md` | **B3 applied**; **E1** (`ScudStormInitiated`) still open |
 
 ---
 
