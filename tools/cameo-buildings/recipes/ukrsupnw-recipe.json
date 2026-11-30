@@ -1,0 +1,89 @@
+{
+  "Texture": "ukr_bnw_supply.tga",
+  "Parts": [
+    {
+      "type": "box",
+      "mesh": "PLINTH",
+      "w": 70,
+      "d": 70,
+      "z0": 0,
+      "z1": 1.5,
+      "cx": 0,
+      "cy": 0,
+      "vTop": 0.85,
+      "vBottom": 1.0,
+      "capTop": true,
+      "capBottom": true
+    },
+    {
+      "type": "box",
+      "mesh": "BODY",
+      "w": 64,
+      "d": 64,
+      "z0": 1.5,
+      "z1": 18,
+      "cx": 0,
+      "cy": 0,
+      "vTop": 0.22,
+      "vBottom": 0.7,
+      "capTop": false,
+      "capBottom": false
+    },
+    {
+      "type": "box",
+      "mesh": "ROOF",
+      "w": 68,
+      "d": 68,
+      "z0": 18,
+      "z1": 22,
+      "cx": 0,
+      "cy": 0,
+      "vTop": 0.0,
+      "vBottom": 0.22,
+      "capTop": true,
+      "capBottom": false
+    },
+    {
+      "type": "box",
+      "mesh": "DOCK",
+      "w": 20,
+      "d": 12,
+      "z0": 1.5,
+      "z1": 8,
+      "cx": 0,
+      "cy": 38,
+      "vTop": 0.7,
+      "vBottom": 0.85,
+      "capTop": true,
+      "capBottom": false
+    },
+    {
+      "type": "box",
+      "mesh": "CRATE1",
+      "w": 8,
+      "d": 8,
+      "z0": 1.5,
+      "z1": 7,
+      "cx": 28,
+      "cy": 28,
+      "vTop": 0.7,
+      "vBottom": 0.85,
+      "capTop": true,
+      "capBottom": false
+    },
+    {
+      "type": "box",
+      "mesh": "CRATE2",
+      "w": 8,
+      "d": 8,
+      "z0": 1.5,
+      "z1": 7,
+      "cx": -28,
+      "cy": 28,
+      "vTop": 0.7,
+      "vBottom": 0.85,
+      "capTop": true,
+      "capBottom": false
+    }
+  ]
+}
