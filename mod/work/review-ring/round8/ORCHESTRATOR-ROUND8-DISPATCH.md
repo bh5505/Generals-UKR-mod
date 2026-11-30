@@ -22,10 +22,10 @@ chain; several domains were rated GREEN without a fresh adversarial pass.
 | 5 | qa-lead | `round8/QA-LEAD-ROUND8.md` | [QA Lead](bc-13ac17be-5f4e-58b3-983e-1ae72b4453e5) | **DONE** |
 | 6 | gameplay | `round8/GAMEPLAY-ROUND8.md` | [Gameplay](bc-9ac772b4-720f-5834-9d6e-88a9f22a8d36) | **DONE** |
 | 7 | text-lead | `round8/TEXT-LEAD-ROUND8.md` | [Text Lead](bc-bccf032f-d81d-5872-b97f-0e7c660f457b) | **DONE** |
-| 8 | release | `round8/RELEASE-ROUND8.md` | [Release](bc-caf3973e-8b64-5f87-8ddf-116f53547f56) | ACTIVE (report pending) |
+| 8 | release | `round8/RELEASE-ROUND8.md` | [Release](bc-caf3973e-8b64-5f87-8ddf-116f53547f56) | **DONE** — **NO-SHIP** |
 | 9 | audio-lead | `round8/AUDIO-LEAD-ROUND8.md` | [Audio Lead](bc-0d40f6ca-e28e-53fc-82de-5f1001939a40) | **DONE** |
 | 10 | renderer | `round8/RENDERER-ROUND8.md` | [Renderer](bc-5a26e500-1bf4-539b-8b47-32a710b3e8d6) | ACTIVE (report pending) |
-| 11 | red-team | `round8/RED-TEAM-ROUND8.md` | [Red Team](bc-013dd299-2663-5aff-8e95-1f5f4b86747d) | ACTIVE (report pending) |
+| 11 | red-team | `round8/RED-TEAM-ROUND8.md` | [Red Team](bc-013dd299-2663-5aff-8e95-1f5f4b86747d) | **DONE** |
 | 12 | ui-shell (proposed) | `round8/UI-SHELL-ROUND8.md` | [UI Shell](bc-6e3b5c71-5b25-5c71-bf71-46f20a95e4af) | **DONE** — recommends approve K role |
 
 ## Decisions locked this cycle (orchestrator)
