@@ -18,30 +18,32 @@ Full line text and casting rules: `GOOGLE-FLOW-AUDIO-REQUEST.md`.
 | **04** | **9** | Announcer: Own HIMARS ready → Ally Particle launched |
 | **05** | **9** | Announcer: Ally superweapon → Own sniper compromised (paste issued) |
 | **06** | **1** | Announcer leftover: Own ColonelBurton (paste issued) |
-| 07 | 9 | Unit RIFLE part A |
-| 08 | 5 | Unit RIFLE part B |
-| 09 | 9 | VOL (3) + BUILD part A (6) |
-| 10 | 9 | BUILD part B |
-| 11 | 9 | MOB (6) + VSN (3) |
-| 12 | 8 | SAB |
-| 13 | 9 | TRP part A |
-| 14 | 1 | TRP leftover |
-| 15 | 9 | T72 (+ upgrade `ukura`) |
-| 16 | 8 | ABR |
-| 17 | 9 | MAR (8) + STG (1) |
-| 18 | 9 | SHK part A |
-| 19 | 2 | SHK leftover |
-| 20 | 9 | HIM part A |
-| 21 | 2 | HIM leftover + `ukurb` |
-| 22 | 8 | BOM |
-| 23 | 9 | PIK part A |
-| 24 | 1 | PIK leftover |
-| 25 | 9 | RPG |
-| 26 | 9 | MIG |
-| 27 | 9 | F16 part A |
-| 28 | 2 | F16 leftover + eject `ukpeja` |
-| 29 | 2 | Music: `UKR_Theme` + `UKR_Score` (still video or audio per Flow; we re-encode) |
-| 30 | 4 | In-match `UKR_Game_01` … `04` |
+| **07** | **9** | Unit RIFLE part A (paste issued) |
+| **08** | **5** | Unit RIFLE part B (paste issued) |
+| **09** | **3** | Unit VOL only (one cast per request) — **paste below** |
+| 10 | 9 | Unit BUILD part A |
+| 11 | 6 | Unit BUILD part B |
+| 12 | 6 | Unit MOB |
+| 13 | 3 | Unit VSN |
+| 14 | 8 | SAB |
+| 15 | 9 | TRP part A |
+| 16 | 1 | TRP leftover |
+| 17 | 9 | T72 (+ upgrade `ukura`) |
+| 18 | 8 | ABR |
+| 19 | 9 | MAR (8) + STG (1) |
+| 20 | 9 | SHK part A |
+| 21 | 2 | SHK leftover |
+| 22 | 9 | HIM part A |
+| 23 | 2 | HIM leftover + `ukurb` |
+| 24 | 8 | BOM |
+| 25 | 9 | PIK part A |
+| 26 | 1 | PIK leftover |
+| 27 | 9 | RPG |
+| 28 | 9 | MIG |
+| 29 | 9 | F16 part A |
+| 30 | 2 | F16 leftover + eject `ukpeja` |
+| 31 | 2 | Music: `UKR_Theme` + `UKR_Score` |
+| 32 | 4 | In-match `UKR_Game_01` … `04` |
 
 Keep one cast description fixed inside a unit batch. Do not mix tanker and pilot in one request.
 
@@ -387,4 +389,45 @@ Name or label each clip so the sentence is obvious.
    Delivery: flat, quiet, satisfied.
 ```
 
-When the zip lands, send it here. Ask for Batch 09 (VOL + BUILD part A, 9 clips) next.
+When the zip lands, send it here. Ask for Batch 09 next.
+
+---
+
+## What to paste into Flow for Batch 09 (3 video clips)
+
+**New cast: VOL** — different young man from RIFLE. Not the announcer. **MP4 only.** Builder is Batch 10 (kept separate so Flow does not mix voices).
+
+```
+BATCH 09 — Ukraine Mod unit voice VOL (3 video clips)
+
+Output: three separate short VIDEO clips (MP4), same format as before.
+Do NOT produce WAV, MP3, or audio-only files. Video with a clear spoken audio track is required.
+
+Cast (SAME man for all three — NOT the rifleman from Batches 07-08, NOT the announcer woman):
+- Young man, a little older / rougher than the rifleman. Volunteer / Dobrobat infantry.
+- English with a Ukrainian accent.
+
+Rules for every clip:
+- Silent studio. No music, no echo, no radio crackle, no sound effects under the voice.
+- He says the sentence EXACTLY ONCE, then is silent. No second reading. No extra words.
+- Do not shout. Do not whisper.
+- Keep speech under about 1.5 seconds. Short video is fine.
+- Pronounce Dobrobat as DOH-bro-baht.
+
+Generate three separate MP4 clips. Keep the SAME man for all three.
+Name or label each clip so the sentence is obvious.
+
+1) label: volunteer_here
+   Sentence: "Volunteer here."
+   Delivery: select. Short.
+
+2) label: dobrobat_ready
+   Sentence: "Dobrobat ready."
+   Delivery: select. DOH-bro-baht.
+
+3) label: volunteer_ready_for_duty
+   Sentence: "Volunteer ready for duty."
+   Delivery: just built. Slightly raw.
+```
+
+When the zip lands, send it here. Ask for Batch 10 (BUILD foreman, 9 clips) next.
