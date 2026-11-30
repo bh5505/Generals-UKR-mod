@@ -1,0 +1,13 @@
+TOOLTIP:UkrBioMelnyk	Men instead of machines. Same infantry roster as Ukraine; no extra training or build bonuses in this build.
+GUI:UkrFeaturesMelnyk	Barracks infantry and the mobilisation nexus
+GUI:UkrFeaturesZelenskyy	Air defence and field sustainment
+CONTROLBAR:ToolTipUkrMobilisationPoint	Mobilisation Point - angry-mob nexus that spawns irregular infantry in bursts while it survives. Requires Palace and Barracks.
+CONTROLBAR:UkrToolTipMobilisationPoint	Mobilisation Point - angry-mob nexus that spawns irregular infantry in bursts while it survives. Requires Palace and Barracks.
+CONTROLBAR:ToolTipConstructUkrLightTank	T-64 - light tank. Fast, thinly armoured, hard-hitting gun. Costs 900 credits and needs Motor Pool.
+OBJECT:UkrPickup	Pickup truck
+CONTROLBAR:ConstructUkrPickup	&Pickup truck
+CONTROLBAR:ToolTipUkrPickup	Pickup truck - fast and cheap, carries five infantry. No mounted weapon in this build. Paper armour.
+OBJECT:StingerSoldier	Igla operator
+CONTROLBAR:ToolTipUkrMobilise	General Mobilisation science - reserve call-up is defined but not purchasable in this build (no rank panel button).
+CONTROLBAR:ToolTipUkrArtillery1	Towed guns. Long reach, no armour, and they must be unhooked before they can fire. Science not on the rank panel yet.
+CONTROLBAR:ToolTipUkrArtillery2	Guns that carry their own engine. Less reach than the towed battery, and they survive the answer. Science not on the rank panel yet.

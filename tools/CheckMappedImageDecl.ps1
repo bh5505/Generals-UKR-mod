@@ -35,6 +35,23 @@ function Read-TgaHdr([byte[]]$b, [int]$o) {
   }
 }
 
+# Duplicate MappedImage names are also caught by tools\CheckDuplicates.ps1 (overlay-wide).
+# This gate repeats the check so a decl-only run cannot PASS on silent double-defines.
+function Find-DuplicateMappedImages([object[]]$blocks) {
+  $seen = @{}
+  $dups = New-Object System.Collections.Generic.List[string]
+  for ($ix = 0; $ix -lt $blocks.Count; $ix++) {
+    $b = $blocks[$ix]
+    $k = $b.Name.ToLower()
+    if ($seen.ContainsKey($k)) {
+      $dups.Add(('{0} (first at block index {1}, again at {2})' -f $b.Name, $seen[$k], $ix))
+    } else {
+      $seen[$k] = $ix
+    }
+  }
+  return @($dups | Sort-Object -Unique)
+}
+
 function Get-MappedImageBlocks([string]$text) {
   $lines = $text -split "`r?`n"
   $out = @()
@@ -127,7 +144,8 @@ function Build-TexMap([string]$texDir) {
 if ($SelfTest) {
   Write-Host '=== SELF TEST: inject a broken MappedImage and prove the check fires ==='
   $fakeTex = 'ukr_selftest_fake.tga'
-  $texDir  = Join-Path $env:TEMP ('mi-selftest-' + [guid]::NewGuid().ToString('N').Substring(0,8))
+  $tempRoot = if ($env:TEMP) { $env:TEMP } elseif ($env:TMP) { $env:TMP } else { '/tmp' }
+  $texDir  = Join-Path $tempRoot ('mi-selftest-' + [guid]::NewGuid().ToString('N').Substring(0,8))
   New-Item -ItemType Directory -Force $texDir | Out-Null
   # write a real 48x48 32bpp TGA
   $hdr = New-Object byte[] 18
@@ -167,6 +185,29 @@ if ($SelfTest) {
   if ($r3.Fail -lt 2) { $pass = $false }
   $r3.Problems | ForEach-Object { Write-Host "     $_" }
 
+  $dupIni = @"
+MappedImage UkrSelfTestDup
+  Texture = $fakeTex
+  TextureWidth = 48
+  TextureHeight = 48
+  Coords = Left:0 Top:0 Right:48 Bottom:48
+End
+MappedImage UkrSelfTestDup
+  Texture = $fakeTex
+  TextureWidth = 48
+  TextureHeight = 48
+  Coords = Left:0 Top:0 Right:48 Bottom:48
+End
+"@
+  $dupBlocks = @(Get-MappedImageBlocks $dupIni)
+  $dupNames = @(Find-DuplicateMappedImages $dupBlocks)
+  $dupOk = ($dupNames.Count -gt 0)
+  Write-Host ("  case 4  DUPLICATE (two MappedImage UkrSelfTestDup blocks)   : hits={0}  {1}" -f $dupNames.Count, $(if($dupOk){'OK (fired)'}else{'BROKEN - blind to duplicate'}))
+  if (-not $dupOk) { $pass = $false }
+  $dupNames | ForEach-Object { Write-Host "     $_" }
+
+  Write-Host ''
+  Write-Host '  (overlay-wide duplicate scan: tools\CheckDuplicates.ps1 -IniDir mod\uk\Data\INI)'
   Write-Host ''
   if ($pass) { Write-Host 'RESULT: PASS - the gate fires on broken input and stays silent on correct input' ; exit 0 }
   else       { Write-Host 'RESULT: FAIL - the gate is unreliable; do not trust its verdict' ; exit 1 }
@@ -206,7 +247,10 @@ if ($Big) {
   $label = "TREE $Tree"
 }
 
+$dupHits = @(Find-DuplicateMappedImages $blocks)
 $r = Test-Blocks $blocks $texMap $label
+$r.Fail += $dupHits.Count
+foreach ($d in $dupHits) { $r.Problems += "DUPLICATE $d" }
 if (-not $Quiet) {
   Write-Host "CheckMappedImageDecl - $($r.Label)"
   Write-Host ("  MappedImage blocks parsed : {0}" -f $r.Checked)

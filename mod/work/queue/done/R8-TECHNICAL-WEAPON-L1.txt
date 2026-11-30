@@ -1,0 +1,76 @@
+# APPLIED — integrator 2026-11-30 (option A, cursor/org-audit-round8-eb88)
+
+# R8-TECHNICAL-WEAPON-L1 — mount PRIMARY gun on Ukr_GAVehicleTechnical
+
+**Lane:** L1 (`Data\INI\Object\Ukr-057_Ukr_GAVehicleTechnical.ini`) — **gameplay proposes, integrator writes.**
+**Applied.** Round 8 BLACK: `CAN_ATTACK`, turret `ControlledWeaponSlots = PRIMARY`, but **no** `WeaponSet` (`Ukr-057:88-109`).
+
+**Requested by:** gameplay engineer, 2026-11-30.
+**Branch context:** `cursor/org-audit-round8-eb88`.
+
+## Design choice (recommend **A**)
+
+| Option | What | Trade-off |
+|---|---|---|
+| **A (recommended)** | Single-object `WeaponSet` with `Ukr_TechnicalMachineGunWeapon` | Matches collapsed chassis (`BuildVariations` removed 2026-11-29); uses mod weapon already at `Weapon\UkraineWeapon.ini:311-325` (67 dps vs retail Technical 50 dps — deliberate per weapon comment); **rejects** retail three-chassis / CRATEUPGRADE ladder |
+| **B (reject for R8)** | Remove `CAN_ATTACK`, turret block, and attack voices | Makes a 500 cr early transport non-fightable; contradicts `Ukr_TechnicalCommandSet` attack buttons and retail `GLAVehicleTechnical` `CAN_ATTACK` (`gp6-retail.txt:234-237`) |
+
+**Recommendation: A.** Retail puts the MG on `GLAVehicleTechnicalChassisOne` (`GLAVehicle.ini:4690-4706`, `GAMEPLAY-2026-11-29-ROUND6.md` section 0) while the shell object stays bare; Ukraine folded to one object with `ArmorSet` already live (`Ukr-057:41-45`, `TruckArmor`). Orphan weapon audit: `Ukr_TechnicalMachineGunWeapon` — no consumer (`gp6-orphan-weapons.txt:18`).
+
+## File
+
+`mod\uk\Data\INI\Object\Ukr-057_Ukr_GAVehicleTechnical.ini`
+
+## Exact insert (after `ArmorSet` `End`, before `; *** BUILD VARIATIONS`)
+
+Anchor:
+
+```
+  ArmorSet
+    Conditions      = None
+    Armor           = TruckArmor
+    DamageFX        = TankDamageFX
+  End
+
+  ; *** BUILD VARIATIONS - REMOVED 2026-11-29 (integrator) ***
+```
+
+Replacement:
+
+```
+  ArmorSet
+    Conditions      = None
+    Armor           = TruckArmor
+    DamageFX        = TankDamageFX
+  End
+
+  WeaponSet
+    Conditions      = None
+    Weapon          = PRIMARY Ukr_TechnicalMachineGunWeapon
+  End
+
+  ; *** BUILD VARIATIONS - REMOVED 2026-11-29 (integrator) ***
+```
+
+No edits to `Weapon\UkraineWeapon.ini` — consumer only.
+
+### Optional (out of scope for this manifest, document only)
+
+When `Upgrade_UkrAPShells` ships (see object comment lines 152-160), add `WeaponSet{PLAYER_UPGRADE}` + `WeaponBonusUpgrade` — not R8.
+
+Retail-faithful three-chassis merge (`mod\work\gameplay\combat\03-chassis-and-locomotor.ini`) — separate package; **do not** pair with this one-liner or you double-gun.
+
+## Gates after apply
+
+- `tools\CheckCombatWiring.ps1` — Technical clears weaponless `CAN_ATTACK`.
+- `tools\CheckBalance.ps1` — `Ukr_TechnicalMachineGunWeapon` no longer orphan.
+- `tools\ValidateFaction.ps1`, `tools\CheckBlockNesting.ps1` — PASS.
+- **qa-lead:** Arms Dealer Technical fires MG (turret rotates); transport slots still work.
+
+## Rollback
+
+Delete the six-line `WeaponSet` block.
+
+## Not applied by gameplay
+
+Lane L1 is integrator-only per `mod\work\ORG.md` section 2.1 and `AGENTS.md` section 3.

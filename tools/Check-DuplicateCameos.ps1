@@ -23,6 +23,12 @@ $root = Split-Path $PSScriptRoot -Parent
 $texDir = Join-Path $root 'mod\uk\Art\Textures'
 $hc = Join-Path $root 'mod\uk\Data\INI\MappedImages\HandCreated\UkraineMappedImages.INI'
 
+function Test-CameoCoverageVerdict([int]$inScope, [int]$excluded, [int]$tgaCells) {
+  # Returns Fail=$true when the gate must exit non-zero (vacuous PASS forbidden).
+  $vacuous = ($inScope -eq 0 -and $tgaCells -gt 0)
+  return [pscustomobject]@{ Fail = $vacuous }
+}
+
 function Get-CellHash([byte[]]$b, [int]$w, [int]$h, [int]$div, [bool]$top, [int]$off, $im) {
   $cw = $im.R - $im.L; $ch = $im.B - $im.T
   if ($cw -le 0 -or $ch -le 0) { return $null }
@@ -78,13 +84,24 @@ if ($SelfTest) {
 
   $dupFires = ($h1.Hash -eq $h2.Hash)
   $distinctSilent = ($h1.Hash -ne $h3.Hash)
-  if ($dupFires -and $distinctSilent) {
-    'RESULT: PASS - self-test detected the injected duplicate and left distinct art alone'
-    exit 0
-  } else {
+  if (-not ($dupFires -and $distinctSilent)) {
     'RESULT: FAIL - self-test did not behave (rule is wrong)'
     exit 1
   }
+  '   hash-duplicate case: OK'
+
+  # Case B: refuse vacuous PASS when every in-scope cell is excluded (Red Team R8: -MinColours 256).
+  $covOk = $false
+  if ((Test-CameoCoverageVerdict 0 3 3).Fail) { $covOk = $true }
+  if ((Test-CameoCoverageVerdict 204 0 204).Fail) { $covOk = $false }
+  if ((Test-CameoCoverageVerdict 50 10 60).Fail) { $covOk = $false }
+  '   fail-closed (0 in-scope, all excluded) fires: {0}' -f $covOk
+  if ($covOk) {
+    'RESULT: PASS - self-test detected duplicate hash AND refuses vacuous zero-scope PASS'
+    exit 0
+  }
+  'RESULT: FAIL - fail-closed coverage rule did not fire'
+  exit 1
 }
 
 # ------------------------------------------------------------------ real check
@@ -101,8 +118,10 @@ for ($i=0;$i -lt $lines.Count;$i++){
 $cache = @{}
 $rows = @()
 $excluded = @()
+$tgaCells = 0
 foreach ($im in $imgs) {
   if ($im.Tex -notmatch '\.tga$') { continue }
+  $tgaCells++
   $cw = $im.R - $im.L; $ch = $im.B - $im.T
   if ($cw -le 0 -or $ch -le 0 -or $cw -gt 300 -or $ch -gt 300) { continue }
   if (-not $cache.ContainsKey($im.Tex)) {
@@ -132,6 +151,12 @@ foreach ($im in $imgs) {
 if ($excluded.Count -gt 0) {
   '   excluded from the check (below {0} colours, still shipped): {1}' -f $MinColours, $excluded.Count
   $excluded | Sort-Object Name | ForEach-Object { '      {0,-28} {1,3} colours' -f $_.Name, $_.Colours }
+}
+
+$scopeVerdict = Test-CameoCoverageVerdict $rows.Count $excluded.Count $tgaCells
+if ($scopeVerdict.Fail) {
+  'RESULT: FAIL - zero in-scope cells ({0} mapped .tga cells, {1} below -MinColours {2}); refusing vacuous PASS' -f $tgaCells, $excluded.Count, $MinColours
+  exit 1
 }
 
 $groups = @($rows | Group-Object Hash | Where-Object { $_.Count -gt 1 } | Sort-Object Count -Descending)
