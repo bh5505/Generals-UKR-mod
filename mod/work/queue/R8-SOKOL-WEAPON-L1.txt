@@ -1,0 +1,69 @@
+# R8-SOKOL-WEAPON-L1 — mount sniper WeaponSet on Ukr_Sokol
+
+**Lane:** L1 (`Data\INI\Object\Ukr-050_Ukr_Sokol.ini`) — **gameplay proposes, integrator writes.**
+**Not applied.** Round 8 BLACK: `CAN_ATTACK` with no `WeaponSet` (`GAMEPLAY-ROUND8.md` section 4).
+
+**Requested by:** gameplay engineer, 2026-11-30.
+**Branch context:** `cursor/org-audit-round8-eb88`.
+
+## Design choice (recommend **A**)
+
+| Option | What | Trade-off |
+|---|---|---|
+| **A (recommended)** | Insert retail Jarmen Kell `WeaponSet` (PRIMARY + SECONDARY) | Restores fight at 1500 cr; **does not** wire vehicle-snipe button (still `GLAInfantrySaboteurCommandSet`) or fix saboteur `Sabotage*` modules copied from `Ukr-049` — follow-up L2/L1 if Sokil is hero-sniper not diverzant |
+| **B (reject unless product owner re-labels)** | Strip `CAN_ATTACK` + `ATTACK_NEEDS_LINE_OF_SIGHT`; set `AutoAcquireEnemiesWhenIdle = No` | Matches saboteur-only sabotage kit and one CSF line ("no weapon"); **wastes** `VoiceAttack`, HuntUpdate, and 1500 cr Jarmen Kell price band (`gp-balance-raw.txt`) |
+
+**Recommendation: A.** Donor is retail `GLAInfantryJarmenKell` @ `GLAInfantry.ini:371` (`gp6-retail.txt:223-231`): `BuildCost 1500`, PRIMARY `GLAJarmenKellRifle`, SECONDARY `GLAJarmenKellVehiclePilotSniperRifle`. Live `Ukr_Sokol` is 1500 cr / 350 HP / `CommandSet = GLAInfantrySaboteurCommandSet` (saboteur clone — `Ukr-050` vs `Ukr-049`). Retail `GLAInfantrySaboteur` has **no** `WeaponSet` and is non-combat (`gp6-retail.txt:215-221`).
+
+## File
+
+`mod\uk\Data\INI\Object\Ukr-050_Ukr_Sokol.ini`
+
+## Exact insert (after `KindOf`, before `Body = ActiveBody`)
+
+Anchor (unchanged lines for integrator):
+
+```
+  KindOf = PRELOAD SELECTABLE CAN_ATTACK ATTACK_NEEDS_LINE_OF_SIGHT CAN_CAST_REFLECTIONS INFANTRY SALVAGER SCORE 
+
+  Body = ActiveBody ModuleTag_02
+```
+
+Replacement block:
+
+```
+  KindOf = PRELOAD SELECTABLE CAN_ATTACK ATTACK_NEEDS_LINE_OF_SIGHT CAN_CAST_REFLECTIONS INFANTRY SALVAGER SCORE 
+
+  WeaponSet
+    Conditions            = None
+    Weapon                = PRIMARY   GLAJarmenKellRifle
+    Weapon                = SECONDARY GLAJarmenKellVehiclePilotSniperRifle
+  End
+
+  Body = ActiveBody ModuleTag_02
+```
+
+No new `Weapon` blocks — both names are retail-shared (resolve from base `Weapon.ini`).
+
+## Option B diff (only if architect picks saboteur-non-combat)
+
+In the same file:
+
+1. `KindOf` line 114 — remove `CAN_ATTACK` and `ATTACK_NEEDS_LINE_OF_SIGHT`.
+2. `Behavior = AIUpdateInterface ModuleTag_03` — change `AutoAcquireEnemiesWhenIdle = Yes` to `No`.
+
+Do **not** apply A and B together.
+
+## Gates after apply (option A)
+
+- `tools\CheckCombatWiring.ps1` — `Ukr_Sokol` should leave the `CAN_ATTACK` without `WeaponSet` set.
+- `tools\ValidateFaction.ps1`, `tools\CheckBlockNesting.ps1` — PASS (one new `WeaponSet` / `End` pair).
+- **qa-lead:** one Barracks-built Sokil right-clicks Attack on infantry; turret-less rifle fire at range. Vehicle crew snipe needs Jarmen command set — not in this package.
+
+## Rollback
+
+Delete the five-line `WeaponSet` block (option A) or revert `KindOf` + `AIUpdateInterface` (option B).
+
+## Not applied by gameplay
+
+Lane L1 is integrator-only per `mod\work\ORG.md` section 2.1 and `AGENTS.md` section 3.
