@@ -59,4 +59,4 @@ chain; several domains were rated GREEN without a fresh adversarial pass.
 
 1. ~~Wait for remaining audits~~ — **12/12 DONE**.
 2. ~~Write `ROUND8-SYNTHESIS.md`~~ — done; star confirmed FIXED by art-director.
-3. ~~R8-B3~~ **DONE**. ~~Text advert (13 keys)~~ **DONE** (`19cd359`); Pickup CSF re-sync in flight (WeaponSet conflict). ~~QA gate harden~~ **DONE** (`59fecbc`). WeaponSet L1 drain still in flight.
+3. **Fix wave #1 COMPLETE:** R8-B3 (`69410f1`), WeaponSets (`282ff28`), text advert+Pickup MG (`19cd359`/`17f4779`), QA gate harden (`59fecbc`). Next optional: MP score screen / HIMARS residual E1 / shell (need art + audio).

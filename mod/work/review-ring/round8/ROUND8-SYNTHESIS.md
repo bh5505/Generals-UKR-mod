@@ -46,10 +46,10 @@
 | Pri | Work | Lane | Owner | Falsifiable DoD |
 |---:|---|---|---|---|
 | 1 | ~~Apply **R8-B3**~~ **DONE** | L3 | integrator | `CheckAICommandSets` **PASS** |
-| 2 | WeaponSet for Sokol + Technical (or strip `CAN_ATTACK`) | L1 propose→integrator | gameplay → integrator | `CheckCombatWiring` / object has PRIMARY weapon |
+| 2 | ~~WeaponSet Sokol + Technical~~ **DONE** (`282ff28`); Pickup CSF synced (`17f4779`) | L1/L5 | gameplay → integrator → text | `CheckCombatWiring` PASS |
 | 3 | `MutiPlayer_ScoreScreen` MappedImage + texture | L8 | ui-shell + art-director | name resolves; capture end-of-match |
 | 4 | HIMARS residual: replace `SCCScudStorm_GLA` + `ScudStormInitiated` | L8/L9 | art / audio → integrator wiring | no `*_GLA` reticle; non-SCUD initiate sound |
-| 5 | Gate honesty: fail-closed empty cameo check; armour name resolve; wire `CheckForbiddenSymbols` into DeployMod | tools | qa-lead | `-SelfTest` inject FAIL |
+| 5 | ~~Gate honesty (cameo/armor/MI)~~ **DONE** (`59fecbc`); still open: wire `CheckForbiddenSymbols` into DeployMod | tools | qa-lead | `-SelfTest` inject FAIL |
 | 6 | ~~Fix advert-vs-build CSF lies~~ **DONE** (`19cd359`, 13 keys); Pickup MG re-sync after Technical WeaponSet | L5 | text-lead | CheckTextCoverage CLEAN |
 | 7 | Load-screen Ukraine `GeneralPersona` (NUM_GENERALS trap) | L10 propose → integrator | architect → integrator | load portrait non-null capture |
 | 8 | Ukraine SCB script library / music Set (blocked package) | script | gameplay (+ audio for music cue) | `AUDIO-MUSIC-SCRIPT-L4` unblocked with round-trip |
