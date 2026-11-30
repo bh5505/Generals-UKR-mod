@@ -185,3 +185,9 @@
 "ukrebfea.wav","Rifleman_giving_warning_order_28fe918a.mp4","stt:We must fall back!:0.737","RIFLE/RIFLE"
 "EvaUkr_OwnBlackLotusDetected.wav","Military_announcer_delivers_bad___52a22135.mp4","stt:Our agent is compromised:0.869","ANN/ANN"
 "ukbatb.wav","Bomb_driver_speaking_into_microp__41952535.mp4","stt:Armed and ready!:0.988","BOM/BOM"
+EvaUkr_SuperweaponDetected_Enemy_ParticleCannon.wav,Woman_recording_voiceover_line_97cab289.mp4,stt:Enemy particle cannon detected:0.68,ANN
+ukrebmob.wav,Rifleman_confirming_order_on_radio_95e2aadb.mp4,stt:On the move:0.95,RIFLE
+ukmmob.wav,this_way.mp4,label:this_way,MOB
+ukhmob.wav,Man_speaking_voiceover_script_df34e35e.mp4,stt:On foot:0.91,TRP
+ukheha.wav,Man_shouting_carjacking_command_e34b1656.mp4,label:carjacking,TRP
+ukbata.wav,ramming_target_matched.mp4,stt:Ramming target:0.71,BOM
