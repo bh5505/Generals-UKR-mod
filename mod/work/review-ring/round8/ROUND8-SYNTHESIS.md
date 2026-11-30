@@ -50,7 +50,7 @@
 | 3 | `MutiPlayer_ScoreScreen` MappedImage + texture | L8 | ui-shell + art-director | name resolves; capture end-of-match |
 | 4 | HIMARS residual: replace `SCCScudStorm_GLA` + `ScudStormInitiated` | L8/L9 | art / audio → integrator wiring | no `*_GLA` reticle; non-SCUD initiate sound |
 | 5 | Gate honesty: fail-closed empty cameo check; armour name resolve; wire `CheckForbiddenSymbols` into DeployMod | tools | qa-lead | `-SelfTest` inject FAIL |
-| 6 | Fix advert-vs-build CSF lies (~8) | L5 | text-lead | CheckTextCoverage + manual list closed |
+| 6 | ~~Fix advert-vs-build CSF lies~~ **DONE** (`19cd359`, 13 keys); Pickup MG re-sync after Technical WeaponSet | L5 | text-lead | CheckTextCoverage CLEAN |
 | 7 | Load-screen Ukraine `GeneralPersona` (NUM_GENERALS trap) | L10 propose → integrator | architect → integrator | load portrait non-null capture |
 | 8 | Ukraine SCB script library / music Set (blocked package) | script | gameplay (+ audio for music cue) | `AUDIO-MUSIC-SCRIPT-L4` unblocked with round-trip |
 
